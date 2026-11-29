@@ -120,9 +120,6 @@ th { background: var(--surface-2); font-weight: 700; }
 tr:last-child td { border-bottom: 0; }
 .formula { margin: 14px 0; padding: 12px 16px; border-left: 4px solid var(--brand); background: var(--brand-soft); border-radius: 0 12px 12px 0; font-size: 1.05rem; max-width: 70ch; overflow-x: auto; }
 .formula .lbl { display: block; font-size: .8rem; font-weight: 700; color: var(--brand); text-transform: uppercase; letter-spacing: .04em; }
-.note { margin: 14px 0; padding: 12px 16px; border-radius: 12px; background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--accent); max-width: 70ch; }
-.note.try { border-left-color: var(--electron); }
-.note .lbl { font-weight: 700; margin-right: 6px; }
 .term { border-bottom: 1.5px dotted var(--brand); cursor: help; position: relative; }
 .term-pop { display: none; position: absolute; left: 0; top: 100%; z-index: 25; margin-top: 6px; width: max-content; max-width: min(300px, 80vw); white-space: normal; padding: 8px 12px; border-radius: 10px; background: var(--text); color: var(--bg); font-size: .85rem; font-weight: 400; line-height: 1.5; box-shadow: var(--shadow); }
 .term-pop b { font-weight: 700; }
@@ -238,3 +235,20 @@ section.sec { scroll-margin-top: 112px; }
 }
 body.stepping .chap-bar { top: 57px; }
 @media print { .chap-bar, .chap-menu, .side-toc { display: none !important; } }
+
+/* ---- callouts: example / remember / exam tip / careful / try it (icon + colour + label, never colour alone) ---- */
+:root { --c-example: #1b5fa6; --c-remember: #0b6b61; --c-exam: #8a5300; --c-warn: #b02a12; --c-try: #6a3fa3; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --c-example: #8cc0f5; --c-remember: #5ee0cf; --c-exam: #f2c46a; --c-warn: #ff9b85; --c-try: #cdb0f2; }
+}
+:root[data-theme="dark"] { --c-example: #8cc0f5; --c-remember: #5ee0cf; --c-exam: #f2c46a; --c-warn: #ff9b85; --c-try: #cdb0f2; }
+.note { --c: var(--c-remember); margin: 14px 0; padding: 10px 16px 12px; border-radius: 12px; background: color-mix(in srgb, var(--c) 9%, var(--surface)); border: 1px solid color-mix(in srgb, var(--c) 35%, var(--border)); border-left: 5px solid var(--c); max-width: 70ch; }
+.note.example { --c: var(--c-example); }
+.note.remember { --c: var(--c-remember); }
+.note.exam { --c: var(--c-exam); }
+.note.warn { --c: var(--c-warn); }
+.note.try { --c: var(--c-try); }
+.note-head { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; color: var(--c); font-weight: 700; }
+.note-ico { flex: none; width: 20px; height: 20px; }
+.note .lbl { font-weight: 700; }
+.note-body { color: var(--text); }

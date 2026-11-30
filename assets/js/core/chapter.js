@@ -80,6 +80,26 @@
     return 'remember';
   }
 
+  /* A table that is wider than the screen scrolls inside its own box. Show a "swipe" hint until it is scrolled and let
+     keyboard users scroll it (the box gets focus and a label only while it actually overflows). */
+  function tableBox(wrap) {
+    var box = el('div', 'table-box');
+    var hint = el('div', 'table-hint', I.t('আৰু চাবলৈ সোঁফালে টানক', 'Swipe sideways to see more') + ' \u2192');
+    hint.hidden = true; hint.setAttribute('aria-hidden', 'true');
+    box.appendChild(wrap); box.appendChild(hint);
+    var touched = false;
+    function measure() {
+      var over = wrap.scrollWidth > wrap.clientWidth + 2;
+      if (over) { wrap.setAttribute('tabindex', '0'); wrap.setAttribute('role', 'region'); wrap.setAttribute('aria-label', I.t('ৰুটি ঘূৰাই চাব পৰা তালিকা', 'Scrollable table')); }
+      else { wrap.removeAttribute('tabindex'); wrap.removeAttribute('role'); wrap.removeAttribute('aria-label'); }
+      var atEnd = wrap.scrollLeft + wrap.clientWidth >= wrap.scrollWidth - 2;
+      hint.hidden = !over || touched || atEnd;
+    }
+    wrap.addEventListener('scroll', function () { if (wrap.scrollLeft > 8) touched = true; measure(); }, { passive: true });
+    if ('ResizeObserver' in window) new ResizeObserver(measure).observe(wrap); else window.addEventListener('resize', measure);
+    return box;
+  }
+
   var renderers = {
     p: function (b) { return el('p', '', inline(b.text)); },
     list: function (b) {
@@ -96,7 +116,7 @@
       }).join('') + '</tbody>';
       t.innerHTML = head + body;
       wrap.appendChild(t);
-      return wrap;
+      return tableBox(wrap);
     },
     formula: function (b) {
       return el('div', 'formula', (b.label ? '<span class="lbl">' + inline(b.label) + '</span>' : '') + inline(b.text));
@@ -185,7 +205,7 @@
         return '<tr>' + (en ? cell(g.en, false) + cell(g.as, true) : cell(g.as, false) + cell(g.en, false)) + cell(g.def, false).replace('<td>', '<td style="white-space:normal;min-width:240px">') + '</tr>';
       }).join('') + '</tbody>';
     wrap.appendChild(t);
-    return wrap;
+    return tableBox(wrap);
   }
 
   /* ---- collapsible sections (accordion): the first section starts open, the rest collapsed ---- */

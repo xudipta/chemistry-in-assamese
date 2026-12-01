@@ -197,7 +197,7 @@
   function glossaryTable() {
     var keys = Object.keys(glossary), en = shown === 'en';
     var cell = function (txt, isAs) { return '<td' + (isAs ? ' lang="as"' : '') + '>' + C.esc(txt) + '</td>'; };
-    var head = en ? ['English', 'Assamese', 'Meaning'] : ['Assamese', 'English', 'Meaning'];
+    var head = (en ? ['English', 'Assamese', 'Meaning'] : ['Assamese', 'English', 'Meaning']).map(function (x) { return I.ui(x); });
     var wrap = el('div', 'table-wrap'), t = el('table');
     t.innerHTML = '<thead><tr>' + head.map(function (h) { return '<th scope="col">' + h + '</th>'; }).join('') + '</tr></thead><tbody>' +
       keys.map(function (k) {

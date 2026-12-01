@@ -190,9 +190,9 @@
           L('দশমিক নথকা সংখ্যাত শেষৰ শূন্য অস্পষ্ট; বিজ্ঞানসন্মত লিপি (যেনে 2.00e2) ব্যৱহাৰ কৰক।', 'Trailing zeros without a decimal point are ambiguous; use scientific notation (e.g. 2.00e2).') : '');
     }
     var sel = k.select('Example', PRESETS.map(function (x) { return { value: x, label: x }; }), st.v, function (v) { st.v = v; input.value = v; paint(); });
-    var input = h('input', { type: 'text', value: st.v, 'aria-label': 'Number', style: 'width:9em;padding:.3em .5em;border:1px solid var(--border);border-radius:6px;background:var(--surface);color:var(--text);font:inherit' });
+    var input = h('input', { type: 'text', value: st.v, 'aria-label': L('সংখ্যা', 'Number'), style: 'width:9em;padding:.3em .5em;border:1px solid var(--border);border-radius:6px;background:var(--surface);color:var(--text);font:inherit' });
     input.addEventListener('input', function () { st.v = input.value.trim(); paint(); });
-    root.appendChild(h('div', { 'class': 'row' }, [sel.el, h('label', { 'class': 'ctl' }, [h('span', { text: 'Your number' }), input])]));
+    root.appendChild(h('div', { 'class': 'row' }, [sel.el, h('label', { 'class': 'ctl' }, [h('span', { text: L('তোমাৰ সংখ্যা', 'Your number') }), input])]));
     root.appendChild(out);
     root.appendChild(info);
     paint();

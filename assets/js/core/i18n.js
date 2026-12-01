@@ -24,6 +24,9 @@
   /* Interface labels (not chapter content): English text -> Assamese. Used by ui(), by the animation controls and by
      elements marked data-ui in the page. Anything not listed stays as written. First draft; needs teacher review. */
   var UI = {
+    "Assamese": "অসমীয়া",
+    "English": "ইংৰাজী",
+    "Meaning": "অৰ্থ",
     "Chemistry in Assamese": "অসমীয়াত ৰসায়ন",
     "Substance": "পদাৰ্থ",
     "Student": "ছাত্ৰ",

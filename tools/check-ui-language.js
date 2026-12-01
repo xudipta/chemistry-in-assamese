@@ -29,7 +29,7 @@ const server = http.createServer((req, res) => {
 
 /* runs in the page: returns [{kind, text}] for English-looking interface text */
 function scan(strictOptions) {
-  const ALLOW = new Set(['mol', 'log', 'bar', 'khz', 'kj', 'hz', 'nm', 'pka', 'pkb', 'pkw', 'dna', 'rna', 'ahsec', 'scert', 'assam', 'ph', 'min', 'atm', 'ppm', 'mmhg', 'exp', 'sec', 'cos', 'sin', 'tan', 'amu', 'dft']);
+  const ALLOW = new Set(['cis', 'trans', 'fac', 'mer', 'mol', 'log', 'bar', 'khz', 'kj', 'hz', 'nm', 'pka', 'pkb', 'pkw', 'dna', 'rna', 'ahsec', 'scert', 'assam', 'ph', 'min', 'atm', 'ppm', 'mmhg', 'exp', 'sec', 'cos', 'sin', 'tan', 'amu', 'dft']);
   const WORD = /[A-Za-z]{3,}/g;
   const out = [];
   const keep = (e) => { const k = e.closest('[data-keep], [lang="en"]'); return !!k && k !== document.documentElement; };   /* <html lang="en"> is the page default, not a marker */
@@ -40,7 +40,12 @@ function scan(strictOptions) {
     const seg = (s) => !s || [2, 1].some((n) => s.length >= n && EL.has(s.slice(0, n)) && seg(s.slice(n)));
     return /^[A-Z]/.test(w) && seg(w);
   };
-  const english = (s) => (s.match(WORD) || []).filter((w) => !ALLOW.has(w.toLowerCase()) && !formula(w));
+  const acronym = (w) => /^[A-Z]{3,}$/.test(w);   /* DNA, VBT, CFT */
+  const english = (s) => {
+    /* an English gloss in brackets after Assamese text, such as the title of a note, is intentional */
+    if (/[ঀ-৿]/.test(s)) s = s.replace(/\([^)]*\)/g, ' ');
+    return (s.match(WORD) || []).filter((w) => !ALLOW.has(w.toLowerCase()) && !formula(w) && !acronym(w));
+  };
   const push = (kind, e, text) => {
     text = (text || '').replace(/\s+/g, ' ').trim();
     if (!text || keep(e)) return;
@@ -48,12 +53,13 @@ function scan(strictOptions) {
     if (bad.length) out.push({ kind, text: text.slice(0, 70) });
   };
   const own = (e) => Array.from(e.childNodes).filter((n) => n.nodeType === 3).map((n) => n.textContent).join(' ');
+  const noKeep = (e) => { const c = e.cloneNode(true); c.querySelectorAll('[data-keep], [lang="en"]').forEach((k) => k.remove()); return c.textContent; };
   document.querySelectorAll('button, .btn, a.skip, .pill, .badge, .tab, .step-label, .table-hint, .chap-cur, label.ctl > span, .note-head .lbl, .crumbs, .site-footer .wrap, .hero p, .hero h1, .empty, .loading, .box > h2, section.sec > h2 .sec-toggle, .lang-note').forEach((e) => {
-    if (e.id === 'theme-btn' || e.closest('.lang-switch')) return;
+    if (e.id === 'theme-btn' || e.closest('.lang-switch') || e.matches('button.opt')) return;   /* quiz answer options are content */
     if (e.closest('figure.anim .anim-body') && !e.matches('button, label.ctl > span')) return;
     if (e.matches('section.sec > h2 .sec-toggle')) { if (!e.closest('section.sec').matches('#summary, #key-terms, #quiz')) return; }
     if (e.matches('.crumbs')) push('ui', e, own(e) + ' ' + Array.from(e.querySelectorAll(':scope > a')).map((a) => a.textContent).join(' '));
-    else push('ui', e, e.matches('.hero p, .site-footer .wrap, .empty, .loading') ? e.textContent : (e.children.length ? own(e) || e.textContent : e.textContent));
+    else push('ui', e, e.matches('.hero p, .site-footer .wrap, .empty, .loading') ? noKeep(e) : (e.children.length ? own(e) || e.textContent : e.textContent));
   });
   document.querySelectorAll('[aria-label], [title]').forEach((e) => {
     if (e.closest('svg')) return;

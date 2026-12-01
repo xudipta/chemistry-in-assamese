@@ -284,7 +284,7 @@
     function paint() { var r = scene(); v.set(r.sc); info.innerHTML = r.txt; }
     var sel = k.select('Type', Object.keys(TYPES).map(function (x) { return { value: x, label: TYPES[x].n }; }), cur, function (val) { cur = val; form = 0; paintB(); paint(); });
     var b0 = k.button('Isomer 1', function () { form = 0; paintB(); paint(); }), b1 = k.button('Isomer 2', function () { form = 1; paintB(); paint(); });
-    function paintB() { b0.setAttribute('aria-pressed', String(form === 0)); b1.setAttribute('aria-pressed', String(form === 1)); b0.textContent = cur === 'optical' ? 'd form' : (cur === 'facmer' ? 'fac' : 'cis'); b1.textContent = cur === 'optical' ? 'l form' : (cur === 'facmer' ? 'mer' : 'trans'); }
+    function paintB() { b0.setAttribute('aria-pressed', String(form === 0)); b1.setAttribute('aria-pressed', String(form === 1)); b0.textContent = cur === 'optical' ? L('d ৰূপ', 'd form') : (cur === 'facmer' ? 'fac' : 'cis'); b1.textContent = cur === 'optical' ? L('l ৰূপ', 'l form') : (cur === 'facmer' ? 'mer' : 'trans'); }
     root.insertBefore(h('div', { 'class': 'row' }, [sel.el, b0, b1]), root.firstChild);
     root.appendChild(info);
     paintB(); paint(); v.start();
@@ -514,7 +514,7 @@
     function tick(dt) { t += dt * 40; var d = -t; sig.setAttribute('stroke-dashoffset', d); pi.setAttribute('stroke-dashoffset', -d); }
     var lp = k.loop(root, tick);
     function btn(label, m) { var b = k.button(label, function () { mode = m; [bs, bp, bb].forEach(function (x) { x.setAttribute('aria-pressed', 'false'); }); b.setAttribute('aria-pressed', 'true'); paint(); }); return b; }
-    var bs = btn('σ donation', 'sigma'), bp = btn('π back-donation', 'pi'), bb = btn('Both (synergic)', 'both'); bb.setAttribute('aria-pressed', 'true');
+    var bs = btn(L('σ-দান', 'σ donation'), 'sigma'), bp = btn(L('π-প্ৰতিদান', 'π back-donation'), 'pi'), bb = btn(L('দুয়োটা (সম্মিলিত)', 'Both (synergic)'), 'both'); bb.setAttribute('aria-pressed', 'true');
     root.appendChild(h('div', { 'class': 'row' }, [bs, bp, bb]));
     root.appendChild(info);
     build(); if (!k.reduceMotion) lp.start();

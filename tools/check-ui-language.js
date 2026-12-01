@@ -92,8 +92,6 @@ function scan(strictOptions) {
     await page.waitForTimeout(700);
     const where = ch.id;
     add(where, await page.evaluate(scan, STRICT_OPTIONS)); pages++;
-    /* chapter chrome that only exists after interaction */
-    await page.locator('.read-mode button').first().click().catch(() => {});
     const figs = page.locator('figure.anim');
     const n = await figs.count();
     for (let i = 0; i < n; i++) {

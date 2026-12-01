@@ -42,8 +42,10 @@
     applyTheme(safeGet(THEME_KEY));
     function paint() {
       btn.textContent = currentIsDark() ? '☀' : '🌙';
-      btn.setAttribute('aria-label', currentIsDark() ? 'Switch to light theme' : 'Switch to dark theme');
+      var u = global.Chem && global.Chem.i18n && global.Chem.i18n.ui ? global.Chem.i18n.ui : function (x) { return x; };
+      btn.setAttribute('aria-label', u(currentIsDark() ? 'Switch to light theme' : 'Switch to dark theme'));
     }
+    if (global.Chem && global.Chem.i18n) global.Chem.i18n.on(paint);
     btn.addEventListener('click', function () {
       var next = currentIsDark() ? 'light' : 'dark';
       applyTheme(next); safeSet(THEME_KEY, next); paint();

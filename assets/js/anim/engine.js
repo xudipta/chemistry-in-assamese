@@ -32,27 +32,32 @@
   function h(tag, attrs, kids) { return el(false, tag, attrs, kids); }
   function s(tag, attrs, kids) { return el(true, tag, attrs, kids); }
 
+  function ui(x) { var i = global.Chem && global.Chem.i18n; return i && i.ui ? i.ui(x) : x; }   /* control labels follow the reader's language */
   function button(label, onclick, cls) {
-    return h('button', { type: 'button', 'class': 'btn ' + (cls || ''), text: label, onclick: onclick });
+    var b = h('button', { type: 'button', 'class': 'btn ' + (cls || ''), text: ui(label), onclick: onclick });
+    /* labels set later (b.textContent = 'Pause') are translated the same way */
+    var tc = Object.getOwnPropertyDescriptor(Node.prototype, 'textContent');
+    Object.defineProperty(b, 'textContent', { configurable: true, get: function () { return tc.get.call(this); }, set: function (v) { tc.set.call(this, ui(String(v))); } });
+    return b;
   }
 
   function slider(label, min, max, step, value, oninput) {
     var out = h('output', { text: String(value) });
-    var input = h('input', { type: 'range', min: min, max: max, step: step, value: value, 'aria-label': label });
+    var input = h('input', { type: 'range', min: min, max: max, step: step, value: value, 'aria-label': ui(label) });
     input.addEventListener('input', function () { out.textContent = input.value; oninput(+input.value); });
-    var wrap = h('label', { 'class': 'ctl' }, [h('span', { text: label }), input, out]);
+    var wrap = h('label', { 'class': 'ctl' }, [h('span', { text: ui(label) }), input, out]);
     return { el: wrap, input: input, out: out };
   }
 
   function select(label, options, value, onchange) {
-    var sel = h('select', { 'aria-label': label });
+    var sel = h('select', { 'aria-label': ui(label) });
     options.forEach(function (o) {
       var opt = h('option', { value: o.value, text: o.label });
       if (String(o.value) === String(value)) opt.selected = true;
       sel.appendChild(opt);
     });
     sel.addEventListener('change', function () { onchange(sel.value); });
-    return { el: h('label', { 'class': 'ctl' }, [h('span', { text: label }), sel]), select: sel };
+    return { el: h('label', { 'class': 'ctl' }, [h('span', { text: ui(label) }), sel]), select: sel };
   }
 
   /* A frame loop that only runs while started AND the host is on screen. */
@@ -99,7 +104,7 @@
 
   var kit = {
     t: t,
-    h: h, s: s, button: button, slider: slider, select: select, loop: loop,
+    h: h, s: s, ui: ui, button: button, slider: slider, select: select, loop: loop,
     cssVar: cssVar, hiDpiCanvas: hiDpiCanvas, reduceMotion: reduceMotion
   };
 

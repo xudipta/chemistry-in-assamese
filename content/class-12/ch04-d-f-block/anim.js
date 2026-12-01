@@ -7,6 +7,9 @@
   var L = A.t;   /* L(assamese, english): the string for the reader's language */
   var TAU = Math.PI * 2;
 
+  /* Assamese element names for the d-block map (first draft; needs teacher review) */
+  var ASN = {"Scandium": "স্কেণ্ডিয়াম", "Titanium": "টাইটেনিয়াম", "Vanadium": "ভেনাডিয়াম", "Chromium": "ক্ৰমিয়াম", "Manganese": "মেঙ্গানিজ", "Iron": "আইৰণ", "Cobalt": "ক'বাল্ট", "Nickel": "নিকেল", "Copper": "কপাৰ", "Zinc": "জিংক", "Yttrium": "ইট্ৰিয়াম", "Zirconium": "জিৰ্কনিয়াম", "Niobium": "নাইঅ'বিয়াম", "Molybdenum": "মলিবডেনাম", "Technetium": "টেকনেছিয়াম", "Ruthenium": "ৰুথেনিয়াম", "Rhodium": "ৰ'ডিয়াম", "Palladium": "পেলেডিয়াম", "Silver": "ৰূপ", "Cadmium": "কেডমিয়াম", "Lanthanum": "লেন্থেনাম", "Hafnium": "হেফনিয়াম", "Tantalum": "টেণ্টালাম", "Tungsten": "টাংষ্টেন", "Rhenium": "ৰেনিয়াম", "Osmium": "অছমিয়াম", "Iridium": "ইৰিডিয়াম", "Platinum": "প্লেটিনাম", "Gold": "সোণ", "Mercury": "পাৰা", "Actinium": "এক্টিনিয়াম", "Rutherfordium": "ৰাডাৰফৰ্ডিয়াম", "Dubnium": "ডুবনিয়াম", "Seaborgium": "ছিব'ৰ্গিয়াম", "Bohrium": "ব'হ্ৰিয়াম", "Hassium": "হেছিয়াম", "Meitnerium": "মেইটনেৰিয়াম", "Darmstadtium": "ডাৰ্মষ্টেটিয়াম", "Roentgenium": "ৰ'ণ্টজেনিয়াম", "Copernicium": "কপাৰ্নিছিয়াম"};
+  function enm(n) { return L(ASN[n] || n, n); }
   function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
   function sup(n) { return '<sup>' + n + '</sup>'; }
   function ionLabel(sym, q) { return sym + (q ? '<sup>' + (q > 1 ? q : '') + '+</sup>' : ''); }
@@ -75,7 +78,7 @@
     function paint() {
       var row = cur[0], col = cur[1], r = PD[row];
       var s = r.sym[col], zz = z(row, col), expected = r.s[col] === 2 || NONTR[s];
-      info.innerHTML = '<b>' + s + '</b> (' + r.en[col] + ') · Z = ' + zz + '<br>' + L('বিন্যাস', 'Configuration') + ': <span class="cfg">' + cfg(row, col) + '</span>' +
+      info.innerHTML = '<b>' + s + '</b> (' + enm(r.en[col]) + ') · Z = ' + zz + '<br>' + L('বিন্যাস', 'Configuration') + ': <span class="cfg">' + cfg(row, col) + '</span>' +
         (NONTR[s] ? '<br><b>' + L('d¹⁰ — ভূমি অৱস্থা আৰু সচৰাচৰ জাৰণ অৱস্থা (+2) দুয়োটাতে d অৰবিটেল পূৰ্ণ। গতিকে ই সংক্ৰমণশীল মৌল নহয়।', 'd¹⁰ — the d subshell is full both in the ground state and in the common oxidation state (+2). So it is not a transition element.') + '</b>' :
           (!expected ? '<br><span class="en">' + L('ব্যতিক্ৰম: ns ৰ ইলেক্ট্ৰন (n−1)d লৈ গৈছে — অৰ্ধপূৰ্ণ বা পূৰ্ণ d অৰবিটেলৰ অতিৰিক্ত স্থিৰতাৰ বাবে।', 'Exception: an ns electron has moved to (n−1)d — for the extra stability of a half-filled or filled d subshell.') + '</span>' : '<br><span class="en">' + L('সাধাৰণ বিন্যাস (n−1)d<sup>1–10</sup> ns<sup>1–2</sup> অনুসৰি।', 'Follows the general configuration (n−1)d<sup>1–10</sup> ns<sup>1–2</sup>.') + '</span>'));
       cells.forEach(function (c) { c.b.setAttribute('aria-pressed', String(c.row === row && c.col === col)); });
@@ -90,7 +93,7 @@
         var sym = r.sym[idx], b = k.button(sym, (function (rr, cc) { return function () { cur = [rr, cc]; paint(); }; })(ri, idx));
         var exc = r.s[idx] !== 2 && !NONTR[sym];
         b.style.cssText = 'padding:4px 0;min-height:36px;font-weight:700;' + (NONTR[sym] ? 'opacity:.55;' : '') + (exc ? 'border-color:var(--accent);' : '');
-        b.title = r.en[idx];
+        b.title = enm(r.en[idx]);
         cells.push({ b: b, row: ri, col: idx });
         grid.appendChild(b);
       }

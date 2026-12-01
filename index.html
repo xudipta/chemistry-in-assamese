@@ -14,27 +14,27 @@
   <link rel="stylesheet" href="assets/css/base.css">
 </head>
 <body>
-  <a class="skip" href="#grid">Skip to chapters</a>
+  <a class="skip" href="#grid" data-ui>Skip to chapters</a>
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="index.html"><img src="assets/favicon.svg" alt="" width="28" height="28"><span class="brand-name">Chemistry in Assamese</span></a>
-      <button id="theme-btn" class="icon-btn" type="button" aria-label="Toggle theme">🌙</button>
+      <a class="brand" href="index.html"><img src="assets/favicon.svg" alt="" width="28" height="28"><span class="brand-name" data-ui>Chemistry in Assamese</span></a>
+      <button id="theme-btn" class="icon-btn" type="button" aria-label="Toggle theme" data-ui-aria="Toggle theme">🌙</button>
     </div>
   </header>
   <main class="wrap">
     <section class="hero">
-      <span class="pill">Class 11–12 · AHSEC</span>
-      <h1>Chemistry in Assamese</h1>
+      <span class="pill" data-ui>Class 11–12 · AHSEC</span>
+      <h1 data-ui>Chemistry in Assamese</h1>
     <div class="en">অসমীয়াত ৰসায়ন বিজ্ঞান</div>
-    <p class="byline">by <strong>Jayashree Nath</strong>, PGT Chemistry, <a href="https://share.google/GgnJ1bgfToSeAT8KT" target="_blank" rel="noopener">Damdama Higher Secondary School</a></p>
-    <p>Higher secondary (AHSEC) chemistry, chapter by chapter. Every chapter is explained in Assamese with interactive animations you can play with. Works offline once opened.</p>
+    <p class="byline"><span data-ui>by</span> <strong data-keep>Jayashree Nath</strong>, <span data-ui>PGT Chemistry</span>, <a data-keep href="https://share.google/GgnJ1bgfToSeAT8KT" target="_blank" rel="noopener">Damdama Higher Secondary School</a></p>
+    <p data-ui>Higher secondary (AHSEC) chemistry, chapter by chapter. Every chapter is explained in Assamese with interactive animations you can play with. Works offline once opened.</p>
     </section>
-    <div id="tabs" class="tabs" role="tablist" aria-label="Class"></div>
-    <ul id="grid" class="grid"><li class="loading">Loading…</li></ul>
-    <div id="empty" class="empty" hidden>Chapters for this class are coming soon.</div>
+    <div id="tabs" class="tabs" role="tablist" aria-label="Class" data-ui-aria="Class"></div>
+    <ul id="grid" class="grid"><li class="loading" data-ui>Loading…</li></ul>
+    <div id="empty" class="empty" hidden data-ui>Chapters for this class are coming soon.</div>
   </main>
   <footer class="site-footer">
-    <div class="wrap">An educational project, not a substitute for the official textbook, and not affiliated with AHSEC or SCERT Assam. Found a mistake? Please let us know.</div>
+    <div class="wrap" data-ui>An educational project, not a substitute for the official textbook, and not affiliated with AHSEC or SCERT Assam. Found a mistake? Please let us know.</div>
   </footer>
   <script src="assets/js/core/app.js"></script>
   <script src="assets/js/core/i18n.js"></script>

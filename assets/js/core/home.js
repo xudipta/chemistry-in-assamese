@@ -13,11 +13,11 @@
   var active = null;
 
   function badge(ch) {
-    if (ch.status !== 'ready') return '<span class="badge soon">Coming soon</span>';
+    if (ch.status !== 'ready') return '<span class="badge soon">' + I.ui('Coming soon') + '</span>';
     var p = C.Progress.get(ch.id);
-    if (p.done) return '<span class="badge done">✔ Completed' + (p.quiz ? ' · Quiz ' + p.quiz.score + '/' + p.quiz.total : '') + '</span>';
-    if (p.seen) return '<span class="badge ready">● In progress</span>';
-    return '<span class="badge ready">● Ready to read</span>';
+    if (p.done) return '<span class="badge done">' + I.ui('✔ Completed') + (p.quiz ? ' · ' + I.ui('Quiz') + ' ' + p.quiz.score + '/' + p.quiz.total : '') + '</span>';
+    if (p.seen) return '<span class="badge ready">' + I.ui('● In progress') + '</span>';
+    return '<span class="badge ready">' + I.ui('● Ready to read') + '</span>';
   }
 
   function render() {
@@ -32,10 +32,10 @@
       var en = I.get() === 'en', has = (ch.langs || ['as']).indexOf('en') >= 0;
       var main = en ? ch.title.en : ch.title.as, other = en ? ch.title.as : ch.title.en;
       var inner =
-        '<span class="no">Chapter ' + ch.no + (has ? '<span class="langtag" title="English version available">EN</span>' : '') + '</span>' +
+        '<span class="no">' + I.ui('Chapter ' + ch.no) + (has ? '<span class="langtag" title="' + I.ui('English version available') + '">EN</span>' : '') + '</span>' +
         '<h3>' + C.esc(main) + '</h3>' +
         '<span class="sub"' + (en ? ' lang="as"' : '') + '>' + C.esc(other) + '</span>' +
-        (en && !has && ch.status === 'ready' ? '<span class="badge soon">English coming soon</span>' : '') + badge(ch);
+        (en && !has && ch.status === 'ready' ? '<span class="badge soon">' + I.ui('English coming soon') + '</span>' : '') + badge(ch);
       if (ch.status === 'ready') {
         li.innerHTML = '<a class="card" href="chapter.html?c=' + encodeURIComponent(ch.id) + '">' + inner + '</a>';
       } else {
@@ -50,13 +50,13 @@
         var items = cls.chapters.filter(function (ch) { return ch.part === part.n; });
         var head = document.createElement('li');
         head.className = 'part-head';
-        head.innerHTML = '<h2>' + C.esc(part.title) + '</h2>' +
-          (items.length ? (part.note ? '<span class="en">' + C.esc(part.note) + '</span>' : '') : '<span class="badge soon">Coming soon</span>');
+        head.innerHTML = '<h2>' + C.esc(I.ui(part.title)) + '</h2>' +
+          (items.length ? (part.note ? '<span class="en">' + C.esc(I.ui(part.note)) + '</span>' : '') : '<span class="badge soon">' + I.ui('Coming soon') + '</span>');
         gridEl.appendChild(head);
         if (!items.length) {
           var note = document.createElement('li');
           note.className = 'part-note';
-          note.textContent = part.title + ' chapters will be added soon.';
+          note.textContent = I.t(I.ui(part.title) + ' ৰ অধ্যায়বোৰ সোনকালে যোগ কৰা হ\'ব।', part.title + ' chapters will be added soon.');
           gridEl.appendChild(note);
         }
         items.forEach(function (ch) { gridEl.appendChild(card(ch)); });
@@ -72,13 +72,13 @@
       var b = document.createElement('button');
       b.type = 'button'; b.className = 'tab'; b.setAttribute('role', 'tab');
       b.setAttribute('aria-selected', String(c.id === active));
-      b.textContent = c.title;
+      b.textContent = I.ui(c.title);
       b.addEventListener('click', function () { active = c.id; renderTabs(); render(); });
       tabsEl.appendChild(b);
     });
   }
 
-  I.on(function () { if (catalog) render(); });
+  I.on(function () { if (catalog) { renderTabs(); render(); } });
 
   C.fetchJSON('content/catalog.json').then(function (data) {
     catalog = data;
@@ -86,6 +86,6 @@
     renderTabs(); render();
   }).catch(function (err) {
     console.error(err);
-    gridEl.innerHTML = '<li class="empty">Could not load the chapter list. Check your connection and try again.</li>';
+    gridEl.innerHTML = '<li class="empty">' + I.ui('Could not load the chapter list. Check your connection and try again.') + '</li>';
   });
 })();

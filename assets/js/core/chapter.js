@@ -12,7 +12,7 @@
   var chapterId = new URLSearchParams(location.search).get('c') || '';
   /* only allow ids like class-11/ch02-structure-of-atom */
   if (!/^class-\d+\/[a-z0-9-]+$/.test(chapterId)) {
-    root.innerHTML = '<p class="loading">Chapter not found. <a href="index.html">Back to home</a>.</p>';
+    root.innerHTML = '<p class="loading">' + I.ui('Chapter not found.') + ' <a href="index.html">' + I.ui('Back to home') + '</a>.</p>';
     return;
   }
   var base = 'content/' + chapterId + '/';
@@ -84,13 +84,13 @@
      keyboard users scroll it (the box gets focus and a label only while it actually overflows). */
   function tableBox(wrap) {
     var box = el('div', 'table-box');
-    var hint = el('div', 'table-hint', I.t('আৰু চাবলৈ সোঁফালে টানক', 'Swipe sideways to see more') + ' \u2192');
+    var hint = el('div', 'table-hint', I.ui('Swipe sideways to see more') + ' \u2192');
     hint.hidden = true; hint.setAttribute('aria-hidden', 'true');
     box.appendChild(wrap); box.appendChild(hint);
     var touched = false;
     function measure() {
       var over = wrap.scrollWidth > wrap.clientWidth + 2;
-      if (over) { wrap.setAttribute('tabindex', '0'); wrap.setAttribute('role', 'region'); wrap.setAttribute('aria-label', I.t('ৰুটি ঘূৰাই চাব পৰা তালিকা', 'Scrollable table')); }
+      if (over) { wrap.setAttribute('tabindex', '0'); wrap.setAttribute('role', 'region'); wrap.setAttribute('aria-label', I.ui('Scrollable table')); }
       else { wrap.removeAttribute('tabindex'); wrap.removeAttribute('role'); wrap.removeAttribute('aria-label'); }
       var atEnd = wrap.scrollLeft + wrap.clientWidth >= wrap.scrollWidth - 2;
       hint.hidden = !over || touched || atEnd;
@@ -188,7 +188,7 @@
       container.appendChild(card);
     });
     container.appendChild(score);
-    var again = el('button', 'btn', 'Try again');
+    var again = el('button', 'btn', I.ui('Try again'));
     again.type = 'button';
     again.addEventListener('click', function () { container.innerHTML = ''; renderQuiz(quiz, container); });
     container.appendChild(again);
@@ -197,7 +197,7 @@
   function glossaryTable() {
     var keys = Object.keys(glossary), en = shown === 'en';
     var cell = function (txt, isAs) { return '<td' + (isAs ? ' lang="as"' : '') + '>' + C.esc(txt) + '</td>'; };
-    var head = en ? ['English', 'Assamese', 'Meaning'] : ['Assamese', 'English', 'Meaning'];
+    var head = (en ? ['English', 'Assamese', 'Meaning'] : ['Assamese', 'English', 'Meaning']).map(function (x) { return I.ui(x); });
     var wrap = el('div', 'table-wrap'), t = el('table');
     t.innerHTML = '<thead><tr>' + head.map(function (h) { return '<th scope="col">' + h + '</th>'; }).join('') + '</tr></thead><tbody>' +
       keys.map(function (k) {
@@ -245,7 +245,7 @@
     });
 
     var row = el('div', 'read-mode');
-    var ex = el('button', 'btn', 'Expand all'), co = el('button', 'btn', 'Collapse all');
+    var ex = el('button', 'btn', I.ui('Expand all')), co = el('button', 'btn', I.ui('Collapse all'));
     ex.type = 'button'; co.type = 'button';
     ex.addEventListener('click', function () { setAll(true); });
     co.addEventListener('click', function () { setAll(false); });
@@ -282,8 +282,8 @@
     toggle.type = 'button';
     row.insertBefore(toggle, row.firstChild);
 
-    var bar = el('nav', 'stepper'); bar.setAttribute('aria-label', 'Section navigation');
-    var prev = el('button', 'btn', '← Previous'), next = el('button', 'btn primary', 'Next →'), label = el('span', 'step-label');
+    var bar = el('nav', 'stepper'); bar.setAttribute('aria-label', I.ui('Section navigation'));
+    var prev = el('button', 'btn', I.ui('← Previous')), next = el('button', 'btn primary', I.ui('Next →')), label = el('span', 'step-label');
     prev.type = 'button'; next.type = 'button'; label.setAttribute('aria-live', 'polite');
     bar.appendChild(prev); bar.appendChild(label); bar.appendChild(next);
     root.appendChild(bar);
@@ -293,7 +293,7 @@
       secs.forEach(function (s, k) { s.classList.toggle('step-off', mode && k !== cur); });
       chapNav.classList.toggle('step-off', mode && cur !== last);
       var h = secs[cur].querySelector('h2');
-      label.textContent = 'Section ' + (cur + 1) + ' of ' + secs.length;
+      label.textContent = I.t('অংশ ' + (cur + 1) + ' / ' + secs.length, 'Section ' + (cur + 1) + ' of ' + secs.length);
       label.title = h ? h.textContent : '';
       prev.disabled = cur === 0; next.disabled = cur === last;
       C.Progress.update(chapterId, { step: cur });
@@ -303,7 +303,7 @@
       mode = on; modeSet(on);
       document.body.classList.toggle('stepping', on);
       bar.hidden = !on;
-      toggle.textContent = on ? 'Show full chapter' : 'Read step by step';
+      toggle.textContent = I.ui(on ? 'Show full chapter' : 'Read step by step');
       toggle.setAttribute('aria-pressed', String(on));
       show(cur, scroll);
     }
@@ -317,7 +317,7 @@
 
     document.body.classList.toggle('stepping', mode);
     bar.hidden = !mode;
-    toggle.textContent = mode ? 'Show full chapter' : 'Read step by step';
+    toggle.textContent = I.ui(mode ? 'Show full chapter' : 'Read step by step');
     toggle.setAttribute('aria-pressed', String(mode));
     show(cur, false);
   }
@@ -333,17 +333,17 @@
       return { id: s.id, sec: s, title: h ? h.textContent.trim() : s.id };
     });
     var bar = el('div', 'chap-bar'); bar.hidden = true;
-    var menuBtn = el('button', 'btn chap-menu-btn', 'Sections ▾'); menuBtn.type = 'button';
+    var menuBtn = el('button', 'btn chap-menu-btn', I.ui('Sections ▾')); menuBtn.type = 'button';
     menuBtn.setAttribute('aria-expanded', 'false'); menuBtn.setAttribute('aria-controls', 'chap-menu');
     var cur = el('span', 'chap-cur'); cur.setAttribute('aria-live', 'polite');
     var prog = el('div', 'chap-progress'), fill = el('span'); prog.appendChild(fill);
-    prog.setAttribute('role', 'progressbar'); prog.setAttribute('aria-label', 'Reading progress');
+    prog.setAttribute('role', 'progressbar'); prog.setAttribute('aria-label', I.ui('Reading progress'));
     prog.setAttribute('aria-valuemin', '0'); prog.setAttribute('aria-valuemax', '100');
     bar.appendChild(menuBtn); bar.appendChild(cur); bar.appendChild(prog);
 
     function list(cls, id) {
       var nav2 = el('nav', cls); if (id) nav2.id = id;
-      nav2.setAttribute('aria-label', 'Chapter sections');
+      nav2.setAttribute('aria-label', I.ui('Chapter sections'));
       items.forEach(function (it) {
         var a = el('a', '', C.esc(it.title)); a.setAttribute('href', '#' + it.id);
         a.addEventListener('click', function (e) {
@@ -397,7 +397,7 @@
     root.innerHTML = '';
 
     var head = el('header', 'chapter-head');
-    head.appendChild(el('div', 'crumbs', '<a href="index.html">Chemistry in Assamese</a> › Class ' + ch.class + ' › Chapter ' + ch.number));
+    head.appendChild(el('div', 'crumbs', '<a href="index.html">' + I.t('অসমীয়াত ৰসায়ন', 'Chemistry in Assamese') + '</a> › ' + I.ui('Class ' + ch.class) + ' › ' + I.ui('Chapter ' + ch.number)));
     head.appendChild(el('h1', '', C.esc(en ? title.en : title.as)));
     head.appendChild(el('div', 'en', en ? '<span lang="as">' + C.esc(title.as) + '</span>' : C.esc(title.en)));
     root.appendChild(head);
@@ -409,16 +409,16 @@
     }
 
     var goals = el('div', 'box');
-    goals.appendChild(el('h2', '', 'What you will learn'));
+    goals.appendChild(el('h2', '', I.ui('What you will learn')));
     var gl = el('ul');
     ch.goals.forEach(function (g) { gl.appendChild(el('li', '', inline(g))); });
     goals.appendChild(gl);
     root.appendChild(goals);
 
-    var toc = el('nav', 'box toc'); toc.setAttribute('aria-label', 'Chapter contents');
-    toc.appendChild(el('h2', '', 'Contents'));
+    var toc = el('nav', 'box toc'); toc.setAttribute('aria-label', I.ui('Chapter contents'));
+    toc.appendChild(el('h2', '', I.ui('Contents')));
     ch.sections.forEach(function (s, i) { toc.appendChild(el('a', '', (i + 1) + '. ' + C.esc(s.title))).setAttribute('href', '#' + s.id); });
-    toc.appendChild(el('a', '', 'Quiz')).setAttribute('href', '#quiz');
+    toc.appendChild(el('a', '', I.ui('Quiz'))).setAttribute('href', '#quiz');
     root.appendChild(toc);
 
     ch.sections.forEach(function (s, i) {
@@ -433,24 +433,24 @@
 
     if (ch.summary && ch.summary.length) {
       var sum = el('section', 'sec'); sum.id = 'summary'; sum.setAttribute('lang', shown);
-      sum.appendChild(el('h2', '', 'Summary'));
+      sum.appendChild(el('h2', '', I.ui('Summary')));
       sum.appendChild(renderers.list({ items: ch.summary }));
       root.appendChild(sum);
     }
 
     if (Object.keys(glossary).length) {
       var gs = el('section', 'sec'); gs.id = 'key-terms';
-      gs.appendChild(el('h2', '', 'Key terms'));
+      gs.appendChild(el('h2', '', I.ui('Key terms')));
       gs.appendChild(glossaryTable());
       root.appendChild(gs);
     }
 
     var qs = el('section', 'sec'); qs.id = 'quiz'; qs.setAttribute('lang', shown);
-    qs.appendChild(el('h2', '', 'Quiz: test yourself'));
+    qs.appendChild(el('h2', '', I.ui('Quiz: test yourself')));
     var qbox = el('div');
     qs.appendChild(qbox);
     root.appendChild(qs);
-    if (quiz) renderQuiz(quiz, qbox); else qbox.textContent = 'Coming soon.';
+    if (quiz) renderQuiz(quiz, qbox); else qbox.textContent = I.ui('Coming soon.');
 
     /* completion + next chapter */
     var nav = el('div', 'chap-nav');
@@ -458,7 +458,7 @@
     done.type = 'button';
     function paintDone() {
       var d = C.Progress.get(chapterId).done;
-      done.textContent = d ? '✔ Completed (click to undo)' : 'Mark chapter as complete';
+      done.textContent = I.ui(d ? '✔ Completed (click to undo)' : 'Mark chapter as complete');
       done.setAttribute('aria-pressed', String(!!d));
     }
     done.addEventListener('click', function () { C.Progress.update(chapterId, { done: !C.Progress.get(chapterId).done }); paintDone(); });
@@ -467,9 +467,9 @@
     var cls = (catalog.classes || []).filter(function (c) { return 'class-' + ch.class === c.id; })[0];
     var next = cls && cls.chapters.filter(function (c) { return c.no === ch.number + 1; })[0];
     if (next && next.status === 'ready') {
-      nav.appendChild(el('a', 'btn', 'Next chapter →')).setAttribute('href', 'chapter.html?c=' + encodeURIComponent(next.id));
+      nav.appendChild(el('a', 'btn', I.ui('Next chapter →'))).setAttribute('href', 'chapter.html?c=' + encodeURIComponent(next.id));
     } else {
-      nav.appendChild(el('a', 'btn', '← All chapters')).setAttribute('href', 'index.html');
+      nav.appendChild(el('a', 'btn', I.ui('← All chapters'))).setAttribute('href', 'index.html');
     }
     root.appendChild(nav);
 
@@ -508,7 +508,7 @@
   I.on(function () { load().catch(fail); });
   function fail(err) {
     console.error(err);
-    root.innerHTML = '<p class="loading">Could not load this chapter. <a href="index.html">Back to home</a>.</p>';
+    root.innerHTML = '<p class="loading">' + I.ui('Could not load this chapter.') + ' <a href="index.html">' + I.ui('Back to home') + '</a>.</p>';
   }
   load().catch(fail);
 })();

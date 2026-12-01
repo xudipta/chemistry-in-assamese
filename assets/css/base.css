@@ -261,3 +261,5 @@ body.stepping .chap-bar { top: 57px; }
 .note-ico { flex: none; width: 20px; height: 20px; }
 .note .lbl { font-weight: 700; }
 .note-body { color: var(--text); }
+/* the Assamese title already shows in the hero heading when the page is Assamese */
+html[data-lang="as"] .hero .en { display: none; }

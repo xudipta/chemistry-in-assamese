@@ -15,6 +15,7 @@ try { ({ chromium } = require('playwright')); } catch (e) { console.error('This 
 const root = path.join(__dirname, '..');
 const catalog = JSON.parse(fs.readFileSync(path.join(root, 'content/catalog.json'), 'utf8'));
 const STRICT_OPTIONS = process.argv.includes('--options');
+const LANG = (process.argv.find((a) => a.startsWith('--lang=')) || '--lang=as').slice(7);   /* --lang=en is a sensitivity self-test: it must report lots of English */
 const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json', '.css': 'text/css', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.png': 'image/png', '.webmanifest': 'application/manifest+json' };
 
 const server = http.createServer((req, res) => {
@@ -31,8 +32,15 @@ function scan(strictOptions) {
   const ALLOW = new Set(['mol', 'log', 'bar', 'khz', 'kj', 'hz', 'nm', 'pka', 'pkb', 'pkw', 'dna', 'rna', 'ahsec', 'scert', 'assam', 'ph', 'min', 'atm', 'ppm', 'mmhg', 'exp', 'sec', 'cos', 'sin', 'tan', 'amu', 'dft']);
   const WORD = /[A-Za-z]{3,}/g;
   const out = [];
-  const keep = (e) => !!e.closest('[data-keep], [lang="en"]');
-  const english = (s) => (s.match(WORD) || []).filter((w) => !ALLOW.has(w.toLowerCase()));
+  const keep = (e) => { const k = e.closest('[data-keep], [lang="en"]'); return !!k && k !== document.documentElement; };   /* <html lang="en"> is the page default, not a marker */
+  const EL = new Set('H He Li Be B C N O F Ne Na Mg Al Si P S Cl Ar K Ca Sc Ti V Cr Mn Fe Co Ni Cu Zn Ga Ge As Se Br Kr Rb Sr Y Zr Nb Mo Tc Ru Rh Pd Ag Cd In Sn Sb Te I Xe Cs Ba La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu Hf Ta W Re Os Ir Pt Au Hg Tl Pb Bi Po At Rn Fr Ra Ac Th Pa U'.split(' '));
+  /* a chemical formula such as NaOH, LiAlH, CHCl or an orbital label such as dsp is not English */
+  const formula = (w) => {
+    if (/^[spdf]+$/.test(w)) return true;
+    const seg = (s) => !s || [2, 1].some((n) => s.length >= n && EL.has(s.slice(0, n)) && seg(s.slice(n)));
+    return /^[A-Z]/.test(w) && seg(w);
+  };
+  const english = (s) => (s.match(WORD) || []).filter((w) => !ALLOW.has(w.toLowerCase()) && !formula(w));
   const push = (kind, e, text) => {
     text = (text || '').replace(/\s+/g, ' ').trim();
     if (!text || keep(e)) return;
@@ -78,7 +86,7 @@ function scan(strictOptions) {
 
   /* home page */
   {
-    const { page } = await open('/index.html?lang=as');
+    const { page } = await open('/index.html?lang=' + LANG);
     await page.waitForSelector('.card, .grid li');
     await page.waitForTimeout(500);
     add('home', await page.evaluate(scan, STRICT_OPTIONS)); pages++;
@@ -87,7 +95,7 @@ function scan(strictOptions) {
 
   for (const cls of catalog.classes) for (const ch of cls.chapters) {
     if (ch.status !== 'ready') continue;
-    const { page } = await open(`/chapter.html?c=${ch.id}&lang=as&open=all`);
+    const { page } = await open(`/chapter.html?c=${ch.id}&lang=${LANG}&open=all`);
     await page.waitForSelector('.sec');
     await page.waitForTimeout(700);
     const where = ch.id;

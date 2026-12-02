@@ -322,6 +322,55 @@
     show(cur, false);
   }
 
+  /* ---- reading comfort panel: text size, line spacing, focus mode (settings are remembered, see Chem.comfort) ---- */
+  function setupComfort() {
+    var row = root.querySelector('.read-mode');
+    if (!row) return;
+    var K = C.comfort, c = K.get();
+    var btn = el('button', 'btn comfort-btn', 'Aa ' + I.ui('Text & spacing')); btn.type = 'button';
+    btn.setAttribute('aria-expanded', 'false'); btn.setAttribute('aria-controls', 'comfort-panel');
+    var panel = el('div', 'comfort'); panel.id = 'comfort-panel'; panel.hidden = true;
+    panel.setAttribute('role', 'group'); panel.setAttribute('aria-label', I.ui('Reading comfort settings'));
+    row.appendChild(btn); row.parentNode.insertBefore(panel, row.nextSibling);
+
+    function mk(label, cls) { var b = el('button', 'btn ' + (cls || ''), label); b.type = 'button'; return b; }
+    /* text size */
+    var r1 = el('div', 'comfort-row'); r1.appendChild(el('span', 'lbl', I.ui('Text size')));
+    var dec = mk('A\u2212'), val = el('span', 'comfort-val'), inc = mk('A+');
+    dec.setAttribute('aria-label', I.ui('Smaller text')); inc.setAttribute('aria-label', I.ui('Larger text'));
+    val.setAttribute('aria-live', 'polite');
+    r1.appendChild(dec); r1.appendChild(val); r1.appendChild(inc);
+    /* line spacing */
+    var r2 = el('div', 'comfort-row'); r2.appendChild(el('span', 'lbl', I.ui('Line spacing')));
+    var lh = { c: mk(I.ui('Compact')), n: mk(I.ui('Normal')), r: mk(I.ui('Relaxed')) };
+    Object.keys(lh).forEach(function (k) { r2.appendChild(lh[k]); lh[k].addEventListener('click', function () { c = K.set({ lh: k }); paint(); }); });
+    /* focus mode and reset */
+    var r3 = el('div', 'comfort-row'); r3.appendChild(el('span', 'lbl', I.ui('Focus mode')));
+    var fm = mk(''), reset = mk(I.ui('Reset text settings'));
+    r3.appendChild(fm); r3.appendChild(reset);
+    panel.appendChild(r1); panel.appendChild(r2); panel.appendChild(r3);
+
+    var exit = document.querySelector('.focus-exit');
+    if (!exit) { exit = el('button', 'btn primary focus-exit'); exit.type = 'button'; document.body.appendChild(exit); }
+    exit.textContent = I.ui('Exit focus mode');
+    exit.onclick = function () { c = K.set({ focus: 0 }); paint(); btn.focus(); };
+
+    function paint() {
+      var i = K.STEPS.indexOf(c.fs);
+      val.textContent = c.fs + '%';
+      dec.disabled = i <= 0; inc.disabled = i >= K.STEPS.length - 1;
+      Object.keys(lh).forEach(function (k) { lh[k].setAttribute('aria-pressed', String(c.lh === k)); });
+      fm.textContent = I.ui(c.focus ? 'On' : 'Off'); fm.setAttribute('aria-pressed', String(!!c.focus));
+      if (c.focus) document.documentElement.setAttribute('data-focus', '1'); else document.documentElement.removeAttribute('data-focus');
+    }
+    dec.addEventListener('click', function () { var i = K.STEPS.indexOf(c.fs); c = K.set({ fs: K.STEPS[Math.max(0, i - 1)] }); paint(); });
+    inc.addEventListener('click', function () { var i = K.STEPS.indexOf(c.fs); c = K.set({ fs: K.STEPS[Math.min(K.STEPS.length - 1, i + 1)] }); paint(); });
+    fm.addEventListener('click', function () { c = K.set({ focus: c.focus ? 0 : 1 }); paint(); if (c.focus) { panel.hidden = true; btn.setAttribute('aria-expanded', 'false'); } });
+    reset.addEventListener('click', function () { c = K.set({ fs: 100, lh: 'n', focus: 0 }); paint(); });
+    btn.addEventListener('click', function () { var open = panel.hidden; panel.hidden = !open; btn.setAttribute('aria-expanded', String(open)); });
+    paint();
+  }
+
   /* ---- sticky chapter bar: current section, reading progress and a "Sections" menu (side list on wide screens) ---- */
   var barScroll = null, barKey = null;
 
@@ -476,6 +525,7 @@
     setupAccordion(root.querySelector('nav.toc'));
     setupStepper(root.querySelector('nav.toc'), nav);
     setupChapterBar(root.querySelector('nav.toc'));
+    setupComfort();
     C.Progress.update(chapterId, { seen: Date.now() });
   }
 

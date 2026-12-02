@@ -53,6 +53,30 @@
     paint();
   }
 
+  /* ---- reading comfort: text size, line spacing and focus mode, remembered in this browser ---- */
+  var COMFORT_KEY = 'chem-as-comfort', FONT_STEPS = [100, 115, 130, 150], LINE = { c: 1.55, n: 1.75, r: 1.95 };
+  function readComfort() {
+    var v = {};
+    try { v = JSON.parse(safeGet(COMFORT_KEY) || '{}') || {}; } catch (e) { v = {}; }
+    return { fs: FONT_STEPS.indexOf(v.fs) >= 0 ? v.fs : 100, lh: LINE[v.lh] ? v.lh : 'n', focus: v.focus ? 1 : 0 };
+  }
+  function applyComfort(c) {
+    var r = global.document.documentElement;
+    r.style.setProperty('--fs', String(c.fs / 100));
+    r.style.setProperty('--lh', String(LINE[c.lh]));
+    r.removeAttribute('data-focus');
+  }
+  var Comfort = {
+    STEPS: FONT_STEPS,
+    get: readComfort,
+    set: function (patch) {
+      var c = Object.assign(readComfort(), patch);
+      safeSet(COMFORT_KEY, JSON.stringify(c)); applyComfort(c); return c;
+    },
+    apply: function () { applyComfort(readComfort()); }
+  };
+  Comfort.apply();
+
   function esc(s) {
     return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; });
   }
@@ -70,5 +94,5 @@
     }
   }
 
-  global.Chem = { Progress: Progress, initTheme: initTheme, esc: esc, fetchJSON: fetchJSON, registerServiceWorker: registerServiceWorker };
+  global.Chem = { Progress: Progress, comfort: Comfort, initTheme: initTheme, esc: esc, fetchJSON: fetchJSON, registerServiceWorker: registerServiceWorker };
 })(window);

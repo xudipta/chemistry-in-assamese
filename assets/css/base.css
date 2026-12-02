@@ -43,11 +43,12 @@
   --ok: #51cf66; --bad: #ff6b6b; --canvas: #0d1a16; --grid: #1c2f28; color-scheme: dark; }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; font-size: calc(100% * var(--fs, 1)); }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
 body {
   margin: 0; background: var(--bg); color: var(--text);
-  font: 17px/1.75 "Noto Sans Bengali", "Noto Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-family: "Noto Sans Bengali", "Noto Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: calc(var(--base, 17px) * var(--fs, 1)); line-height: var(--lh, 1.75);
 }
 a { color: var(--brand); }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
@@ -202,7 +203,7 @@ figure.anim figcaption { margin-top: 10px; font-size: .9rem; color: var(--muted)
 .chap-nav { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin: 28px 0; }
 footer.site-footer { border-top: 1px solid var(--border); padding: 22px 0 40px; color: var(--muted); font-size: .88rem; }
 .loading { padding: 40px 0; color: var(--muted); }
-@media (max-width: 520px) { body { font-size: 16px; } .qn-row { grid-template-columns: 1fr; } .ctl input[type="range"] { width: 100px; } }
+@media (max-width: 520px) { :root { --base: 16px; } .qn-row { grid-template-columns: 1fr; } .ctl input[type="range"] { width: 100px; } }
 
 /* ---- step-by-step reading mode ---- */
 .read-mode { margin: 14px 0 0; }
@@ -263,3 +264,19 @@ body.stepping .chap-bar { top: 57px; }
 .note-body { color: var(--text); }
 /* the Assamese title already shows in the hero heading when the page is Assamese */
 html[data-lang="as"] .hero .en { display: none; }
+
+/* ---- reading comfort: text size, line spacing, focus mode ---- */
+:root { --fs: 1; --lh: 1.75; --base: 17px; }
+.comfort-btn { white-space: nowrap; }
+.comfort { margin: 8px 0 0; padding: 12px 16px; border-radius: 12px; border: 1px solid var(--border); background: var(--surface); display: grid; gap: 12px; max-width: 70ch; }
+.comfort[hidden] { display: none; }
+.comfort-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.comfort-row > .lbl { font-weight: 700; min-width: 8.5em; }
+.comfort-val { min-width: 3.2em; text-align: center; font-weight: 700; }
+.comfort-row .btn { min-height: 40px; }
+.focus-exit { display: none; position: fixed; top: 10px; right: 10px; z-index: 40; box-shadow: var(--shadow); }
+html[data-focus] .focus-exit { display: inline-flex; align-items: center; }
+html[data-focus] .site-header, html[data-focus] .site-footer, html[data-focus] .crumbs, html[data-focus] .chapter-head + .box, html[data-focus] nav.toc, html[data-focus] .read-mode, html[data-focus] .comfort, html[data-focus] .chap-bar, html[data-focus] .side-toc, html[data-focus] .chap-menu { display: none !important; }
+html[data-focus] .box:not(.toc) { display: none; }
+html[data-focus] main { padding-top: 16px; }
+html[data-focus] section.sec { scroll-margin-top: 24px; }

@@ -24,6 +24,20 @@
   /* Interface labels (not chapter content): English text -> Assamese. Used by ui(), by the animation controls and by
      elements marked data-ui in the page. Anything not listed stays as written. First draft; needs teacher review. */
   var UI = {
+    "Text & spacing": "লিখনি আৰু ব্যৱধান",
+    "Text size": "আখৰৰ আকাৰ",
+    "Smaller text": "আখৰ সৰু কৰক",
+    "Larger text": "আখৰ ডাঙৰ কৰক",
+    "Line spacing": "শাৰীৰ ব্যৱধান",
+    "Compact": "সংকুচিত",
+    "Normal": "সাধাৰণ",
+    "Relaxed": "প্ৰশস্ত",
+    "Focus mode": "ফোকাছ ম'ড",
+    "On": "চালু",
+    "Off": "বন্ধ",
+    "Reset text settings": "ছেটিং পূৰ্ববৎ কৰক",
+    "Exit focus mode": "ফোকাছ ম'ড বন্ধ কৰক",
+    "Reading comfort settings": "পঢ়াৰ সুবিধাৰ ছেটিং",
     "Hundreds": "শতক",
     "Tens": "দশক",
     "Ones": "একক",

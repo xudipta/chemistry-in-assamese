@@ -134,6 +134,12 @@
    "title": "Types of Solutions",
    "blocks": [
     {
+     "type": "note",
+     "kind": "key",
+     "label": "Key idea",
+     "text": "A solution is a homogeneous mixture of two or more substances; the state of the solvent decides whether it is gaseous, liquid or solid."
+    },
+    {
      "type": "p",
      "text": "A homogeneous mixture of two or more substances is called a [[solution]]. The component present in the larger amount is the [[solvent]], and the other (or others) dissolved in the solvent is the [[solute]]. The state of the solvent decides whether the solution is gaseous, liquid or solid. In this chapter we shall discuss only a [[binary]], with two components, and especially liquid solutions."
     },
@@ -209,6 +215,12 @@
    "title": "Expressing the Concentration of Solutions",
    "blocks": [
     {
+     "type": "note",
+     "kind": "key",
+     "label": "Key idea",
+     "text": "Concentration says in numbers how much solute a solution contains; it can be expressed in several units."
+    },
+    {
      "type": "p",
      "text": "Expressing in numbers how much solute a solution contains is called concentration. There are several units for it:"
     },
@@ -269,6 +281,12 @@
    "id": "solubility",
    "title": "Solubility",
    "blocks": [
+    {
+     "type": "note",
+     "kind": "key",
+     "label": "Key idea",
+     "text": "Solubility is the maximum amount of a substance that dissolves in a given amount of solvent at a given temperature; it depends on the nature of the substances, the temperature and the pressure."
+    },
     {
      "type": "p",
      "text": "The maximum amount of a substance that can dissolve in a given amount of solvent at a given temperature is called the solubility of that substance. It depends on the nature of the solute and the solvent, the temperature and the pressure."
@@ -381,6 +399,12 @@
    "title": "Vapour Pressure of Liquid Solutions and Raoult's Law",
    "blocks": [
     {
+     "type": "note",
+     "kind": "key",
+     "label": "Key idea",
+     "text": "In a solution of volatile liquids the partial vapour pressure of each component is proportional to its mole fraction — this is Raoult's law."
+    },
+    {
      "type": "p",
      "text": "A solution may contain more than one [[volatile]] component. When a solution of two volatile liquid components 1 and 2 is kept in a closed vessel, after some time an equilibrium of evaporation and condensation is established. Let the partial vapour pressures of components 1 and 2 be p_{1} and p_{2}, and their mole fractions x_{1} and x_{2}."
     },
@@ -429,6 +453,12 @@
    "id": "ideal",
    "title": "Ideal and Non-ideal Solutions",
    "blocks": [
+    {
+     "type": "note",
+     "kind": "key",
+     "label": "Key idea",
+     "text": "An ideal solution obeys Raoult's law over the whole range of concentration; a non-ideal solution has a vapour pressure higher (positive deviation) or lower (negative deviation) than the law gives."
+    },
     {
      "type": "p",
      "text": "Solutions that obey Raoult's law over the whole range of concentration are called [[ideal]]. Those that do not are **non-ideal solutions**. The actual vapour pressure of a non-ideal solution is higher (positive deviation) or lower (negative deviation) than the value given by Raoult's law."
@@ -510,6 +540,12 @@
    "id": "colligative",
    "title": "Colligative Properties and Determination of Molar Mass",
    "blocks": [
+    {
+     "type": "note",
+     "kind": "key",
+     "label": "Key idea",
+     "text": "Colligative properties depend on the number of solute particles, not on their nature; there are four — relative lowering of vapour pressure, elevation of boiling point, depression of freezing point and osmotic pressure."
+    },
     {
      "type": "p",
      "text": "When a non-volatile solute is dissolved in a solvent, some properties of the solution change. The change depends on the **number of solute particles** and not on their nature. Such properties are called [[colligative]]. There are four: (i) relative lowering of vapour pressure, (ii) elevation of boiling point, (iii) depression of freezing point and (iv) osmotic pressure. By measuring these properties the molar mass of the solute can be found."
@@ -678,6 +714,12 @@
    "id": "abnormal",
    "title": "Abnormal Molar Mass",
    "blocks": [
+    {
+     "type": "note",
+     "kind": "key",
+     "label": "Key idea",
+     "text": "If solute molecules dissociate or associate in solution, the number of particles changes, so the colligative properties change and the molar mass obtained differs from the true value."
+    },
     {
      "type": "p",
      "text": "The equations for colligative properties assume that the solute molecules neither associate nor dissociate in the solution. But some solutes break up into ions in solution (dissociation) or their molecules join to form larger particles (association). Then the number of particles changes and so does the value of the colligative property. As a result the molar mass obtained differs from the true value; this is called [[abnormal-mass]]."

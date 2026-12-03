@@ -30,7 +30,7 @@
 | `list` | `items[]`, optional `ordered: true` |
 | `table` | `head[]`, `rows[][]` (every row as long as `head`) |
 | `formula` | `label`, `text` (use `\n` for a line break) |
-| `note` | `text`, optional `label`; optional `kind`: `example`, `remember`, `exam` (exam tip), `warn` (careful) or `try` ("try it yourself"). Without `kind` the style is chosen from the label ("Example …", "Remember", "Careful …"), otherwise it is "remember". |
+| `note` | `text`, optional `label`; optional `kind`: `key` (the one-line **Key idea** at the top of a section, label "Key idea" / "মূল কথা"), `example`, `remember`, `exam` (exam tip), `warn` (careful) or `try` ("try it yourself"). Without `kind` the style is chosen from the label ("Example …", "Remember", "Careful …"), otherwise it is "remember". |
 | `anim` | `name` (registered in `anim.js`), `title`, `caption` |
 
 ### Inline markup (inside any text)

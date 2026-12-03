@@ -145,6 +145,12 @@
    "title": "Electrochemical Cells",
    "blocks": [
     {
+     "type": "note",
+     "kind": "key",
+     "label": "Key idea",
+     "text": "The energy of a spontaneous chemical reaction can be converted into electrical energy, and electrical energy can drive a non-spontaneous reaction — electrochemistry studies both."
+    },
+    {
      "type": "p",
      "text": "The energy released in a spontaneous chemical reaction can be converted into electrical energy; conversely, electrical energy can be used to bring about a non-spontaneous reaction. The study of both processes is electrochemistry. It is used in batteries, fuel cells, and the extraction and purification of metals. Even the signals in our nerves are basically electrochemical processes."
     },
@@ -184,6 +190,12 @@
    "id": "galvanic",
    "title": "Galvanic Cells and Electrode Potential",
    "blocks": [
+    {
+     "type": "note",
+     "kind": "key",
+     "label": "Key idea",
+     "text": "In a galvanic cell oxidation takes place at the anode and reduction at the cathode; the anode is negative, the cathode positive, and electrons flow through the external wire from anode to cathode."
+    },
     {
      "type": "p",
      "text": "The cell reaction can be split into two half reactions. In the Daniell cell:"
@@ -293,6 +305,12 @@
    "title": "The Nernst Equation",
    "blocks": [
     {
+     "type": "note",
+     "kind": "key",
+     "label": "Key idea",
+     "text": "The Nernst equation gives the cell potential when ion concentrations are not 1 M; at equilibrium E = 0, and the equilibrium constant can be calculated from E°."
+    },
+    {
      "type": "p",
      "text": "In the discussion above we assumed the ion concentrations to be 1 M. In reality the concentration can be anything. The [[nernst]] expresses this change. For the reaction a A + b B → c C + d D:"
     },
@@ -337,6 +355,12 @@
    "id": "conductance",
    "title": "Conductance of Electrolytic Solutions",
    "blocks": [
+    {
+     "type": "note",
+     "kind": "key",
+     "label": "Key idea",
+     "text": "In an electrolytic solution electricity is conducted by the movement of ions; a few quantities are needed to describe this."
+    },
     {
      "type": "p",
      "text": "In an electrolytic solution electricity is conducted by the movement of ions. To understand this we must become familiar with some quantities:"
@@ -495,6 +519,12 @@
    "title": "Electrolysis and Faraday's Laws",
    "blocks": [
     {
+     "type": "note",
+     "kind": "key",
+     "label": "Key idea",
+     "text": "Electrolysis brings about a chemical reaction with an external current; by Faraday's first law the amount of reaction at an electrode is proportional to the quantity of electricity passed."
+    },
+    {
      "type": "p",
      "text": "Bringing about a chemical reaction by passing an external electric current in an [[electrolytic-cell]] is called **electrolysis**. If two copper plates are dipped in copper sulphate solution and a DC potential is applied, at the cathode Cu²⁺ + 2e⁻ → Cu (copper is deposited) and at the anode Cu → Cu²⁺ + 2e⁻ (copper dissolves). By this principle pure copper is obtained from impure copper (impure copper as anode, pure copper as cathode). Very reactive metals such as Na, Mg and Al are also extracted by electrolysis of molten salts or oxides (for Al, Al₂O₃ mixed with cryolite)."
     },
@@ -560,6 +590,12 @@
    "title": "Batteries",
    "blocks": [
     {
+     "type": "note",
+     "kind": "key",
+     "label": "Key idea",
+     "text": "Cells connected in series form a battery; a primary battery cannot be reused, while a secondary battery can be recharged and used many times."
+    },
+    {
      "type": "p",
      "text": "When one or more cells are connected in series a [[battery]] is obtained. A good battery is light and small, and its potential should stay nearly constant during use. They are of two kinds:"
     },
@@ -622,6 +658,12 @@
    "title": "Fuel Cells",
    "blocks": [
     {
+     "type": "note",
+     "kind": "key",
+     "label": "Key idea",
+     "text": "A fuel cell converts the combustion energy of a fuel directly into electrical energy; it is more efficient than a thermal power station (the hydrogen–oxygen cell makes only water)."
+    },
+    {
      "type": "p",
      "text": "In a thermal power station fuel is burnt to give heat, from which steam is made and electricity is produced with a turbine; the efficiency is low (about 40 %) and the pollution is high. A galvanic cell in which the energy of combustion of a fuel such as H₂, CH₄ or methanol is converted directly into electrical energy is called a [[fuel-cell]]. Fuel and oxidising agent are supplied continuously and the products are allowed to leave, so it keeps working all the time."
     },
@@ -651,6 +693,12 @@
    "id": "corrosion",
    "title": "Corrosion",
    "blocks": [
+    {
+     "type": "note",
+     "kind": "key",
+     "label": "Key idea",
+     "text": "Corrosion is an electrochemical phenomenon — one spot on iron acts as the anode and another as the cathode of a tiny galvanic cell, and in the presence of water and air rust forms."
+    },
     {
      "type": "p",
      "text": "As a result of [[corrosion]] an oxide or another salt forms on the surface of a metal: rust on iron, tarnishing on silver, a green deposit on copper, and so on. As a result bridges, railway lines, ships and so on are damaged, and the country loses crores of rupees every year. It is an **electrochemical phenomenon**."

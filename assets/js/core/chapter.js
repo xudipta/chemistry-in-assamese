@@ -63,8 +63,9 @@
   document.addEventListener('mouseout', function (e) { var t = e.target.closest && e.target.closest('.term'); if (t) t.classList.remove('dismissed'); });
   document.addEventListener('focusin', function (e) { var t = e.target.closest && e.target.closest('.term'); if (t) t.classList.remove('dismissed'); });
 
-  /* callout kinds: example, remember, exam (exam tip), warn, try. A note may set "kind"; otherwise it is read from its label. */
+  /* callout kinds: key (key idea of a section), example, remember, exam (exam tip), warn, try. A note may set "kind"; otherwise it is read from its label. */
   var NOTE_ICON = {
+    key: '<svg class="note-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.4 5.9.9-4.3 4.1 1 5.9L12 16.5 6.8 19.3l1-5.9L3.5 9.3l5.9-.9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>',
     example: '<svg class="note-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h7a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4zM20 5h-7v14a2 2 0 0 1 2-2h5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>',
     remember: '<svg class="note-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>',
     exam: '<svg class="note-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>',
@@ -123,7 +124,7 @@
     },
     note: function (b) {
       var kind = noteKind(b);
-      var label = b.label || ({ try: I.t('নিজে কৰি চাওক', 'Try it yourself'), exam: I.t('পৰীক্ষাৰ বাবে', 'Exam tip'), warn: I.t('সাৱধান', 'Careful'), example: I.t('উদাহৰণ', 'Example') }[kind] || I.t('মনত ৰাখিব', 'Remember'));
+      var label = b.label || ({ key: I.ui('Key idea'), try: I.t('নিজে কৰি চাওক', 'Try it yourself'), exam: I.t('পৰীক্ষাৰ বাবে', 'Exam tip'), warn: I.t('সাৱধান', 'Careful'), example: I.t('উদাহৰণ', 'Example') }[kind] || I.t('মনত ৰাখিব', 'Remember'));
       var n = el('div', 'note ' + kind);
       n.appendChild(el('div', 'note-head', NOTE_ICON[kind] + '<span class="lbl">' + inline(label) + '</span>'));
       n.appendChild(el('div', 'note-body', inline(b.text)));

@@ -247,12 +247,14 @@ body.stepping .chap-bar { top: 57px; }
 @media print { .chap-bar, .chap-menu, .side-toc { display: none !important; } }
 
 /* ---- callouts: example / remember / exam tip / careful / try it (icon + colour + label, never colour alone) ---- */
-:root { --c-example: #1b5fa6; --c-remember: #0b6b61; --c-exam: #8a5300; --c-warn: #b02a12; --c-try: #6a3fa3; }
+:root { --c-key: #3b45b5; --c-example: #1b5fa6; --c-remember: #0b6b61; --c-exam: #8a5300; --c-warn: #b02a12; --c-try: #6a3fa3; }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) { --c-example: #8cc0f5; --c-remember: #5ee0cf; --c-exam: #f2c46a; --c-warn: #ff9b85; --c-try: #cdb0f2; }
+  :root:not([data-theme="light"]) { --c-key: #aab4ff; --c-example: #8cc0f5; --c-remember: #5ee0cf; --c-exam: #f2c46a; --c-warn: #ff9b85; --c-try: #cdb0f2; }
 }
-:root[data-theme="dark"] { --c-example: #8cc0f5; --c-remember: #5ee0cf; --c-exam: #f2c46a; --c-warn: #ff9b85; --c-try: #cdb0f2; }
+:root[data-theme="dark"] { --c-key: #aab4ff; --c-example: #8cc0f5; --c-remember: #5ee0cf; --c-exam: #f2c46a; --c-warn: #ff9b85; --c-try: #cdb0f2; }
 .note { --c: var(--c-remember); margin: 14px 0; padding: 10px 16px 12px; border-radius: 12px; background: color-mix(in srgb, var(--c) 9%, var(--surface)); border: 1px solid color-mix(in srgb, var(--c) 35%, var(--border)); border-left: 5px solid var(--c); max-width: 70ch; }
+.note.key { --c: var(--c-key); background: color-mix(in srgb, var(--c) 12%, var(--surface)); border-left-width: 6px; margin-top: 10px; }
+.note.key .note-body { font-weight: 600; }
 .note.example { --c: var(--c-example); }
 .note.remember { --c: var(--c-remember); }
 .note.exam { --c: var(--c-exam); }

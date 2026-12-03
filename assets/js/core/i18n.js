@@ -24,6 +24,7 @@
   /* Interface labels (not chapter content): English text -> Assamese. Used by ui(), by the animation controls and by
      elements marked data-ui in the page. Anything not listed stays as written. First draft; needs teacher review. */
   var UI = {
+    "Key idea": "মূল কথা",
     "Text & spacing": "লিখনি আৰু ব্যৱধান",
     "Text size": "আখৰৰ আকাৰ",
     "Smaller text": "আখৰ সৰু কৰক",

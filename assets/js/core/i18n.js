@@ -24,6 +24,10 @@
   /* Interface labels (not chapter content): English text -> Assamese. Used by ui(), by the animation controls and by
      elements marked data-ui in the page. Anything not listed stays as written. First draft; needs teacher review. */
   var UI = {
+    "Physical chemistry": "ভৌতিক ৰসায়ন",
+    "Inorganic chemistry": "অজৈৱ ৰসায়ন",
+    "Organic chemistry": "জৈৱ ৰসায়ন",
+    "General chemistry": "সাধাৰণ ৰসায়ন",
     "Key idea": "মূল কথা",
     "Text & spacing": "লিখনি আৰু ব্যৱধান",
     "Text size": "আখৰৰ আকাৰ",

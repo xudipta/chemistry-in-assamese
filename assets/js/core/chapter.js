@@ -448,6 +448,11 @@
 
     var head = el('header', 'chapter-head');
     head.appendChild(el('div', 'crumbs', '<a href="index.html">' + I.t('অসমীয়াত ৰসায়ন', 'Chemistry in Assamese') + '</a> › ' + I.ui('Class ' + ch.class) + ' › ' + I.ui('Chapter ' + ch.number)));
+    var entry = null;
+    (catalog.classes || []).forEach(function (c) { c.chapters.forEach(function (x) { if (x.id === chapterId) entry = x; }); });
+    var area = entry && C.AREAS[entry.area] ? entry.area : 'general';
+    head.setAttribute('data-area', area);
+    head.appendChild(el('div', 'area-row', '<span class="ico">' + C.icon(entry && entry.icon) + '</span><span class="area-chip">' + I.ui(C.AREAS[area]) + '</span>'));
     head.appendChild(el('h1', '', C.esc(en ? title.en : title.as)));
     head.appendChild(el('div', 'en', en ? '<span lang="as">' + C.esc(title.as) + '</span>' : C.esc(title.en)));
     root.appendChild(head);

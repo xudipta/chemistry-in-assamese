@@ -311,12 +311,16 @@
         {
           "id": "class-11/ch13-hydrocarbons",
           "no": 13,
-          "status": "soon",
+          "status": "ready",
           "title": {
             "as": "হাইড্ৰ'কাৰ্বন",
             "en": "Hydrocarbons"
           },
-          "part": 2
+          "part": 2,
+          "langs": [
+            "as",
+            "en"
+          ]
         },
         {
           "id": "class-11/ch14-environmental-chemistry",

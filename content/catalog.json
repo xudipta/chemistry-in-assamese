@@ -286,12 +286,16 @@
         {
           "id": "class-11/ch11-p-block",
           "no": 11,
-          "status": "soon",
+          "status": "ready",
           "title": {
             "as": "p-গোষ্ঠীৰ মৌলসমূহ",
             "en": "The p-Block Elements"
           },
-          "part": 2
+          "part": 2,
+          "langs": [
+            "as",
+            "en"
+          ]
         },
         {
           "id": "class-11/ch12-organic-basics",

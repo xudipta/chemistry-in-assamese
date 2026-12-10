@@ -300,7 +300,8 @@
         {
           "id": "class-11/ch12-organic-basics",
           "no": 12,
-          "status": "soon",
+          "status": "ready",
+          "langs": ["as", "en"],
           "title": {
             "as": "জৈৱ ৰসায়ন- কিছুমান মূলনীতি আৰু কৌশল",
             "en": "Organic Chemistry: Some Basic Principles and Techniques"

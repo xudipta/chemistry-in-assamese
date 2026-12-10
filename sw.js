@@ -1,7 +1,7 @@
 /* Service worker: makes the site work offline.
    Network-first, so a new deploy shows up as soon as you are online; the cache is the offline fallback.
    Bump VERSION to drop old caches after a big change. */
-const VERSION = 'chem-as-v44';
+const VERSION = 'chem-as-v45';
 const SHELL = [
   './', 'index.html', 'chapter.html', 'manifest.webmanifest',
   'assets/css/base.css',
@@ -55,6 +55,11 @@ const SHELL = [
   'content/class-11/ch10-s-block/chapter.en.json',
   'content/class-11/ch10-s-block/quiz.en.json',
   'content/class-11/ch10-s-block/anim.js',
+  'content/class-11/ch12-organic-basics/chapter.json',
+  'content/class-11/ch12-organic-basics/quiz.json',
+  'content/class-11/ch12-organic-basics/chapter.en.json',
+  'content/class-11/ch12-organic-basics/quiz.en.json',
+  'content/class-11/ch12-organic-basics/anim.js',
   'content/class-11/ch14-environmental-chemistry/chapter.json',
   'content/class-11/ch14-environmental-chemistry/quiz.json',
   'content/class-11/ch14-environmental-chemistry/chapter.en.json',

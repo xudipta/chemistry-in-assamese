@@ -1,0 +1,246 @@
+{
+  "questions": [
+    {
+      "q": "What is the general formula of alkynes?",
+      "options": [
+        "CₙH₂ₙ₊₂",
+        "CₙH₂ₙ",
+        "CₙH₂ₙ₋₂",
+        "CₙHₙ"
+      ],
+      "answer": 2,
+      "explain": "The C≡C triple bond means four H fewer than the corresponding alkane: CₙH₂ₙ₋₂ (e.g. C₂H₂)."
+    },
+    {
+      "q": "Which isomer of C₅H₁₂ has the lowest boiling point?",
+      "options": [
+        "pentane",
+        "2-methylbutane",
+        "2,2-dimethylpropane",
+        "all three are the same"
+      ],
+      "answer": 2,
+      "explain": "More branching makes the molecule spherical and lowers the area of contact: 309.1 K, 300.9 K and 282.5 K."
+    },
+    {
+      "q": "Which of these cannot be made by the Wurtz reaction?",
+      "options": [
+        "methane",
+        "ethane",
+        "n-butane",
+        "n-hexane"
+      ],
+      "answer": 0,
+      "explain": "Two alkyl groups join in the Wurtz reaction, so the product has at least two carbons."
+    },
+    {
+      "q": "What is formed when sodium butanoate is heated with soda lime?",
+      "options": [
+        "butane",
+        "propane",
+        "hexane",
+        "ethane"
+      ],
+      "answer": 1,
+      "explain": "Decarboxylation removes CO₂ and one carbon: CH₃CH₂CH₂COONa → CH₃CH₂CH₃ (Example 13.6)."
+    },
+    {
+      "q": "What is the energy difference between the eclipsed and staggered conformations of ethane?",
+      "options": [
+        "1.25 kJ mol⁻¹",
+        "12.5 kJ mol⁻¹",
+        "125 kJ mol⁻¹",
+        "284 kJ mol⁻¹"
+      ],
+      "answer": 1,
+      "explain": "Only 12.5 kJ mol⁻¹; so rotation is almost free at room temperature and the conformers cannot be separated."
+    },
+    {
+      "q": "Why is a little ethane formed when methane is chlorinated?",
+      "options": [
+        "in the initiation step",
+        "in a propagation step",
+        "two •CH₃ combine in a termination step",
+        "by the decomposition of Cl₂"
+      ],
+      "answer": 2,
+      "explain": "•CH₃ + •CH₃ → CH₃–CH₃ is a chain-termination step."
+    },
+    {
+      "q": "What is the order of ease of removing H in the halogenation of alkanes?",
+      "options": [
+        "1° > 2° > 3°",
+        "3° > 2° > 1°",
+        "2° > 3° > 1°",
+        "all equal"
+      ],
+      "answer": 1,
+      "explain": "Tertiary H is removed most easily, because the 3° free radical is the most stable."
+    },
+    {
+      "q": "Which of these shows geometrical isomerism?",
+      "options": [
+        "but-1-ene",
+        "2-methylpropene",
+        "but-2-ene",
+        "propene"
+      ],
+      "answer": 2,
+      "explain": "Both double-bond carbons of but-2-ene carry two different groups (CH₃ and H); the others have two identical groups on one carbon."
+    },
+    {
+      "q": "Why does cis-but-2-ene boil higher (277 K) than the trans isomer (274 K)?",
+      "options": [
+        "it has a larger molar mass",
+        "it is polar (μ = 0.33 D), the trans isomer is not",
+        "it forms hydrogen bonds",
+        "it packs better in a crystal"
+      ],
+      "answer": 1,
+      "explain": "In the trans isomer the bond dipoles cancel (μ = 0); the cis isomer is polar, and dipole–dipole attraction raises its boiling point."
+    },
+    {
+      "q": "What does partial reduction of but-2-yne over Lindlar's catalyst give?",
+      "options": [
+        "trans-but-2-ene",
+        "cis-but-2-ene",
+        "butane",
+        "but-1-ene"
+      ],
+      "answer": 1,
+      "explain": "Lindlar's catalyst gives the cis-alkene; Na in liquid NH₃ gives the trans-alkene."
+    },
+    {
+      "q": "What is the main product of propene and HBr in the presence of benzoyl peroxide?",
+      "options": [
+        "2-bromopropane",
+        "1-bromopropane",
+        "1,2-dibromopropane",
+        "propane"
+      ],
+      "answer": 1,
+      "explain": "Peroxide (Kharash) effect: Br• adds to the end carbon to give the more stable 2° radical — the anti-Markovnikov product."
+    },
+    {
+      "q": "Why is there no peroxide effect with HCl?",
+      "options": [
+        "the H–Cl bond (430.5 kJ mol⁻¹) is too strong for the radicals to break",
+        "HCl is a gas",
+        "Cl• is very stable",
+        "HCl is not acidic"
+      ],
+      "answer": 0,
+      "explain": "H–Cl (430.5) is much stronger than H–Br (363.7 kJ mol⁻¹), so the free-radical chain does not start."
+    },
+    {
+      "q": "What are the products of ozonolysis of 2-methylpropene?",
+      "options": [
+        "two molecules of ethanal",
+        "propan-2-one and methanal",
+        "propanal and methanal",
+        "ethanoic acid"
+      ],
+      "answer": 1,
+      "explain": "Cutting the C=C of (CH₃)₂C=CH₂ gives (CH₃)₂C=O (propan-2-one) and HCHO (methanal)."
+    },
+    {
+      "q": "What is Baeyer's reagent?",
+      "options": [
+        "acidic K₂Cr₂O₇",
+        "Br₂ in CCl₄",
+        "cold, dilute, alkaline KMnO₄",
+        "ammoniacal AgNO₃"
+      ],
+      "answer": 2,
+      "explain": "Cold dilute alkaline KMnO₄ oxidises alkenes to glycols and loses its purple colour — a test for unsaturation."
+    },
+    {
+      "q": "Which of ethane, ethene and ethyne is the most acidic, and why?",
+      "options": [
+        "ethane — sp³ carbon",
+        "ethene — π bond",
+        "ethyne — 50% s-character of sp carbon",
+        "all three are equal"
+      ],
+      "answer": 2,
+      "explain": "Higher s-character makes carbon more electronegative, so the H of C–H leaves more easily as a proton."
+    },
+    {
+      "q": "Which gas is given off when calcium carbide reacts with water?",
+      "options": [
+        "methane",
+        "ethene",
+        "ethyne",
+        "hydrogen"
+      ],
+      "answer": 2,
+      "explain": "CaC₂ + 2H₂O → Ca(OH)₂ + C₂H₂ (ethyne, acetylene)."
+    },
+    {
+      "q": "What does hydration of propyne with Hg²⁺/H⁺ at 333 K give?",
+      "options": [
+        "propanal",
+        "propanone",
+        "propan-1-ol",
+        "propanoic acid"
+      ],
+      "answer": 1,
+      "explain": "By Markovnikov's rule the OH goes to the middle carbon; the enol tautomerises to CH₃COCH₃."
+    },
+    {
+      "q": "What is the length of the C–C bonds in benzene?",
+      "options": [
+        "alternately 154 and 133 pm",
+        "all 139 pm",
+        "all 120 pm",
+        "all 154 pm"
+      ],
+      "answer": 1,
+      "explain": "Delocalisation of the π electrons makes all six bonds equal — 139 pm, between single and double."
+    },
+    {
+      "q": "By Hückel's rule, which of these is aromatic?",
+      "options": [
+        "cyclooctatetraene",
+        "cyclopentadienyl anion",
+        "cyclopentadiene",
+        "cyclobutadiene"
+      ],
+      "answer": 1,
+      "explain": "The cyclopentadienyl anion is planar, fully delocalised and has 6 π electrons (4n + 2, n = 1). The others have 8 or 4 π electrons, or an sp³ carbon."
+    },
+    {
+      "q": "What is the electrophile in the nitration of benzene?",
+      "options": [
+        "NO₂⁻",
+        "NO₂⁺",
+        "NO₃⁻",
+        "HNO₃"
+      ],
+      "answer": 1,
+      "explain": "H₂SO₄ protonates HNO₃, which loses water to give the nitronium ion NO₂⁺."
+    },
+    {
+      "q": "What kind of group is –NO₂ on a benzene ring?",
+      "options": [
+        "o/p-directing, activating",
+        "o/p-directing, deactivating",
+        "m-directing, deactivating",
+        "m-directing, activating"
+      ],
+      "answer": 2,
+      "explain": "The strong –I and –R effects of –NO₂ lower the ring's electron density, especially at o- and p-; so it is m-directing and deactivating."
+    },
+    {
+      "q": "How many σ and π bonds are there in octa-1,3,5,7-tetraene (C₈H₁₀)?",
+      "options": [
+        "17 σ, 4 π",
+        "18 σ, 4 π",
+        "13 σ, 8 π",
+        "21 σ, 4 π"
+      ],
+      "answer": 0,
+      "explain": "7 C–C σ + 10 C–H σ = 17 σ; 4 π in the four double bonds (Example 13.8)."
+    }
+  ]
+}

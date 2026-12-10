@@ -27,7 +27,9 @@
             "as",
             "en"
           ],
-          "part": 1
+          "part": 1,
+          "area": "physical",
+          "icon": "flask"
         },
         {
           "id": "class-12/ch02-electrochemistry",
@@ -41,7 +43,9 @@
             "as",
             "en"
           ],
-          "part": 1
+          "part": 1,
+          "area": "physical",
+          "icon": "bolt"
         },
         {
           "id": "class-12/ch03-chemical-kinetics",
@@ -55,7 +59,9 @@
             "as",
             "en"
           ],
-          "part": 1
+          "part": 1,
+          "area": "physical",
+          "icon": "timer"
         },
         {
           "id": "class-12/ch04-d-f-block",
@@ -69,7 +75,9 @@
             "as",
             "en"
           ],
-          "part": 1
+          "part": 1,
+          "area": "inorganic",
+          "icon": "grid"
         },
         {
           "id": "class-12/ch05-coordination-compounds",
@@ -83,7 +91,9 @@
           "langs": [
             "as",
             "en"
-          ]
+          ],
+          "area": "inorganic",
+          "icon": "hub"
         },
         {
           "id": "class-12/ch06-haloalkanes-haloarenes",
@@ -97,7 +107,9 @@
           "langs": [
             "as",
             "en"
-          ]
+          ],
+          "area": "organic",
+          "icon": "ring"
         },
         {
           "id": "class-12/ch07-alcohols-phenols-ethers",
@@ -111,7 +123,9 @@
           "langs": [
             "as",
             "en"
-          ]
+          ],
+          "area": "organic",
+          "icon": "drop"
         },
         {
           "id": "class-12/ch08-aldehydes-ketones-acids",
@@ -125,7 +139,9 @@
           "langs": [
             "as",
             "en"
-          ]
+          ],
+          "area": "organic",
+          "icon": "carbonyl"
         },
         {
           "id": "class-12/ch09-amines",
@@ -139,7 +155,9 @@
           "langs": [
             "as",
             "en"
-          ]
+          ],
+          "area": "organic",
+          "icon": "amine"
         },
         {
           "id": "class-12/ch10-biomolecules",
@@ -153,7 +171,9 @@
           "langs": [
             "as",
             "en"
-          ]
+          ],
+          "area": "organic",
+          "icon": "dna"
         }
       ]
     },
@@ -173,7 +193,9 @@
           "langs": [
             "as",
             "en"
-          ]
+          ],
+          "area": "physical",
+          "icon": "scale"
         },
         {
           "id": "class-11/ch02-structure-of-atom",
@@ -187,7 +209,9 @@
           "langs": [
             "as",
             "en"
-          ]
+          ],
+          "area": "physical",
+          "icon": "atom"
         },
         {
           "id": "class-11/ch03-periodic-classification",
@@ -201,7 +225,9 @@
           "langs": [
             "as",
             "en"
-          ]
+          ],
+          "area": "inorganic",
+          "icon": "grid"
         },
         {
           "id": "class-11/ch04-chemical-bonding",
@@ -215,7 +241,9 @@
           "langs": [
             "as",
             "en"
-          ]
+          ],
+          "area": "inorganic",
+          "icon": "link"
         },
         {
           "id": "class-11/ch05-thermodynamics",
@@ -229,7 +257,9 @@
           "langs": [
             "as",
             "en"
-          ]
+          ],
+          "area": "physical",
+          "icon": "thermometer"
         },
         {
           "id": "class-11/ch06-equilibrium",
@@ -243,7 +273,9 @@
           "langs": [
             "as",
             "en"
-          ]
+          ],
+          "area": "physical",
+          "icon": "equilibrium"
         },
         {
           "id": "class-11/ch08-redox",
@@ -254,6 +286,8 @@
             "en": "Redox Reactions"
           },
           "part": 2,
+          "area": "physical",
+          "icon": "swap",
           "langs": [
             "as",
             "en"
@@ -268,6 +302,8 @@
             "en": "Hydrogen"
           },
           "part": 2,
+          "area": "inorganic",
+          "icon": "atom",
           "langs": [
             "as",
             "en"
@@ -282,6 +318,8 @@
             "en": "The s-Block Elements"
           },
           "part": 2,
+          "area": "inorganic",
+          "icon": "grid",
           "langs": [
             "as",
             "en"
@@ -296,6 +334,8 @@
             "en": "The p-Block Elements"
           },
           "part": 2,
+          "area": "inorganic",
+          "icon": "grid",
           "langs": [
             "as",
             "en"
@@ -310,7 +350,9 @@
             "as": "জৈৱ ৰসায়ন- কিছুমান মূলনীতি আৰু কৌশল",
             "en": "Organic Chemistry: Some Basic Principles and Techniques"
           },
-          "part": 2
+          "part": 2,
+          "area": "organic",
+          "icon": "ring"
         },
         {
           "id": "class-11/ch13-hydrocarbons",
@@ -321,6 +363,8 @@
             "en": "Hydrocarbons"
           },
           "part": 2,
+          "area": "organic",
+          "icon": "chain",
           "langs": [
             "as",
             "en"
@@ -335,6 +379,8 @@
             "en": "Environmental Chemistry"
           },
           "part": 2,
+          "area": "general",
+          "icon": "leaf",
           "langs": [
             "as",
             "en"

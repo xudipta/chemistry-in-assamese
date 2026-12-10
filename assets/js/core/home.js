@@ -31,15 +31,17 @@
       /* the reader's language first, the other title as the subtitle; EN tag = English version available */
       var en = I.get() === 'en', has = (ch.langs || ['as']).indexOf('en') >= 0;
       var main = en ? ch.title.en : ch.title.as, other = en ? ch.title.as : ch.title.en;
+      var area = C.AREAS[ch.area] ? ch.area : 'general';
       var inner =
-        '<span class="no">' + I.ui('Chapter ' + ch.no) + (has ? '<span class="langtag" title="' + I.ui('English version available') + '">EN</span>' : '') + '</span>' +
+        '<span class="card-top"><span class="ico">' + C.icon(ch.icon) + '</span><span class="no">' + I.ui('Chapter ' + ch.no) + (has ? '<span class="langtag" title="' + I.ui('English version available') + '">EN</span>' : '') + '</span></span>' +
         '<h3>' + C.esc(main) + '</h3>' +
         '<span class="sub"' + (en ? ' lang="as"' : '') + '>' + C.esc(other) + '</span>' +
+        '<span class="area-chip">' + I.ui(C.AREAS[area]) + '</span>' +
         (en && !has && ch.status === 'ready' ? '<span class="badge soon">' + I.ui('English coming soon') + '</span>' : '') + badge(ch);
       if (ch.status === 'ready') {
-        li.innerHTML = '<a class="card" href="chapter.html?c=' + encodeURIComponent(ch.id) + '">' + inner + '</a>';
+        li.innerHTML = '<a class="card" data-area="' + area + '" href="chapter.html?c=' + encodeURIComponent(ch.id) + '">' + inner + '</a>';
       } else {
-        li.innerHTML = '<div class="card soon">' + inner + '</div>';
+        li.innerHTML = '<div class="card soon" data-area="' + area + '">' + inner + '</div>';
       }
       return li;
     }

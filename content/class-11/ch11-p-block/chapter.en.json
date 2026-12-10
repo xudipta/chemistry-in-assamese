@@ -1,0 +1,1302 @@
+{
+ "id": "class-11/ch11-p-block",
+ "class": 11,
+ "number": 11,
+ "title": {
+  "as": "p-গোষ্ঠীৰ মৌলসমূহ",
+  "en": "The p-Block Elements"
+ },
+ "scripts": [
+  "anim.js"
+ ],
+ "goals": [
+  "Follow the trends in the [[p-block]] and the idea of the [[group-os]]",
+  "Explain the physical and chemical trends of groups 13 and 14 from the book's data tables",
+  "Use the [[inert-pair]] to explain the stability of Tl⁺ and Pb²⁺",
+  "Explain the anomalous behaviour of boron and carbon",
+  "Describe the [[allotropy]] of carbon: the structures of diamond, graphite and fullerene",
+  "Know the preparation, properties and uses of borax, boric acid, diborane, CO, CO₂, silica, silicones, silicates and zeolites"
+ ],
+ "glossary": {
+  "p-block": {
+   "as": "p-গোষ্ঠী",
+   "en": "p-block",
+   "def": "Groups 13–18; the last electron of the atom enters a p orbital."
+  },
+  "group-os": {
+   "as": "বৰ্গ জাৰণ অৱস্থা",
+   "en": "group oxidation state",
+   "def": "The highest oxidation state, equal to the total number of valence (s + p) electrons."
+  },
+  "oxidation-state": {
+   "as": "জাৰণ অৱস্থা",
+   "en": "oxidation state",
+   "def": "The charge an atom would carry if all its bonds were ionic (with sign)."
+  },
+  "inert-pair": {
+   "as": "নিষ্ক্ৰিয় যুগ্ম প্ৰভাৱ",
+   "en": "inert pair effect",
+   "def": "The reluctance of the ns² pair of heavy p-block atoms to take part in bonding, which makes the state two below the group oxidation state more stable."
+  },
+  "metalloid": {
+   "as": "ধাতুকল্প",
+   "en": "metalloid",
+   "def": "An element with some properties of metals and some of non-metals (e.g. Si, Ge)."
+  },
+  "shielding": {
+   "as": "ছিল্ডিং",
+   "en": "shielding",
+   "def": "The screening of outer electrons from the nuclear pull by inner electrons; d and f electrons shield poorly."
+  },
+  "electron-deficient": {
+   "as": "ইলেকট্ৰনঘাটি অণু",
+   "en": "electron-deficient molecule",
+   "def": "A molecule whose central atom has less than an octet (e.g. only 6 electrons round B in BF₃)."
+  },
+  "lewis-acid": {
+   "as": "লিৱিছ এছিড",
+   "en": "Lewis acid",
+   "def": "A molecule or ion that can accept an electron pair."
+  },
+  "amphoteric": {
+   "as": "উভধৰ্মী",
+   "en": "amphoteric",
+   "def": "Reacting with both acids and alkalis (e.g. Al, Al₂O₃)."
+  },
+  "dimer": {
+   "as": "দ্বিযোগী",
+   "en": "dimer",
+   "def": "A molecule made of two identical units joined together (e.g. Al₂Cl₆ from AlCl₃)."
+  },
+  "borax": {
+   "as": "ব'ৰাক্স",
+   "en": "borax",
+   "def": "The white crystalline compound Na₂[B₄O₅(OH)₄]·8H₂O, usually written Na₂B₄O₇·10H₂O."
+  },
+  "borax-bead": {
+   "as": "ব'ৰাক্স মণি",
+   "en": "borax bead",
+   "def": "The glassy bead of fused borax, which gives characteristic coloured metaborates with transition-metal oxides."
+  },
+  "boric-acid": {
+   "as": "অৰ্থ'বৰিক এছিড",
+   "en": "orthoboric acid",
+   "def": "H₃BO₃ or B(OH)₃: a weak, monobasic Lewis acid with a layered structure."
+  },
+  "diborane": {
+   "as": "ডাইব'ৰেন",
+   "en": "diborane",
+   "def": "B₂H₆: the simplest boron hydride; it has two bridging hydrogens."
+  },
+  "three-centre": {
+   "as": "তিনি কেন্দ্ৰ-দুটা ইলেকট্ৰন বান্ধনি",
+   "en": "three-centre two-electron bond",
+   "def": "A bond in which just two electrons hold three atoms (B–H–B) together; also called a banana bond."
+  },
+  "borohydride": {
+   "as": "ব'ৰ'হাইড্ৰাইড",
+   "en": "borohydride",
+   "def": "A compound with the [BH₄]⁻ ion (e.g. LiBH₄, NaBH₄); a good reducing agent."
+  },
+  "borazine": {
+   "as": "ব'ৰাজিন",
+   "en": "borazine",
+   "def": "B₃N₃H₆, a ring compound shaped like benzene; called inorganic benzene."
+  },
+  "catenation": {
+   "as": "কেটেনেছন",
+   "en": "catenation",
+   "def": "The ability of atoms of the same element to link to each other in chains or rings."
+  },
+  "allotropy": {
+   "as": "অৱৰূপতা",
+   "en": "allotropy",
+   "def": "The existence of one element in more than one physical form (e.g. diamond, graphite, fullerene)."
+  },
+  "diamond": {
+   "as": "হীৰা",
+   "en": "diamond",
+   "def": "A 3-D network in which each sp³ carbon is bonded tetrahedrally to four others."
+  },
+  "graphite": {
+   "as": "গ্ৰেফাইট",
+   "en": "graphite",
+   "def": "A slippery, conducting allotrope made of layers of hexagonal sp² carbon rings."
+  },
+  "fullerene": {
+   "as": "ফুলাৰিন",
+   "en": "fullerene",
+   "def": "A cage-like carbon molecule (e.g. C₆₀); the purest form of carbon."
+  },
+  "water-gas": {
+   "as": "ৱাটাৰ গেছ",
+   "en": "water gas",
+   "def": "A mixture of CO and H₂; also called synthesis gas."
+  },
+  "producer-gas": {
+   "as": "প্ৰডিউচাৰ গেছ",
+   "en": "producer gas",
+   "def": "A mixture of CO and N₂, made by passing air over red-hot coke."
+  },
+  "carbonyl": {
+   "as": "ধাতৱ কাৰ্বনিল",
+   "en": "metal carbonyl",
+   "def": "A compound of a metal with CO molecules bonded to it (e.g. Ni(CO)₄)."
+  },
+  "greenhouse": {
+   "as": "সেউজ গৃহ প্ৰভাৱ",
+   "en": "greenhouse effect",
+   "def": "The warming caused when CO₂ and similar gases trap the Earth's heat."
+  },
+  "dry-ice": {
+   "as": "শুকান বৰফ",
+   "en": "dry ice",
+   "def": "Solid CO₂, used as a refrigerant."
+  },
+  "silica": {
+   "as": "ছিলিকা",
+   "en": "silica",
+   "def": "Silicon dioxide, SiO₂: a 3-D network of Si atoms each bonded tetrahedrally to four O atoms."
+  },
+  "piezoelectric": {
+   "as": "চাপবিদ্যুৎ পদাৰ্থ",
+   "en": "piezoelectric material",
+   "def": "A material that develops a voltage when it is squeezed (e.g. quartz)."
+  },
+  "silicone": {
+   "as": "ছিলিক'ন",
+   "en": "silicone",
+   "def": "An organosilicon polymer with the repeating unit (–R₂SiO–)."
+  },
+  "silicate": {
+   "as": "ছিলিকেট",
+   "en": "silicate",
+   "def": "A mineral or compound built from SiO₄⁴⁻ tetrahedral units."
+  },
+  "zeolite": {
+   "as": "জিঅ'লাইট",
+   "en": "zeolite",
+   "def": "An aluminosilicate in which some Si of the silica network is replaced by Al; used as a catalyst and ion exchanger."
+  },
+  "electron-precise": {
+   "as": "ইলেকট্ৰনসম্যক অণু",
+   "en": "electron-precise molecule",
+   "def": "A molecule whose central atom has exactly eight electrons around it (e.g. CCl₄)."
+  }
+ },
+ "sections": [
+  {
+   "id": "intro",
+   "title": "The p-block elements: an introduction",
+   "blocks": [
+    {
+     "type": "note",
+     "kind": "key",
+     "label": "Key idea",
+     "text": "In the p-block the last electron enters a p orbital; down a group the oxidation state two lower becomes more stable."
+    },
+    {
+     "type": "p",
+     "text": "In the atoms of the [[p-block]] elements the last electron enters an outer p orbital. A shell has three p orbitals, so it can hold at most six electrons; that is why the p-block of the periodic table has six groups (13 to 18). The first members of these groups are boron, carbon, nitrogen, oxygen, fluorine and helium."
+    },
+    {
+     "type": "p",
+     "text": "The general valence-shell configuration is ns²np¹⁻⁶ (except helium). The inner-core configurations differ, and this changes both physical properties (atomic and ionic radii, ionisation enthalpy, …) and chemical properties. So the members of a single p-block group can differ a great deal."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Group",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18"
+     ],
+     "rows": [
+      [
+       "General electronic configuration",
+       "ns²np¹",
+       "ns²np²",
+       "ns²np³",
+       "ns²np⁴",
+       "ns²np⁵",
+       "ns²np⁶ (He: 1s²)"
+      ],
+      [
+       "First member",
+       "B",
+       "C",
+       "N",
+       "O",
+       "F",
+       "He"
+      ],
+      [
+       "Group oxidation state",
+       "+3",
+       "+4",
+       "+5",
+       "+6",
+       "+7",
+       "+8"
+      ],
+      [
+       "Other oxidation states",
+       "+1, −4",
+       "+2, −3",
+       "+3, +2",
+       "+4, +3, −2",
+       "+5, +4, +1, −1",
+       "+6, +2"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "The highest [[oxidation-state]], equal to the total number of outer s and p electrons, is called the [[group-os]]. For light elements such as boron, carbon and nitrogen the group oxidation state is the most stable one. Going down a group, however, a state two units lower becomes steadily more stable. The cause is the [[inert-pair]]."
+    },
+    {
+     "type": "p",
+     "text": "The p-block contains metals, non-metals and [[metalloid]]s. Down a group the non-metallic character falls and the metallic character rises; the heaviest member of each group is the most metallic. Non-metals have higher ionisation enthalpies and electronegativities, so metals form cations and non-metals form anions. Oxides of non-metals are acidic or neutral; oxides of metals are basic."
+    },
+    {
+     "type": "p",
+     "text": "The first member of every group differs from the rest for two reasons: (1) its small size and the properties tied to size; (2) the second period has no d orbitals. So the maximum covalency of a second-period element is 4 (one 2s and three 2p orbitals). From the third period on, empty d orbitals allow a covalency above 4: boron forms only [BF₄]⁻, whereas aluminium can form [AlF₆]³⁻."
+    },
+    {
+     "type": "p",
+     "text": "The first member easily forms pπ–pπ multiple bonds with itself or with other second-period atoms (C=C, C≡C, N≡N, C=O, C≡N, N=O). The heavier members form weak π bonds; they use d orbitals to make dπ–pπ or dπ–dπ bonds. Their coordination number can also exceed the oxidation number: in the +5 state N gives NO₃⁻ (coordination number 3) but P gives PO₄³⁻ (coordination number 4)."
+    },
+    {
+     "type": "note",
+     "kind": "remember",
+     "label": "Remember",
+     "text": "Three root causes run through the p-block: the small size of the first member, the lack of d orbitals in the second period, and the poor [[shielding]] by inner d and f electrons in the heavy elements. This chapter covers groups 13 and 14."
+    }
+   ]
+  },
+  {
+   "id": "group13",
+   "title": "11.1 Group 13 elements: the boron family",
+   "blocks": [
+    {
+     "type": "note",
+     "kind": "key",
+     "label": "Key idea",
+     "text": "Group 13 is ns²np¹; its trivalent compounds are electron-deficient, and +1 grows more stable down the group."
+    },
+    {
+     "type": "p",
+     "text": "The members of this group differ widely. Boron is a non-metal and aluminium a metal, yet the two have much chemistry in common. Gallium (Ga), indium (In), thallium (Tl) and nihonium (Nh) are almost entirely metallic."
+    },
+    {
+     "type": "p",
+     "text": "Boron is rare (less than 0.0001% of the Earth's crust by mass). Its main minerals are orthoboric acid (H₃BO₃), [[borax]] (Na₂B₄O₇·10H₂O) and kernite (Na₂B₄O₇·4H₂O). In India borax is found in the Puga valley (Ladakh) and Sambhar lake (Rajasthan). Boron has two isotopes: ¹⁰B (19%) and ¹¹B (81%)."
+    },
+    {
+     "type": "p",
+     "text": "Aluminium is the most abundant metal in the Earth's crust and the third most abundant element (8.3% by mass, after oxygen 45.5% and silicon 27.7%). Bauxite (Al₂O₃·2H₂O) and cryolite (Na₃AlF₆) are its two main ores. In India aluminium-bearing mica is found in Madhya Pradesh, Karnataka, Odisha and Jammu. Gallium, indium and thallium occur only in tiny amounts."
+    },
+    {
+     "type": "p",
+     "text": "Nihonium (Nh, atomic number 113, mass 286 amu, configuration [Rn]5f¹⁴6d¹⁰7s²7p¹) is a synthetic radioactive element. Only tiny amounts have been made and its most stable isotope has a half-life of about 20 s, so its chemistry is not yet established."
+    },
+    {
+     "type": "p",
+     "text": "**11.1.1 Electronic configuration.** The outer configuration is ns²np¹. B and Al have noble-gas cores. Ga and In have 10 d electrons on top of the noble-gas core, and Tl has 14 f electrons as well as 10 d. These more complex cores are why the group's properties do not change smoothly."
+    },
+    {
+     "type": "p",
+     "text": "**11.1.2 Atomic radius.** Down the group each element adds a shell, so the radius generally grows. There is one break: Ga (135 pm) is smaller than Al (143 pm). The 10 inner 3d electrons of Ga give poor [[shielding]], so the outer electrons feel a larger effective nuclear charge."
+    },
+    {
+     "type": "p",
+     "text": "**11.1.3 Ionisation enthalpy.** From B to Al the enthalpy falls as size grows, but from Al to Tl it does not fall steadily, because the poor shielding by d and f electrons cannot cancel the larger nuclear charge. For every element Δ_{i}H₁ < Δ_{i}H₂ < Δ_{i}H₃, and the sum of the first three is very large."
+    },
+    {
+     "type": "p",
+     "text": "**11.1.4 Electronegativity.** It falls from B to Al (2.0 → 1.5) and then rises a little (Tl 1.8), following the irregular atomic sizes."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Property",
+      "B",
+      "Al",
+      "Ga",
+      "In",
+      "Tl"
+     ],
+     "rows": [
+      [
+       "Atomic number",
+       "5",
+       "13",
+       "31",
+       "49",
+       "81"
+      ],
+      [
+       "Atomic mass (u)",
+       "10.81",
+       "26.98",
+       "69.72",
+       "114.82",
+       "204.38"
+      ],
+      [
+       "Electronic configuration",
+       "[He]2s²2p¹",
+       "[Ne]3s²3p¹",
+       "[Ar]3d¹⁰4s²4p¹",
+       "[Kr]4d¹⁰5s²5p¹",
+       "[Xe]4f¹⁴5d¹⁰6s²6p¹"
+      ],
+      [
+       "Atomic radius (pm, metallic)",
+       "(88)",
+       "143",
+       "135",
+       "167",
+       "170"
+      ],
+      [
+       "Ionic radius M³⁺ (pm)",
+       "(27)",
+       "53.5",
+       "62.0",
+       "80.0",
+       "88.5"
+      ],
+      [
+       "Ionic radius M⁺ (pm)",
+       "–",
+       "–",
+       "120",
+       "140",
+       "150"
+      ],
+      [
+       "Δ_{i}H₁ (kJ mol⁻¹)",
+       "801",
+       "577",
+       "579",
+       "558",
+       "589"
+      ],
+      [
+       "Δ_{i}H₂ (kJ mol⁻¹)",
+       "2427",
+       "1816",
+       "1979",
+       "1820",
+       "1971"
+      ],
+      [
+       "Δ_{i}H₃ (kJ mol⁻¹)",
+       "3659",
+       "2744",
+       "2962",
+       "2704",
+       "2877"
+      ],
+      [
+       "Electronegativity (Pauling)",
+       "2.0",
+       "1.5",
+       "1.6",
+       "1.7",
+       "1.8"
+      ],
+      [
+       "Density (g cm⁻³, 298 K)",
+       "2.35",
+       "2.70",
+       "5.90",
+       "7.31",
+       "11.85"
+      ],
+      [
+       "Melting point (K)",
+       "2453",
+       "933",
+       "303",
+       "430",
+       "576"
+      ],
+      [
+       "Boiling point (K)",
+       "3923",
+       "2740",
+       "2676",
+       "2353",
+       "1730"
+      ],
+      [
+       "E° (V), M³⁺/M",
+       "–",
+       "−1.66",
+       "−0.56",
+       "−0.34",
+       "+1.26"
+      ],
+      [
+       "E° (V), M⁺/M",
+       "–",
+       "+0.55",
+       "−0.79 (acid), −1.39 (alkali)",
+       "−0.18",
+       "−0.34"
+      ]
+     ]
+    },
+    {
+     "type": "anim",
+     "name": "g13-props",
+     "title": "Group 13 property explorer",
+     "caption": "Pick a property and see the values of Table 11.2 as bars. Tap an element for its details; notice why the radius drops from Al to Ga."
+    },
+    {
+     "type": "p",
+     "text": "**11.1.5 Physical properties.** Boron is a non-metal: a black, extremely hard solid with several allotropes. Its very strong crystal lattice gives it a very high melting point (2453 K). The other members are soft metals with low melting points and high electrical conductivity. Gallium melts at only 303 K, so it is liquid on a hot summer day, yet boils at 2676 K; liquid gallium is therefore used in thermometers for high temperatures. Density rises from B to Tl."
+    },
+    {
+     "type": "p",
+     "text": "**11.1.6 Chemical properties — oxidation states.** Boron is small and the sum of its first three ionisation enthalpies is very high, so it forms no B³⁺ ions; it makes only covalent compounds. For Al this sum is much lower, so Al³⁺ forms and aluminium is highly electropositive."
+    },
+    {
+     "type": "p",
+     "text": "After Al, the poor shielding by inner d and f electrons lets the nucleus hold the ns pair tightly, so it is reluctant to take part in bonding — this is the [[inert-pair]]. So Ga, In and Tl show both +1 and +3, and the relative stability of +1 rises Al < Ga < In < Tl. Thallium's main oxidation state is +1; in the +3 state it is a strong oxidising agent. For the same element, +1 compounds are more ionic than +3 ones."
+    },
+    {
+     "type": "anim",
+     "name": "inert-pair",
+     "title": "The inert pair effect",
+     "caption": "Pick a group and an element. See the relative stability of the two oxidation states and whether the ns² pair joins the bonding; for group 13 the E°(M³⁺/M) value is shown too."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 11.1",
+     "text": "Question: The standard electrode potentials of Al³⁺/Al and Tl³⁺/Tl are −1.66 V and +1.26 V. Which metal forms M³⁺ ions in solution, and which is more electropositive?\nSolution: Al has a large negative E°, so it readily forms Al³⁺(aq). Tl has a positive E°: Tl³⁺ is unstable in solution and a strong oxidant, because Tl⁺ is more stable. So aluminium is more electropositive than thallium."
+    },
+    {
+     "type": "p",
+     "text": "**Electron-deficient compounds.** In the trivalent state (e.g. BF₃) the central atom has only six electrons around it. Such an [[electron-deficient]] accepts a pair of electrons to gain a stable configuration, so it is a [[lewis-acid]]. This tendency falls down the group as size increases. Example: BCl₃ takes a lone pair from NH₃ to form BCl₃·NH₃, and the shape around B changes from planar to tetrahedral."
+    },
+    {
+     "type": "formula",
+     "label": "Lewis acid–base adduct",
+     "text": "BCl₃ (planar) + :NH₃ → Cl₃B←NH₃ (tetrahedral)"
+    },
+    {
+     "type": "anim",
+     "name": "lewis-bx3",
+     "title": "BX₃ as a Lewis acid",
+     "caption": "Pick a boron trihalide and bring in NH₃: the empty p orbital takes the lone pair and the angle changes from 120° to 109.5°. See back-bonding and the B–X bond length too."
+    },
+    {
+     "type": "p",
+     "text": "AlCl₃ becomes stable by forming the [[dimer]] Al₂Cl₆, in which each Al is surrounded tetrahedrally by four Cl. Terminal Al–Cl bonds are 206 pm and bridging Al–Cl bonds 221 pm; in the bridge the Cl–Al–Cl angle is 79° and the Al–Cl–Al angle 101°, and the terminal Cl–Al–Cl angle is 118°."
+    },
+    {
+     "type": "p",
+     "text": "Most trivalent compounds are covalent and are hydrolysed by water. Hydrolysis of the trichlorides gives the tetrahedral [M(OH)₄]⁻ ion, with M sp³ hybridised. In acidified water aluminium chloride gives the octahedral [Al(H₂O)₆]³⁺ ion; here Al's 3d orbitals are involved and the hybridisation is sp³d²."
+    },
+    {
+     "type": "p",
+     "text": "**(i) Reactivity towards air.** Crystalline boron does not react with air. Aluminium reacts to form a very thin oxide layer on its surface, which protects the metal from further attack. Amorphous boron and aluminium heated in air give B₂O₃ and Al₂O₃; at high temperature they react with nitrogen to form nitrides."
+    },
+    {
+     "type": "formula",
+     "label": "Heating in air (E = group 13 element)",
+     "text": "2E(s) + 3O₂(g) → 2E₂O₃(s)   (Δ)\n2E(s) + N₂(g) → 2EN(s)   (Δ)"
+    },
+    {
+     "type": "p",
+     "text": "The nature of the oxides changes steadily down the group: boron trioxide is acidic and reacts with basic (metal) oxides to give metal borates; the oxides of aluminium and gallium are [[amphoteric]]; those of indium and thallium are basic."
+    },
+    {
+     "type": "p",
+     "text": "**(ii) Reactivity towards acids and alkalis.** Boron does not react with acids or alkalis even at moderate temperatures. Aluminium dissolves in both mineral acids and aqueous alkalis, so it is amphoteric. With dilute HCl it releases dihydrogen, but concentrated nitric acid makes it passive by forming a thin protective oxide layer on its surface."
+    },
+    {
+     "type": "formula",
+     "label": "Amphoteric behaviour of aluminium",
+     "text": "2Al(s) + 6HCl(aq) → 2Al³⁺(aq) + 6Cl⁻(aq) + 3H₂(g)\n2Al(s) + 2NaOH(aq) + 6H₂O(l) → 2Na⁺[Al(OH)₄]⁻(aq) + 3H₂(g)\n(sodium tetrahydroxoaluminate(III))"
+    },
+    {
+     "type": "p",
+     "text": "**(iii) Reactivity towards halogens.** These elements react with halogens to form trihalides (except TlI₃): 2E(s) + 3X₂(g) → 2EX₃(s), X = F, Cl, Br, I."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 11.2",
+     "text": "Question: Why are white fumes seen around a bottle of anhydrous aluminium chloride?\nSolution: Moisture in the air partly hydrolyses anhydrous AlCl₃ and releases HCl gas. The HCl appears as white fumes in moist air."
+    }
+   ]
+  },
+  {
+   "id": "boron-anomalous",
+   "title": "11.2 Important trends and anomalous properties of boron",
+   "blocks": [
+    {
+     "type": "note",
+     "kind": "key",
+     "label": "Key idea",
+     "text": "Because it is small and has no d orbitals, boron's maximum covalency is 4."
+    },
+    {
+     "type": "p",
+     "text": "The trichlorides, tribromides and triiodides of group 13 are covalent and are hydrolysed by water. Apart from boron, the elements form tetrahedral [M(OH)₄]⁻ and octahedral [M(H₂O)₆]³⁺ species in water."
+    },
+    {
+     "type": "p",
+     "text": "The monomeric trihalides are electron-deficient and so are strong Lewis acids. Boron trifluoride reacts readily with Lewis bases such as NH₃ to complete boron's octet."
+    },
+    {
+     "type": "formula",
+     "label": "BF₃ and NH₃",
+     "text": "F₃B + :NH₃ → F₃B←NH₃"
+    },
+    {
+     "type": "p",
+     "text": "Without d orbitals, boron's maximum covalency is 4. Al and the other members have d orbitals, so their covalency can exceed 4. Most of the metal halides are dimeric: in forming halogen bridges the metal accepts a lone pair from a halogen and completes its octet, as in Cl-bridged Al₂Cl₆ from AlCl₃."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 11.3",
+     "text": "Question: Why does boron not form BF₆³⁻?\nSolution: Boron has no d orbitals, so its outer shell cannot hold more than 8 electrons and its covalency cannot exceed 4. Bonding six F atoms would need 12 electrons."
+    },
+    {
+     "type": "note",
+     "kind": "exam",
+     "label": "Exam tip",
+     "text": "The Lewis acid strength of the trihalides runs BF₃ < BCl₃ < BBr₃ — the reverse of what electronegativity alone suggests. In BF₃ a filled 2p orbital of F donates into the empty 2p orbital of B (pπ–pπ back-bonding); the two orbitals are the same size, so the overlap is strong and much of boron's deficiency is made up. This is also why B–F in BF₃ (130 pm) is shorter than in BF₄⁻ (143 pm) (Exercise 11.14)."
+    }
+   ]
+  },
+  {
+   "id": "boron-compounds",
+   "title": "11.3 Some important compounds of boron",
+   "blocks": [
+    {
+     "type": "note",
+     "kind": "key",
+     "label": "Key idea",
+     "text": "Borax, boric acid and diborane all show the consequences of boron's shortage of electrons."
+    },
+    {
+     "type": "p",
+     "text": "Some useful compounds of boron are borax, orthoboric acid and diborane."
+    },
+    {
+     "type": "p",
+     "text": "**11.3.1 Borax.** [[borax]] is the most important compound of boron, a white crystalline solid. Its formula is written Na₂B₄O₇·10H₂O, but it really contains tetranuclear [B₄O₅(OH)₄]²⁻ units, so the correct formula is Na₂[B₄O₅(OH)₄]·8H₂O. Borax dissolves in water to give an alkaline solution."
+    },
+    {
+     "type": "formula",
+     "label": "Hydrolysis of borax",
+     "text": "Na₂B₄O₇ + 7H₂O → 2NaOH + 4H₃BO₃ (orthoboric acid)"
+    },
+    {
+     "type": "p",
+     "text": "On heating, borax first loses its water of crystallisation and swells up. Heated further it turns into a transparent liquid that solidifies into a glass-like material known as the [[borax-bead]]."
+    },
+    {
+     "type": "formula",
+     "label": "Heating borax",
+     "text": "Na₂B₄O₇·10H₂O → Na₂B₄O₇ → 2NaBO₂ (sodium metaborate) + B₂O₃ (boric anhydride)   (Δ)"
+    },
+    {
+     "type": "p",
+     "text": "The metaborates of many transition metals have characteristic colours, so the borax bead test is used in the laboratory to identify them. For example, borax heated with CoO on a platinum loop in a Bunsen flame gives a blue Co(BO₂)₂ bead."
+    },
+    {
+     "type": "anim",
+     "name": "borax-bead",
+     "title": "Borax bead test",
+     "caption": "Follow it step by step: borax swells on heating and then fuses to a glassy bead; then pick a metal oxide and see the colour of the bead."
+    },
+    {
+     "type": "p",
+     "text": "**11.3.2 Orthoboric acid.** [[boric-acid]] (H₃BO₃) is a white crystalline solid with a soapy feel. It is only sparingly soluble in cold water but quite soluble in hot water. It is made by adding acid to an aqueous solution of borax; it also forms when boron compounds (halides, hydrides, …) are hydrolysed."
+    },
+    {
+     "type": "formula",
+     "label": "Preparation",
+     "text": "Na₂B₄O₇ + 2HCl + 5H₂O → 2NaCl + 4B(OH)₃"
+    },
+    {
+     "type": "p",
+     "text": "Its structure is layered: in each layer planar BO₃ units are linked by hydrogen bonds. Boric acid is a weak monobasic acid; it is not a protonic acid. It does not give up H⁺ itself; instead it accepts electrons from an OH⁻ of water and acts as a Lewis acid."
+    },
+    {
+     "type": "formula",
+     "label": "Boric acid as a Lewis acid",
+     "text": "B(OH)₃ + 2HOH → [B(OH)₄]⁻ + H₃O⁺"
+    },
+    {
+     "type": "formula",
+     "label": "On heating",
+     "text": "H₃BO₃ → HBO₂ (metaboric acid, above 370 K) → B₂O₃ (boric oxide)   (Δ)"
+    },
+    {
+     "type": "anim",
+     "name": "boric-acid",
+     "title": "Boric acid: an OH⁻ acceptor",
+     "caption": "Bring a water molecule close: B's empty p orbital takes OH⁻ and H⁺ is released. Then raise the temperature to see H₃BO₃ → HBO₂ → B₂O₃."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 11.4",
+     "text": "Question: Why is boric acid considered a weak acid?\nSolution: It cannot release H⁺ from its own molecule. H⁺ is released only when it takes OH⁻ from water to complete boron's octet, and even then only to a small extent."
+    },
+    {
+     "type": "p",
+     "text": "**11.3.3 Diborane, B₂H₆.** [[diborane]] is the simplest boron hydride. It is made by treating BF₃ with LiAlH₄ in diethyl ether. A convenient laboratory method is the oxidation of sodium borohydride with iodine; on a large scale it is made from BF₃ and sodium hydride."
+    },
+    {
+     "type": "formula",
+     "label": "Preparation",
+     "text": "4BF₃ + 3LiAlH₄ → 2B₂H₆ + 3LiF + 3AlF₃\n2NaBH₄ + I₂ → B₂H₆ + 2NaI + H₂\n2BF₃ + 6NaH → B₂H₆ + 6NaF   (450 K)"
+    },
+    {
+     "type": "p",
+     "text": "Diborane is a colourless, highly toxic gas (b.p. 180 K). It catches fire spontaneously in air and burns in oxygen with a large release of energy. Water hydrolyses it readily to boric acid. With Lewis bases (L) it undergoes cleavage reactions to give the adducts BH₃·L."
+    },
+    {
+     "type": "formula",
+     "label": "Reactions of diborane",
+     "text": "B₂H₆ + 3O₂ → B₂O₃ + 3H₂O;   Δ_{c}H° = −1976 kJ mol⁻¹\nB₂H₆(g) + 6H₂O(l) → 2B(OH)₃(aq) + 6H₂(g)\nB₂H₆ + 2NMe₃ → 2BH₃·NMe₃\nB₂H₆ + 2CO → 2BH₃·CO"
+    },
+    {
+     "type": "p",
+     "text": "With ammonia, diborane first gives B₂H₆·2NH₃, formulated as [BH₂(NH₃)₂]⁺[BH₄]⁻; further heating gives [[borazine]], B₃N₃H₆. Its ring of alternating BH and NH groups looks like benzene, so it is called inorganic benzene."
+    },
+    {
+     "type": "formula",
+     "label": "Borazine",
+     "text": "3B₂H₆ + 6NH₃ → 3[BH₂(NH₃)₂]⁺[BH₄]⁻ → 2B₃N₃H₆ + 12H₂   (Δ)"
+    },
+    {
+     "type": "p",
+     "text": "**Structure of diborane.** The four terminal hydrogens and the two borons lie in one plane; the two bridging hydrogens sit above and below it. The four terminal B–H bonds are ordinary two-centre two-electron bonds (119 pm each). The two bridging B–H–B bonds are different: in each, just two electrons hold three atoms together — a [[three-centre]] (bridge B–H 134 pm). Each B is sp³ hybridised, and one of the four sp³ orbitals holds no electron. The terminal H–B–H angle is 120° and the bridging H–B–H angle 97°."
+    },
+    {
+     "type": "anim",
+     "name": "diborane",
+     "title": "Structure of diborane",
+     "caption": "Rotate the molecule: terminal H and B lie in one plane, the bridging H above and below it. Tap 'Banana bonds' to see the two three-centre two-electron bonds."
+    },
+    {
+     "type": "p",
+     "text": "Boron forms a series of hydridoborates, the [[borohydride]]s; the most important ion among them is the tetrahedral [BH₄]⁻. They are made by reacting a metal hydride with B₂H₆ in diethyl ether. LiBH₄ and NaBH₄ are used as reducing agents in organic synthesis and as starting materials for other metal borohydrides."
+    },
+    {
+     "type": "formula",
+     "label": "Borohydrides",
+     "text": "2MH + B₂H₆ → 2M⁺[BH₄]⁻   (M = Li, Na)"
+    }
+   ]
+  },
+  {
+   "id": "uses-b-al",
+   "title": "11.4 Uses of boron and aluminium and their compounds",
+   "blocks": [
+    {
+     "type": "note",
+     "kind": "key",
+     "label": "Key idea",
+     "text": "Boron is hard and light, aluminium light and conducting; hence their many uses."
+    },
+    {
+     "type": "p",
+     "text": "Boron is an extremely hard, tough solid with a high melting point, low density and very low electrical conductivity, which gives it many uses."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Substance",
+      "Uses"
+     ],
+     "rows": [
+      [
+       "Boron fibre",
+       "Bullet-proof vests and light composite materials for aircraft"
+      ],
+      [
+       "¹⁰B and metal borides",
+       "¹⁰B absorbs neutrons strongly: protective shields and control rods in the nuclear industry"
+      ],
+      [
+       "Borax and boric acid",
+       "Heat-resistant glass (Pyrex), glass wool and fibreglass"
+      ],
+      [
+       "Borax",
+       "Flux in soldering metals, heat-resistant glaze on earthenware, medicinal soaps"
+      ],
+      [
+       "Aqueous orthoboric acid",
+       "A mild antiseptic"
+      ],
+      [
+       "Aluminium and its alloys",
+       "Pipes, rods, wires, plates and foils; packaging, utensils, construction, aircraft and transport"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Aluminium is a bright silvery-white metal with high tensile strength and good electrical and thermal conductivity. Weight for weight, its electrical conductivity is twice that of copper. It forms alloys with Cu, Mn, Mg, Si and Zn. Because some aluminium compounds are toxic, its domestic use has been reduced in recent times."
+    },
+    {
+     "type": "note",
+     "kind": "try",
+     "label": "Try it yourself",
+     "text": "See Exercise 11.22: why can concentrated HNO₃ be stored in aluminium vessels? (Hint: passivity, 11.1.6.) Why are dilute NaOH and pieces of Al used to open drains? (Hint: H₂ gas and heat.)"
+    }
+   ]
+  },
+  {
+   "id": "group14",
+   "title": "11.5 Group 14 elements: the carbon family",
+   "blocks": [
+    {
+     "type": "note",
+     "kind": "key",
+     "label": "Key idea",
+     "text": "Group 14 is ns²np²; the usual states are +4 and +2, and +2 grows more stable Ge < Sn < Pb."
+    },
+    {
+     "type": "p",
+     "text": "Group 14 contains carbon (C), silicon (Si), germanium (Ge), tin (Sn) and lead (Pb). Carbon is the seventeenth most abundant element in the Earth's crust by mass. It occurs free (coal, graphite, diamond) and combined (metal carbonates, hydrocarbons, and carbon dioxide at 0.03% of air). Carbon is a most versatile element — organic chemistry is essentially the chemistry of carbon compounds."
+    },
+    {
+     "type": "p",
+     "text": "Natural carbon has two stable isotopes, ¹²C and ¹³C. There is also the radioactive isotope ¹⁴C with a half-life of 5770 years, used in radiocarbon dating."
+    },
+    {
+     "type": "p",
+     "text": "Silicon is the second most abundant element in the Earth's crust (27.7% by mass), occurring as silica and silicates. It is a key component of ceramics, glass and cement. Germanium occurs only in traces. Tin occurs mainly as cassiterite (SnO₂) and lead as galena (PbS). Ultrapure silicon and germanium are used to make transistors and semiconductor devices."
+    },
+    {
+     "type": "p",
+     "text": "Flerovium (Fl, atomic number 114, mass 289 amu, configuration [Rn]5f¹⁴6d¹⁰7s²7p²) has been made only in tiny amounts; its half-life is very short and its chemistry is not yet established."
+    },
+    {
+     "type": "p",
+     "text": "**11.5.1 Electronic configuration.** The general valence-shell configuration is ns²np²; the inner cores differ from element to element."
+    },
+    {
+     "type": "p",
+     "text": "**11.5.2 Covalent radius.** The radius jumps from C to Si (77 → 118 pm) and then grows only slowly from Si to Pb, because of the filled d and f orbitals of the heavier members."
+    },
+    {
+     "type": "p",
+     "text": "**11.5.3 Ionisation enthalpy.** The first ionisation enthalpies of group 14 are higher than those of group 13; the influence of the inner core shows clearly. In general they fall down the group: slightly from Si to Ge and from Ge to Sn, but they rise a little from Sn to Pb (708 → 715 kJ mol⁻¹). Growing atomic size and the poor shielding of d and f orbitals explain this."
+    },
+    {
+     "type": "p",
+     "text": "**11.5.4 Electronegativity.** Being smaller, the group 14 elements are slightly more electronegative than those of group 13. From Si to Pb the values are almost the same (1.8–1.9)."
+    },
+    {
+     "type": "p",
+     "text": "**11.5.5 Physical properties.** All the members are solids. Carbon and silicon are non-metals, germanium is a metalloid, and tin and lead are soft metals with low melting points. Group 14 elements have much higher melting and boiling points than the corresponding group 13 elements."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Property",
+      "C",
+      "Si",
+      "Ge",
+      "Sn",
+      "Pb"
+     ],
+     "rows": [
+      [
+       "Atomic number",
+       "6",
+       "14",
+       "32",
+       "50",
+       "82"
+      ],
+      [
+       "Atomic mass (amu)",
+       "12.01",
+       "28.09",
+       "72.60",
+       "118.71",
+       "207.2"
+      ],
+      [
+       "Electronic configuration",
+       "[He]2s²2p²",
+       "[Ne]3s²3p²",
+       "[Ar]3d¹⁰4s²4p²",
+       "[Kr]4d¹⁰5s²5p²",
+       "[Xe]4f¹⁴5d¹⁰6s²6p²"
+      ],
+      [
+       "Covalent radius (pm)",
+       "77",
+       "118",
+       "122",
+       "140",
+       "146"
+      ],
+      [
+       "Ionic radius M⁴⁺ (pm)",
+       "–",
+       "40",
+       "53",
+       "69",
+       "78"
+      ],
+      [
+       "Ionic radius M²⁺ (pm)",
+       "–",
+       "–",
+       "73",
+       "118",
+       "119"
+      ],
+      [
+       "Δ_{i}H₁ (kJ mol⁻¹)",
+       "1086",
+       "786",
+       "761",
+       "708",
+       "715"
+      ],
+      [
+       "Δ_{i}H₂ (kJ mol⁻¹)",
+       "2352",
+       "1577",
+       "1537",
+       "1411",
+       "1450"
+      ],
+      [
+       "Δ_{i}H₃ (kJ mol⁻¹)",
+       "4620",
+       "3228",
+       "3300",
+       "2942",
+       "3081"
+      ],
+      [
+       "Δ_{i}H₄ (kJ mol⁻¹)",
+       "6220",
+       "4354",
+       "4409",
+       "3929",
+       "4082"
+      ],
+      [
+       "Electronegativity (Pauling)",
+       "2.5",
+       "1.8",
+       "1.8",
+       "1.8",
+       "1.9"
+      ],
+      [
+       "Density (g cm⁻³, 293 K)",
+       "3.51 (diamond; graphite 2.22)",
+       "2.34",
+       "5.32",
+       "7.26 (β-tin)",
+       "11.34"
+      ],
+      [
+       "Melting point (K)",
+       "4373",
+       "1693",
+       "1218",
+       "505",
+       "600"
+      ],
+      [
+       "Boiling point (K)",
+       "–",
+       "3550",
+       "3123",
+       "2896",
+       "2024"
+      ],
+      [
+       "Electrical resistivity (ohm cm, 293 K)",
+       "10¹⁴–10¹⁶",
+       "50",
+       "50",
+       "10⁻⁵",
+       "2 × 10⁻⁵"
+      ]
+     ]
+    },
+    {
+     "type": "anim",
+     "name": "g14-props",
+     "title": "Group 14 property explorer",
+     "caption": "See the values of Table 11.3 as bars. Compare the four ionisation enthalpies, the covalent radii and the E–E bond enthalpies (catenation)."
+    },
+    {
+     "type": "p",
+     "text": "**11.5.6 Chemical properties — oxidation states.** With four outer electrons the common oxidation states are +4 and +2; carbon also shows negative states. Since the sum of the first four ionisation enthalpies is very large, +4 compounds are generally covalent. The tendency to show +2 grows for the heavy members, Ge < Sn < Pb, because the ns² electrons are reluctant to take part in bonding."
+    },
+    {
+     "type": "p",
+     "text": "Carbon and silicon mostly show +4. Germanium forms stable +4 compounds and only a few +2 ones. Tin forms compounds in both states (Sn in +2 is a reducing agent). Lead's +2 compounds are stable, and in +4 it is a strong oxidising agent. In the tetravalent state the central atom has eight electrons around it (e.g. CCl₄); being an [[electron-precise]], such a molecule is normally neither an electron donor nor an acceptor."
+    },
+    {
+     "type": "p",
+     "text": "Carbon cannot exceed a covalency of four, but the other members have d orbitals and can. So the halides of Si, Ge, Sn and Pb are easily hydrolysed and accept electrons from donors to form complex ions such as SiF₆²⁻, [GeCl₆]²⁻ and [Sn(OH)₆]²⁻, with the central atom sp³d² hybridised."
+    },
+    {
+     "type": "p",
+     "text": "**(i) Reactivity towards oxygen.** On heating, all members form oxides: monoxides MO and dioxides MO₂. SiO forms only at high temperature. Oxides in the higher oxidation state are more acidic than those in the lower state. CO₂, SiO₂ and GeO₂ are acidic; SnO₂ and PbO₂ are amphoteric. Among the monoxides, CO is neutral, GeO acidic, and SnO and PbO amphoteric."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 11.5",
+     "text": "Question: From group 14 pick the element that (i) forms a strongly acidic dioxide, (ii) is commonly found in the +2 oxidation state, (iii) is used as a semiconductor.\nSolution: (i) carbon, (ii) lead, (iii) silicon and germanium."
+    },
+    {
+     "type": "p",
+     "text": "**(ii) Reactivity towards water.** Carbon, silicon and germanium do not react with water. Tin decomposes steam to give the dioxide and dihydrogen: Sn + 2H₂O → SnO₂ + 2H₂ (Δ). Lead is not attacked by water, probably because of a protective oxide film."
+    },
+    {
+     "type": "p",
+     "text": "**(iii) Reactivity towards halogens.** These elements form halides MX₂ and MX₄ (X = F, Cl, Br, I). Most MX₄ are covalent, with the central atom sp³ hybridised and a tetrahedral shape. The exceptions are SnF₄ and PbF₄, which are ionic. PbI₄ does not exist, because the energy released in forming Pb–I bonds is not enough to unpair the 6s² electrons and promote one of them to a higher orbital."
+    },
+    {
+     "type": "p",
+     "text": "The heavier members Ge to Pb also form MX₂, and the stability of the dihalides rises down the group: GeX₄ is more stable than GeX₂, but PbX₂ is more stable than PbX₄. Apart from CCl₄, the tetrachlorides are easily hydrolysed, because the central atom can take the lone pair of water's oxygen into its d orbitals. Hydrolysis of SiCl₄, for example, ends in Si(OH)₄ (silicic acid)."
+    },
+    {
+     "type": "formula",
+     "label": "Hydrolysis of SiCl₄",
+     "text": "SiCl₄ + 4H₂O → Si(OH)₄ + 4HCl"
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 11.6",
+     "text": "Question: [SiF₆]²⁻ exists but [SiCl₆]²⁻ does not. Why?\nSolution: (i) Six large Cl⁻ ions cannot fit around Si⁴⁺. (ii) The interaction between the lone pairs of Cl⁻ and Si⁴⁺ is weak."
+    }
+   ]
+  },
+  {
+   "id": "carbon-anomalous",
+   "title": "11.6 Important trends and anomalous behaviour of carbon",
+   "blocks": [
+    {
+     "type": "note",
+     "kind": "key",
+     "label": "Key idea",
+     "text": "Carbon forms chains through strong C–C bonds and makes pπ–pπ multiple bonds."
+    },
+    {
+     "type": "p",
+     "text": "Like the first member of other groups, carbon differs from the rest of its group. The reasons: its small size, high electronegativity, high ionisation enthalpy and the absence of d orbitals."
+    },
+    {
+     "type": "p",
+     "text": "Carbon has only s and p orbitals for bonding, so it can hold only four pairs of electrons around it and its maximum covalency is four. The other members have d orbitals and can exceed four."
+    },
+    {
+     "type": "p",
+     "text": "Carbon forms pπ–pπ multiple bonds with itself and with other small, highly electronegative atoms — C=C, C≡C, C=O, C=S, C≡N. The heavier members do not, because their atomic orbitals are too large and diffuse for effective overlap."
+    },
+    {
+     "type": "p",
+     "text": "Carbon atoms link to one another through covalent bonds to form chains and rings — this property is called [[catenation]]. It is possible because C–C bonds are very strong. Down the group size rises and electronegativity falls, so the tendency to catenate drops: C ≫ Si > Ge ≈ Sn. Lead shows no catenation. The bond enthalpies make this clear."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Bond",
+      "Bond enthalpy / kJ mol⁻¹"
+     ],
+     "rows": [
+      [
+       "C–C",
+       "348"
+      ],
+      [
+       "Si–Si",
+       "297"
+      ],
+      [
+       "Ge–Ge",
+       "260"
+      ],
+      [
+       "Sn–Sn",
+       "240"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Catenation and pπ–pπ bonding let carbon show allotropy and form millions of compounds."
+    },
+    {
+     "type": "note",
+     "kind": "remember",
+     "label": "Remember",
+     "text": "Carbon's three 'specials': maximum covalency 4, pπ–pπ multiple bonds, and catenation thanks to the strong C–C bond (348 kJ mol⁻¹). The bond weakens from Si–Si (297) to Sn–Sn (240)."
+    }
+   ]
+  },
+  {
+   "id": "allotropes",
+   "title": "11.7 Allotropes of carbon",
+   "blocks": [
+    {
+     "type": "note",
+     "kind": "key",
+     "label": "Key idea",
+     "text": "One element, different structures: structure decides the properties of diamond, graphite and fullerene."
+    },
+    {
+     "type": "p",
+     "text": "Carbon has several crystalline and amorphous allotropes ([[allotropy]]). Diamond and graphite are the two well-known crystalline forms. In 1985 H. W. Kroto, E. Smalley and R. F. Curl discovered a third form, the fullerenes, and received the Nobel Prize for it in 1996."
+    },
+    {
+     "type": "p",
+     "text": "**11.7.1 Diamond.** In the crystal lattice of [[diamond]] every carbon is sp³ hybridised and bonded tetrahedrally to four others, with a C–C bond length of 154 pm. The structure extends in three dimensions as a rigid network of directional covalent bonds. Breaking bonds that run through the whole lattice is very hard, so diamond is the hardest substance on Earth. It is used as an abrasive for sharpening hard tools, in making dies and in making tungsten filaments for electric bulbs."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 11.7",
+     "text": "Question: Diamond is covalent, yet it has a very high melting point. Why?\nSolution: In diamond strong C–C bonds form a three-dimensional network; melting means breaking these bonds, which is very difficult. So the melting point is very high."
+    },
+    {
+     "type": "p",
+     "text": "**11.7.2 Graphite.** [[graphite]] has a layered structure; the layers are held by weak van der Waals forces and are 340 pm apart. Each layer is made of planar hexagonal rings of carbon with a C–C bond length of 141.5 pm. Each carbon is sp² hybridised and forms three sigma bonds with three neighbours; the fourth electron forms a π bond. These π electrons are delocalised over the whole sheet and mobile, so graphite conducts electricity."
+    },
+    {
+     "type": "p",
+     "text": "The layers slide easily over one another, so graphite is soft and slippery. That is why it is used as a dry lubricant in machines that run at high temperature, where oil cannot be used."
+    },
+    {
+     "type": "p",
+     "text": "**11.7.3 Fullerenes.** [[fullerene]]s are made by heating graphite in an electric arc in the presence of helium or argon. The sooty material formed by condensing small Cₙ molecules is mainly C₆₀, with a little C₇₀ and traces of others; fullerenes can contain an even number of carbon atoms, up to 350 or more. Fullerenes are the only pure form of carbon, because they have smooth structures with no 'dangling' bonds. They are cage-like molecules."
+    },
+    {
+     "type": "p",
+     "text": "The C₆₀ molecule is shaped like a soccer ball and is called Buckminsterfullerene. It has twenty six-membered and twelve five-membered rings. A six-membered ring is fused to both six- and five-membered rings, but a five-membered ring is fused only to six-membered rings. Each carbon is sp² hybridised and forms three sigma bonds to three carbons; the remaining electrons are in delocalised molecular orbitals, so the molecule shows aromatic character. Each of the ball's 60 vertices holds a carbon; there are both C–C single bonds (143.5 pm) and C=C double bonds (138.3 pm). Spherical fullerenes are nicknamed 'bucky balls'."
+    },
+    {
+     "type": "anim",
+     "name": "carbon-allotropes",
+     "title": "Allotropes of carbon",
+     "caption": "Pick diamond, graphite or C₆₀ and rotate the structure. Hybridisation, bond lengths, density, Δ_{f}H° and conductivity are compared below."
+    },
+    {
+     "type": "p",
+     "text": "Thermodynamically, graphite is the most stable allotrope of carbon, so its Δ_{f}H° is taken as zero. The Δ_{f}H° values of diamond and fullerene (C₆₀) are 1.90 and 38.1 kJ mol⁻¹."
+    },
+    {
+     "type": "p",
+     "text": "The other elemental forms of carbon (carbon black, coke and charcoal) are impure forms of graphite or fullerenes. Carbon black is made by burning hydrocarbons in a limited supply of air; charcoal and coke are made by heating wood and coal at high temperature in the absence of air."
+    },
+    {
+     "type": "p",
+     "text": "**11.7.4 Uses of carbon.** Graphite fibres embedded in plastic give light but strong composites for tennis rackets, fishing rods, aircraft and canoes. Being a good conductor, graphite is used for electrodes in batteries and industrial electrolysis. Crucibles are made of graphite because it is inert to dilute acids and alkalis. Highly porous activated charcoal adsorbs poisonous gases and is used in water filters and in air conditioning to control odour. Carbon black is used in black ink, paints and as a filler in automobile tyres, and coke as a fuel and as a reducing agent in metallurgy. Diamond is a precious gem, weighed in carats (1 carat = 200 mg)."
+    }
+   ]
+  },
+  {
+   "id": "carbon-oxides",
+   "title": "11.8 Some important compounds of carbon and silicon (a): oxides of carbon",
+   "blocks": [
+    {
+     "type": "note",
+     "kind": "key",
+     "label": "Key idea",
+     "text": "CO is neutral, reducing and poisonous; CO₂ is acidic and linear."
+    },
+    {
+     "type": "p",
+     "text": "The two important oxides of carbon are carbon monoxide (CO) and carbon dioxide (CO₂)."
+    },
+    {
+     "type": "p",
+     "text": "**11.8.1 Carbon monoxide.** CO forms by the incomplete oxidation of carbon in a limited supply of oxygen or air. In the laboratory small amounts of pure CO are made by dehydrating formic acid with concentrated H₂SO₄ at 373 K. Commercially CO is made by passing steam over red-hot coke; the mixture of CO and H₂ is called [[water-gas]] or synthesis gas. If air is used instead of steam, a mixture of CO and N₂ forms, called [[producer-gas]]. Both are important industrial fuels: the CO in them burns to CO₂, releasing heat."
+    },
+    {
+     "type": "formula",
+     "label": "Preparation of CO",
+     "text": "2C(s) + O₂(g) → 2CO(g)   (Δ)\nHCOOH → H₂O + CO   (373 K, conc. H₂SO₄)\nC(s) + H₂O(g) → CO(g) + H₂(g)   (473–1273 K; water gas)\n2C(s) + O₂(g) + 4N₂(g) → 2CO(g) + 4N₂(g)   (1273 K; producer gas)"
+    },
+    {
+     "type": "p",
+     "text": "CO is a colourless, odourless gas, almost insoluble in water. It is a powerful reducing agent and reduces almost all metal oxides except those of the alkali and alkaline earth metals, aluminium and a few transition metals. This is why it is used in extracting many metals from their oxide ores."
+    },
+    {
+     "type": "formula",
+     "label": "CO as a reducing agent",
+     "text": "Fe₂O₃(s) + 3CO(g) → 2Fe(s) + 3CO₂(g)   (Δ)\nZnO(s) + CO(g) → Zn(s) + CO₂(g)   (Δ)"
+    },
+    {
+     "type": "p",
+     "text": "In CO there is one sigma and two π bonds between C and O: :C≡O:. The lone pair on carbon lets CO act as a donor, and on heating it combines with certain metals to form [[carbonyl]]s. The complex CO forms with haemoglobin is about 300 times more stable than the oxygen–haemoglobin complex. Haemoglobin in red blood cells can then no longer carry oxygen, which ultimately causes death — that is why CO is highly poisonous."
+    },
+    {
+     "type": "p",
+     "text": "**11.8.2 Carbon dioxide.** CO₂ forms when carbon and carbon-containing fuels burn in excess air. In the laboratory it is made from calcium carbonate and dilute HCl, and commercially by heating limestone."
+    },
+    {
+     "type": "formula",
+     "label": "Preparation of CO₂",
+     "text": "C(s) + O₂(g) → CO₂(g)   (Δ)\nCH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g)   (Δ)\nCaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + CO₂(g) + H₂O(l)"
+    },
+    {
+     "type": "p",
+     "text": "CO₂ is a colourless, odourless gas. Its low solubility in water gives it immense geochemical and biochemical importance. With water it forms carbonic acid (H₂CO₃), a weak dibasic acid that ionises in two steps. The H₂CO₃/HCO₃⁻ buffer system keeps the pH of blood between 7.26 and 7.42. Being acidic, CO₂ combines with alkalis to form metal carbonates."
+    },
+    {
+     "type": "formula",
+     "label": "Ionisation of carbonic acid",
+     "text": "H₂CO₃(aq) + H₂O(l) ⇌ HCO₃⁻(aq) + H₃O⁺(aq)\nHCO₃⁻(aq) + H₂O(l) ⇌ CO₃²⁻(aq) + H₃O⁺(aq)"
+    },
+    {
+     "type": "p",
+     "text": "The atmosphere holds about 0.03% CO₂ by volume. Green plants turn it into glucose by photosynthesis, and plants and animals, including humans, depend on this food. CO₂ is not poisonous like CO. But burning more fossil fuel and decomposing limestone for cement have raised the CO₂ in the atmosphere, which strengthens the [[greenhouse]] and has pushed atmospheric temperature towards a dangerous level."
+    },
+    {
+     "type": "formula",
+     "label": "Photosynthesis",
+     "text": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O   (hν, chlorophyll)"
+    },
+    {
+     "type": "p",
+     "text": "When liquefied CO₂ is allowed to expand rapidly it solidifies into [[dry-ice]], used as a refrigerant for ice cream and frozen food. Gaseous CO₂ is used in carbonated soft drinks. Being heavy and non-supporting of combustion, it is used as a fire extinguisher. A great deal of CO₂ is used to make urea."
+    },
+    {
+     "type": "p",
+     "text": "In CO₂ the carbon is sp hybridised. Its two sp orbitals form two sigma bonds with p orbitals of the two oxygens, and its other two electrons form pπ–pπ bonds with oxygen. So the molecule is linear, with each C–O bond 115 pm long. Each C–O bond is polar, but the two bond dipoles are equal and opposite, so the molecule has zero dipole moment."
+    },
+    {
+     "type": "formula",
+     "label": "Resonance structures of CO₂",
+     "text": "⁻:Ö–C≡O:⁺ ↔ :Ö=C=Ö: ↔ ⁺:O≡C–Ö:⁻"
+    },
+    {
+     "type": "note",
+     "kind": "warn",
+     "label": "Careful",
+     "text": "The textbook prints the C–O bond length in CO₂ as '1.15 pm'; the correct value is 115 pm (= 1.15 Å)."
+    },
+    {
+     "type": "anim",
+     "name": "co-co2",
+     "title": "Structures of CO and CO₂",
+     "caption": "Pick CO or CO₂. Step through the triple bond and carbon lone pair of CO, and the linear shape, bond dipoles and resonance forms of CO₂."
+    }
+   ]
+  },
+  {
+   "id": "silicon-compounds",
+   "title": "11.8 (b): silica, silicones, silicates and zeolites",
+   "blocks": [
+    {
+     "type": "note",
+     "kind": "key",
+     "label": "Key idea",
+     "text": "The chemistry of silicon rests on the strong Si–O bond: silica, silicones, silicates and zeolites."
+    },
+    {
+     "type": "p",
+     "text": "**11.8.3 Silicon dioxide.** About 95% of the Earth's crust is made of silica and silicates. Silicon dioxide, commonly called [[silica]], occurs in several crystalline forms — quartz, cristobalite and tridymite — which interconvert at suitable temperatures."
+    },
+    {
+     "type": "p",
+     "text": "Silicon dioxide is a covalent three-dimensional network solid. Each Si is bonded tetrahedrally to four O atoms, and each O to two Si atoms. Every corner is shared with another tetrahedron; the whole crystal can be thought of as one giant molecule with eight-membered rings of alternating Si and O. Because the Si–O bond enthalpy is very high, silica is almost inert — even at high temperature it does not react with halogens, dihydrogen, most acids and metals. It is, however, attacked by HF and NaOH."
+    },
+    {
+     "type": "formula",
+     "label": "Reactions of silica",
+     "text": "SiO₂ + 2NaOH → Na₂SiO₃ + H₂O\nSiO₂ + 4HF → SiF₄ + 2H₂O"
+    },
+    {
+     "type": "p",
+     "text": "Quartz is widely used as a [[piezoelectric]]; it has made possible very accurate clocks, modern radio and television broadcasting and mobile radio communication. Silica gel is used as a drying agent and as a support for chromatography and catalysts. Kieselguhr, an amorphous form of silica, is used in filtration plants."
+    },
+    {
+     "type": "p",
+     "text": "**11.8.4 Silicones.** [[silicone]]s are organosilicon polymers with the repeating unit (–R₂SiO–). The starting materials are alkyl- or aryl-substituted silicon chlorides RₙSiCl₍₄₋ₙ₎, where R is an alkyl or aryl group. Methyl chloride reacts with silicon at 573 K in the presence of copper to give various methyl-substituted chlorosilanes (MeSiCl₃, Me₂SiCl₂, Me₃SiCl) and a little Me₄Si."
+    },
+    {
+     "type": "formula",
+     "label": "Making silicones",
+     "text": "2CH₃Cl + Si → (CH₃)₂SiCl₂   (Cu powder, 573 K)\n(CH₃)₂SiCl₂ + 2H₂O → (CH₃)₂Si(OH)₂ + 2HCl\nn (CH₃)₂Si(OH)₂ → –[O–Si(CH₃)₂]ₙ– + n H₂O   (condensation polymerisation)"
+    },
+    {
+     "type": "p",
+     "text": "Hydrolysis of dimethyldichlorosilane followed by condensation polymerisation gives straight-chain polymers. The chain length can be controlled by adding (CH₃)₃SiCl: it has only one –OH, so it caps the chain end and stops further growth."
+    },
+    {
+     "type": "p",
+     "text": "With non-polar alkyl groups all round, silicones repel water. They have high thermal stability and dielectric strength and resist oxidation and chemicals. They are used as sealants, greases, electrical insulators and for waterproofing fabrics. Being biocompatible, they are used in surgical and cosmetic implants."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 11.8",
+     "text": "Question: What are silicones?\nSolution: Simple silicones are polymers made of (–R₂Si–O–)ₙ chains in which alkyl or phenyl groups occupy the remaining two bonding positions of Si. They are water repellent."
+    },
+    {
+     "type": "anim",
+     "name": "silicone-chain",
+     "title": "Building a silicone chain",
+     "caption": "Change the ratio of Me₂SiCl₂ to the end-capping Me₃SiCl and see how long the chain grows. Adding MeSiCl₃ cross-links the chains."
+    },
+    {
+     "type": "p",
+     "text": "**11.8.5 Silicates.** Many [[silicate]] minerals occur in nature, such as feldspar, zeolites, mica and asbestos. Their basic unit is SiO₄⁴⁻, in which each Si is bonded tetrahedrally to four O atoms. A silicate may contain such separate SiO₄⁴⁻ units, or several units may join by sharing 1, 2, 3 or 4 oxygen atoms, giving chains, rings, sheets or three-dimensional structures. The negative charge is balanced by the positive charge of metal ions. When all four corners are shared, a three-dimensional network results. Glass and cement are two important man-made silicates."
+    },
+    {
+     "type": "anim",
+     "name": "silicates",
+     "title": "Silicate structures",
+     "caption": "Choose how many oxygens each SiO₄ tetrahedron shares (0–4): see separate ions, pairs, chains, sheets and the 3-D network. The formula and charge of the repeat unit are worked out for you."
+    },
+    {
+     "type": "p",
+     "text": "**11.8.6 Zeolites.** If some silicon atoms in the three-dimensional network of silicon dioxide are replaced by aluminium atoms, the structure is called an aluminosilicate. The aluminosilicate framework carries a negative charge, balanced by cations such as Na⁺, K⁺ or Ca²⁺. Feldspar and [[zeolite]]s are examples. Zeolites are widely used as catalysts in the petrochemical industry for cracking and isomerising hydrocarbons; the zeolite ZSM-5, for example, converts alcohols directly into gasoline (petrol). Hydrated zeolites are used as ion exchangers to soften hard water."
+    },
+    {
+     "type": "anim",
+     "name": "zeolite",
+     "title": "Softening hard water with a zeolite",
+     "caption": "Run hard water through a zeolite: each Ca²⁺ or Mg²⁺ ion taken up releases two Na⁺. When the zeolite is saturated, regenerate it with NaCl solution."
+    }
+   ]
+  }
+ ],
+ "summary": [
+  "The p-block (groups 13–18) holds metals, non-metals and metalloids; the valence-shell configuration is ns²np¹⁻⁶ (except He). Differences in the inner core cause many of the differences in properties.",
+  "The group oxidation state is stable for the light elements; for the heavy ones the state two lower (Tl⁺, Pb²⁺) is more stable: the inert pair effect.",
+  "The first member (B, C) is small and has no d orbitals, so its maximum covalency is 4 and it forms pπ–pπ multiple bonds.",
+  "Boron compounds are electron-deficient Lewis acids: BF₃ + NH₃ → F₃B←NH₃; AlCl₃ exists as the dimer Al₂Cl₆.",
+  "The borax bead test identifies transition metals. B(OH)₃ is a weak monobasic Lewis acid. Diborane has two 3c–2e (banana) bonds.",
+  "Group 14 elements show +4 and +2; the stability of +2 rises Ge < Sn < Pb. Catenation falls C ≫ Si > Ge ≈ Sn; Pb shows none.",
+  "Allotropes of carbon: diamond (sp³, C–C 154 pm), graphite (sp², 141.5 pm, layers 340 pm apart) and fullerene (C₆₀). Graphite is the most stable thermodynamically.",
+  "CO is neutral, reducing and poisonous (it forms carbonyls and a complex with haemoglobin 300 times more stable than with O₂); CO₂ is acidic and linear, and rising CO₂ adds to the greenhouse effect.",
+  "Silica is a 3-D network; silicates are built from SiO₄⁴⁻ units; silicones (–R₂SiO–)ₙ repel water; zeolites are catalysts and ion exchangers."
+ ]
+}

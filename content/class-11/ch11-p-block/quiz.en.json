@@ -1,0 +1,246 @@
+{
+ "questions": [
+  {
+   "q": "What is the general valence-shell configuration of the p-block elements?",
+   "options": [
+    "ns¹⁻²",
+    "ns²np¹⁻⁶",
+    "(n−1)d¹⁻¹⁰ns²",
+    "ns²np⁶nd¹"
+   ],
+   "answer": 1,
+   "explain": "The last electron enters a p orbital, with the s orbital already full: ns²np¹⁻⁶ (except helium, 1s²)."
+  },
+  {
+   "q": "Which is the correct order of stability of the +1 oxidation state in group 13?",
+   "options": [
+    "Tl < In < Ga < Al",
+    "Al < Ga < In < Tl",
+    "Ga < Al < Tl < In",
+    "Equal for all"
+   ],
+   "answer": 1,
+   "explain": "The inert pair effect grows down the group, so the stability of +1 rises Al < Ga < In < Tl."
+  },
+  {
+   "q": "Why is the atomic radius of gallium (135 pm) smaller than that of aluminium (143 pm)?",
+   "options": [
+    "Ga has one shell fewer",
+    "Ga's 10 3d electrons shield poorly, so the effective nuclear charge is higher",
+    "Ga is a non-metal",
+    "Ga has a smaller mass"
+   ],
+   "answer": 1,
+   "explain": "Ga has an extra 10 d electrons that shield the nucleus poorly, so the outer electrons are pulled in more strongly."
+  },
+  {
+   "q": "Which statement is true for thallium?",
+   "options": [
+    "Tl³⁺ is its most stable ion",
+    "Its main oxidation state is +1 and Tl³⁺ is a strong oxidant",
+    "Tl forms no compounds",
+    "Its E°(Tl³⁺/Tl) is negative"
+   ],
+   "answer": 1,
+   "explain": "E°(Tl³⁺/Tl) = +1.26 V; Tl³⁺ is easily reduced to Tl⁺, so it is a strong oxidant. Tl⁺ is more stable because of the inert pair effect."
+  },
+  {
+   "q": "How does the shape around B change when BCl₃ reacts with NH₃?",
+   "options": [
+    "Tetrahedral → planar",
+    "Trigonal planar → tetrahedral",
+    "Linear → planar",
+    "No change"
+   ],
+   "answer": 1,
+   "explain": "BCl₃ (sp², 120°) accepts NH₃'s lone pair to give Cl₃B←NH₃, in which B is sp³ and tetrahedral."
+  },
+  {
+   "q": "An aqueous solution of borax is",
+   "options": [
+    "neutral",
+    "amphoteric",
+    "basic",
+    "acidic"
+   ],
+   "answer": 2,
+   "explain": "Na₂B₄O₇ + 7H₂O → 2NaOH + 4H₃BO₃ gives a strong base and a weak acid, so the solution is basic (Exercise 11.33)."
+  },
+  {
+   "q": "Boric acid is polymeric because",
+   "options": [
+    "it is acidic",
+    "it has hydrogen bonds",
+    "it is monobasic",
+    "of its geometry"
+   ],
+   "answer": 1,
+   "explain": "Planar BO₃ units are linked into layers by hydrogen bonds (Exercise 11.34)."
+  },
+  {
+   "q": "Boric acid is a weak monobasic acid. How does it act as an acid?",
+   "options": [
+    "By giving up H⁺ from its own –OH",
+    "As a Lewis acid, by accepting OH⁻ from water",
+    "By releasing H⁻",
+    "By giving B³⁺ ions"
+   ],
+   "answer": 1,
+   "explain": "B(OH)₃ + 2HOH → [B(OH)₄]⁻ + H₃O⁺: B's empty p orbital takes OH⁻; it is not a protonic acid."
+  },
+  {
+   "q": "What is the hybridisation of boron in diborane?",
+   "options": [
+    "sp",
+    "sp²",
+    "sp³",
+    "dsp²"
+   ],
+   "answer": 2,
+   "explain": "Each B is sp³: two orbitals make terminal B–H bonds and two take part in the bridges, one of them empty (Exercise 11.35)."
+  },
+  {
+   "q": "How many three-centre two-electron bonds does diborane have?",
+   "options": [
+    "None",
+    "One",
+    "Two",
+    "Four"
+   ],
+   "answer": 2,
+   "explain": "There are two bridging B–H–B bonds, each holding three atoms with two electrons; the four terminal B–H bonds are ordinary 2c–2e bonds."
+  },
+  {
+   "q": "Boron cannot form BF₆³⁻ but aluminium forms AlF₆³⁻. Why?",
+   "options": [
+    "B has no d orbitals, so its maximum covalency is 4",
+    "F is too large",
+    "B is a metal",
+    "Al is more electronegative"
+   ],
+   "answer": 0,
+   "explain": "Second-period B has only 2s and 2p orbitals and cannot hold more than 8 electrons; Al has empty 3d orbitals."
+  },
+  {
+   "q": "The elements of group 14",
+   "options": [
+    "show only the +4 oxidation state",
+    "show the +2 and +4 oxidation states",
+    "form M²⁻ and M⁴⁺ ions",
+    "form M²⁺ and M⁴⁺ ions"
+   ],
+   "answer": 1,
+   "explain": "With ns²np² the common states are +4 and +2; +4 compounds are generally covalent rather than ionic (Exercise 11.37)."
+  },
+  {
+   "q": "Which of these is a strong oxidising agent?",
+   "options": [
+    "SnCl₂",
+    "PbO₂ (Pb⁴⁺)",
+    "CCl₄",
+    "SiO₂"
+   ],
+   "answer": 1,
+   "explain": "Because of the inert pair effect Pb(II) is stable, so Pb(IV) is easily reduced — a strong oxidant. SnCl₂, by contrast, is a reducing agent."
+  },
+  {
+   "q": "Why does PbI₄ not exist?",
+   "options": [
+    "The energy from forming Pb–I bonds is not enough to unpair the 6s² electrons",
+    "Iodine is too reactive",
+    "Pb has no d orbitals",
+    "PbI₄ is too ionic"
+   ],
+   "answer": 0,
+   "explain": "Reaching +4 needs the 6s² pair to bond; the weak Pb–I bonds cannot pay back that energy."
+  },
+  {
+   "q": "CCl₄ is not hydrolysed by water but SiCl₄ is. Why?",
+   "options": [
+    "Si has empty 3d orbitals that can accept water's lone pair",
+    "The C–Cl bond is weak",
+    "CCl₄ is ionic",
+    "SiCl₄ is non-polar"
+   ],
+   "answer": 0,
+   "explain": "Carbon has no d orbitals and cannot exceed covalency 4; Si takes O's lone pair into a d orbital, starting hydrolysis that ends in Si(OH)₄."
+  },
+  {
+   "q": "Which is the correct order of the tendency to catenate?",
+   "options": [
+    "Pb > Sn > Ge > Si > C",
+    "C ≫ Si > Ge ≈ Sn",
+    "Si > C > Ge > Sn",
+    "C ≈ Si ≈ Ge ≈ Sn"
+   ],
+   "answer": 1,
+   "explain": "Bond enthalpies: C–C 348, Si–Si 297, Ge–Ge 260, Sn–Sn 240 kJ mol⁻¹; Pb shows no catenation."
+  },
+  {
+   "q": "Thermodynamically, the most stable form of carbon is",
+   "options": [
+    "diamond",
+    "graphite",
+    "fullerene",
+    "coal"
+   ],
+   "answer": 1,
+   "explain": "Graphite has Δ_{f}H° = 0; diamond 1.90 and C₆₀ 38.1 kJ mol⁻¹ (Exercise 11.36)."
+  },
+  {
+   "q": "Graphite conducts electricity but diamond does not. Why?",
+   "options": [
+    "In graphite each C is sp² and the fourth electron is in a delocalised π system",
+    "Graphite contains free ions",
+    "Diamond has a low density",
+    "Diamond is layered"
+   ],
+   "answer": 0,
+   "explain": "In diamond all four electrons are locked in sp³ sigma bonds. In graphite the π electrons move freely over each layer."
+  },
+  {
+   "q": "How many five- and six-membered rings does C₆₀ have?",
+   "options": [
+    "12 and 20",
+    "20 and 12",
+    "6 and 24",
+    "10 and 20"
+   ],
+   "answer": 0,
+   "explain": "C₆₀ has 12 five-membered and 20 six-membered rings; a five-membered ring is fused only to six-membered ones."
+  },
+  {
+   "q": "Why is CO poisonous?",
+   "options": [
+    "It is acidic",
+    "It binds haemoglobin about 300 times more firmly than oxygen does",
+    "It lowers the pH of blood",
+    "It condenses in the lungs"
+   ],
+   "answer": 1,
+   "explain": "The lone pair on CO's carbon forms a stable complex with haemoglobin, which can then no longer carry oxygen."
+  },
+  {
+   "q": "Why is the dipole moment of CO₂ zero?",
+   "options": [
+    "The C–O bonds are non-polar",
+    "The molecule is linear and the two bond dipoles are equal and opposite",
+    "Carbon is sp³ hybridised",
+    "CO₂ is ionic"
+   ],
+   "answer": 1,
+   "explain": "C is sp hybridised and O=C=O is linear (180°); the two equal dipoles point opposite ways and cancel."
+  },
+  {
+   "q": "If each SiO₄ tetrahedron in a silicate shares two oxygens (a chain), what is the repeat unit?",
+   "options": [
+    "SiO₄⁴⁻",
+    "(SiO₃)ₙ²ⁿ⁻",
+    "(Si₂O₅)ₙ²ⁿ⁻",
+    "SiO₂"
+   ],
+   "answer": 1,
+   "explain": "Sharing two oxygens gives 2 + 2 × ½ = 3 O per Si, and charge 4 − 2 × 3 = −2, so (SiO₃)ₙ²ⁿ⁻."
+  }
+ ]
+}

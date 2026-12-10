@@ -1,0 +1,1519 @@
+{
+ "id": "class-11/ch10-s-block",
+ "class": 11,
+ "number": 10,
+ "title": {
+  "as": "s- গোষ্ঠীৰ মৌলসমূহ",
+  "en": "The s-Block Elements"
+ },
+ "scripts": [
+  "anim.js"
+ ],
+ "goals": [
+  "Describe the general characteristics of the [[alkali-metal]]s and their compounds",
+  "Describe the general characteristics of the [[alkaline-earth]]s and their compounds",
+  "Explain the group trends in size, [[ionisation-enthalpy]], [[hydration-enthalpy]] and E°",
+  "Understand the anomalous behaviour of lithium and beryllium and the [[diagonal]]",
+  "Describe how important compounds of sodium and calcium (including Portland cement) are made, their properties and uses",
+  "Explain the biological importance of sodium, potassium, magnesium and calcium"
+ ],
+ "glossary": {
+  "s-block": {
+   "as": "s-গোষ্ঠী",
+   "en": "s-block",
+   "def": "Elements whose last electron enters the outermost s orbital: groups 1 and 2."
+  },
+  "alkali-metal": {
+   "as": "ক্ষাৰ ধাতু",
+   "en": "alkali metal",
+   "def": "A group 1 metal (Li–Fr); its hydroxide is a strong alkali."
+  },
+  "alkaline-earth": {
+   "as": "ক্ষাৰমৃত্তিকা ধাতু",
+   "en": "alkaline earth metal",
+   "def": "A group 2 metal (Be–Ra); its oxides are alkaline and occur in the earth's crust."
+  },
+  "diagonal": {
+   "as": "কৰ্ণ সম্বন্ধ",
+   "en": "diagonal relationship",
+   "def": "Similarity between a period-2 element and the period-3 element of the next group (Li–Mg, Be–Al)."
+  },
+  "ionisation-enthalpy": {
+   "as": "আয়নীকৰণ এনথালপি",
+   "en": "ionisation enthalpy",
+   "def": "The energy needed to remove an electron from a gaseous atom (kJ mol⁻¹)."
+  },
+  "hydration-enthalpy": {
+   "as": "জলযোজন এনথালপি",
+   "en": "hydration enthalpy",
+   "def": "The energy released when a gaseous ion is surrounded by water molecules; larger for small ions."
+  },
+  "flame-photometry": {
+   "as": "শিখা ফ'টমিতি",
+   "en": "flame photometry",
+   "def": "Measuring the amount of a metal from the intensity of light it emits in a flame."
+  },
+  "photoelectric-cell": {
+   "as": "আলোকবৈদ্যুতিক কোষ",
+   "en": "photoelectric cell",
+   "def": "A cell that gives a current when light ejects electrons from it; Cs and K are used."
+  },
+  "peroxide": {
+   "as": "পেৰক্সাইড",
+   "en": "peroxide",
+   "def": "An oxide containing the O₂²⁻ ion, e.g. Na₂O₂."
+  },
+  "superoxide": {
+   "as": "ছুপাৰ অক্সাইড",
+   "en": "superoxide",
+   "def": "An oxide containing the O₂⁻ ion, e.g. KO₂; paramagnetic because of one unpaired electron."
+  },
+  "paramagnetic": {
+   "as": "পৰাচুম্বকীয়",
+   "en": "paramagnetic",
+   "def": "Attracted by a magnetic field because of unpaired electrons."
+  },
+  "diamagnetic": {
+   "as": "অনুচুম্বকীয়",
+   "en": "diamagnetic",
+   "def": "All electrons paired; weakly repelled by a magnetic field."
+  },
+  "reducing-agent": {
+   "as": "বিজাৰক",
+   "en": "reducing agent",
+   "def": "A substance that gives electrons to another and is itself oxidised."
+  },
+  "electrode-potential": {
+   "as": "প্ৰমাণ বিজাৰণ বিভৱ",
+   "en": "standard electrode potential",
+   "def": "E° of the Mⁿ⁺/M couple under standard conditions; the more negative, the stronger the metal as a reducing agent."
+  },
+  "ammoniated-electron": {
+   "as": "এম'নিয়াযুক্ত ইলেক্ট্ৰন",
+   "en": "ammoniated electron",
+   "def": "A free electron surrounded by NH₃ molecules in liquid ammonia; makes the solution blue and conducting."
+  },
+  "lattice-enthalpy": {
+   "as": "লেটিচ এনথালপি",
+   "en": "lattice enthalpy",
+   "def": "The energy needed to break one mole of an ionic solid into gaseous ions."
+  },
+  "polarisation": {
+   "as": "ধ্ৰুৱণ",
+   "en": "polarisation",
+   "def": "Distortion of an anion's electron cloud by a small, highly charged cation; it makes the bond more covalent."
+  },
+  "deliquescent": {
+   "as": "উদগ্ৰাহী",
+   "en": "deliquescent",
+   "def": "Absorbs moisture from the air and dissolves in it."
+  },
+  "thermal-stability": {
+   "as": "তাপীয় সুস্থিৰতা",
+   "en": "thermal stability",
+   "def": "The ability of a compound to resist decomposition on heating."
+  },
+  "amphoteric": {
+   "as": "উভধৰ্মী",
+   "en": "amphoteric",
+   "def": "Reacts with both acids and bases."
+  },
+  "solvay": {
+   "as": "ছলভে পদ্ধতি",
+   "en": "Solvay process",
+   "def": "Industrial process making sodium carbonate from NaCl, NH₃ and CO₂."
+  },
+  "washing-soda": {
+   "as": "কাপোৰ ধোৱা ছ'ডা",
+   "en": "washing soda",
+   "def": "Na₂CO₃·10H₂O."
+  },
+  "soda-ash": {
+   "as": "ছ'ডা ভস্ম",
+   "en": "soda ash",
+   "def": "Anhydrous sodium carbonate, Na₂CO₃."
+  },
+  "brine": {
+   "as": "ব্ৰাইন",
+   "en": "brine",
+   "def": "A saturated aqueous solution of NaCl."
+  },
+  "castner-kellner": {
+   "as": "কাষ্টনাৰ-কেলনাৰ কোষ",
+   "en": "Castner–Kellner cell",
+   "def": "Cell that makes NaOH by electrolysing brine with a mercury cathode."
+  },
+  "baking-soda": {
+   "as": "বেকিং ছ'ডা",
+   "en": "baking soda",
+   "def": "Sodium hydrogencarbonate, NaHCO₃."
+  },
+  "na-k-pump": {
+   "as": "ছ'ডিয়াম-পটেছিয়াম পাম্প",
+   "en": "sodium–potassium pump",
+   "def": "A membrane protein that uses ATP to move Na⁺ out of and K⁺ into the cell."
+  },
+  "beryllate": {
+   "as": "বেৰিলেট আয়ন",
+   "en": "beryllate ion",
+   "def": "[Be(OH)₄]²⁻, formed when Be(OH)₂ dissolves in excess alkali."
+  },
+  "quicklime": {
+   "as": "শুকান চূণ",
+   "en": "quick lime",
+   "def": "Calcium oxide, CaO."
+  },
+  "slaked-lime": {
+   "as": "শিথিলিত চূণ",
+   "en": "slaked lime",
+   "def": "Calcium hydroxide, Ca(OH)₂."
+  },
+  "slaking": {
+   "as": "চূণৰ শিথিলীকৰণ",
+   "en": "slaking of lime",
+   "def": "Adding water to CaO to make Ca(OH)₂."
+  },
+  "lime-water": {
+   "as": "চূণ পানী",
+   "en": "lime water",
+   "def": "A dilute aqueous solution of Ca(OH)₂; turns milky with CO₂."
+  },
+  "milk-of-lime": {
+   "as": "চূণ দুগ্ধ",
+   "en": "milk of lime",
+   "def": "A suspension of Ca(OH)₂ in water."
+  },
+  "plaster-of-paris": {
+   "as": "প্লাষ্টাৰ অৱ পেৰিছ",
+   "en": "plaster of Paris",
+   "def": "Calcium sulphate hemihydrate, CaSO₄·½H₂O."
+  },
+  "dead-burnt": {
+   "as": "মৃত দগ্ধ প্লাষ্টাৰ",
+   "en": "dead burnt plaster",
+   "def": "Anhydrous CaSO₄; it does not set with water."
+  },
+  "cement": {
+   "as": "ছিমেন্ট",
+   "en": "cement",
+   "def": "A building material made mainly of lime, silica and alumina (Portland cement)."
+  },
+  "clinker": {
+   "as": "ছিমেন্ট ক্লিংকাৰ",
+   "en": "cement clinker",
+   "def": "The fused lumps obtained by strongly heating clay and limestone together."
+  },
+  "setting": {
+   "as": "স্থিৰীভৱন",
+   "en": "setting",
+   "def": "The hardening of plaster or cement after mixing with water."
+  },
+  "cofactor": {
+   "as": "সহগুণক",
+   "en": "cofactor",
+   "def": "A non-protein helper an enzyme needs to work, e.g. Mg²⁺."
+  }
+ },
+ "sections": [
+  {
+   "id": "intro",
+   "title": "Introducing the s-block",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "In the atoms of the [[s-block]] elements the last electron enters the s orbital of the outermost shell. An s orbital holds at most two electrons, so the s-block has only two groups: group 1 and group 2."
+    },
+    {
+     "type": "p",
+     "text": "The group 1 elements lithium, sodium, potassium, rubidium, caesium and francium are called [[alkali-metal]]s because they react with water to give strongly alkaline hydroxides. The group 2 elements beryllium, magnesium, calcium, strontium, barium and radium are (apart from beryllium) called [[alkaline-earth]]s: their oxides and hydroxides are alkaline, and the oxides are found in the earth's crust."
+    },
+    {
+     "type": "formula",
+     "label": "General electronic configuration",
+     "text": "Alkali metals: [noble gas] ns¹\nAlkaline earth metals: [noble gas] ns²"
+    },
+    {
+     "type": "p",
+     "text": "Among the alkali metals, sodium and potassium are plentiful; lithium, rubidium and caesium are much rarer. Francium is highly radioactive: its longest-lived isotope, ²²³Fr, has a half-life of only 21 minutes. Among the alkaline earth metals, calcium is fifth and magnesium sixth in abundance in the earth's crust; strontium and barium are much scarcer, beryllium is rare, and radium makes up only about 10⁻¹⁰ per cent of igneous rocks."
+    },
+    {
+     "type": "p",
+     "text": "Lithium and beryllium, the first elements of groups 1 and 2, differ in some properties from the rest of their groups and resemble the second element of the next group (Mg and Al). This likeness between elements placed diagonally in the periodic table is called the [[diagonal]]."
+    },
+    {
+     "type": "p",
+     "text": "Ions of sodium, potassium, magnesium and calcium are plentiful in biological fluids. They keep the ionic balance and do vital jobs such as carrying nerve signals."
+    }
+   ]
+  },
+  {
+   "id": "alkali",
+   "title": "10.1 Group 1 elements: alkali metals",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "As the atomic number rises, the physical and chemical properties of the alkali metals change in a regular way. They are taken one at a time below."
+    },
+    {
+     "type": "p",
+     "text": "**10.1.1 Electronic configuration**"
+    },
+    {
+     "type": "p",
+     "text": "Every alkali metal has a single ns¹ valence electron outside a noble-gas core. This electron is far from the nucleus and shielded by the inner shells, so it is loosely held and easily lost to form M⁺. That is why the alkali metals are strongly electropositive and are never found free in nature."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Element",
+      "Symbol",
+      "Electronic configuration"
+     ],
+     "rows": [
+      [
+       "Lithium",
+       "Li",
+       "1s² 2s¹"
+      ],
+      [
+       "Sodium",
+       "Na",
+       "1s² 2s² 2p⁶ 3s¹"
+      ],
+      [
+       "Potassium",
+       "K",
+       "1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹"
+      ],
+      [
+       "Rubidium",
+       "Rb",
+       "[Kr] 5s¹"
+      ],
+      [
+       "Caesium",
+       "Cs",
+       "[Xe] 6s¹"
+      ],
+      [
+       "Francium",
+       "Fr",
+       "[Rn] 7s¹"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**10.1.2 Atomic and ionic radii**"
+    },
+    {
+     "type": "p",
+     "text": "Alkali metal atoms are the largest in their periods. Each step down the group adds a new shell, so both the atomic and the ionic radius increase from Li to Cs. The monovalent ion M⁺ is much smaller than its parent atom (for example Na 186 pm, Na⁺ 102 pm)."
+    },
+    {
+     "type": "p",
+     "text": "**10.1.3 Ionisation enthalpy**"
+    },
+    {
+     "type": "p",
+     "text": "The first [[ionisation-enthalpy]] of the alkali metals is very low and falls from Li to Cs (520 → 376 kJ mol⁻¹). Down the group the nuclear charge rises, but shielding by the inner shells keeps the effective charge almost the same while the atom grows, so the outer electron is easier to remove."
+    },
+    {
+     "type": "p",
+     "text": "**10.1.4 Hydration enthalpy**"
+    },
+    {
+     "type": "p",
+     "text": "The [[hydration-enthalpy]] falls as the ion gets bigger. Water molecules cling most strongly round the small Li⁺ ion, so lithium salts are often hydrated, for example LiCl·2H₂O."
+    },
+    {
+     "type": "formula",
+     "label": "Order of hydration enthalpy",
+     "text": "Li⁺ > Na⁺ > K⁺ > Rb⁺ > Cs⁺"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Property (Table 10.1)",
+      "Li",
+      "Na",
+      "K",
+      "Rb",
+      "Cs",
+      "Fr"
+     ],
+     "rows": [
+      [
+       "Atomic number",
+       "3",
+       "11",
+       "19",
+       "37",
+       "55",
+       "87"
+      ],
+      [
+       "Atomic mass (u)",
+       "6.94",
+       "22.99",
+       "39.10",
+       "85.47",
+       "132.91",
+       "(223)"
+      ],
+      [
+       "Ionisation enthalpy (kJ mol⁻¹)",
+       "520",
+       "496",
+       "419",
+       "403",
+       "376",
+       "≈ 375"
+      ],
+      [
+       "Hydration enthalpy (kJ mol⁻¹)",
+       "−506",
+       "−406",
+       "−330",
+       "−310",
+       "−276",
+       "–"
+      ],
+      [
+       "Metallic radius (pm)",
+       "152",
+       "186",
+       "227",
+       "248",
+       "265",
+       "–"
+      ],
+      [
+       "Ionic radius M⁺ (pm)",
+       "76",
+       "102",
+       "138",
+       "152",
+       "167",
+       "(180)"
+      ],
+      [
+       "Melting point (K)",
+       "454",
+       "371",
+       "336",
+       "312",
+       "302",
+       "–"
+      ],
+      [
+       "Boiling point (K)",
+       "1615",
+       "1156",
+       "1032",
+       "961",
+       "944",
+       "–"
+      ],
+      [
+       "Density (g cm⁻³)",
+       "0.53",
+       "0.97",
+       "0.86",
+       "1.53",
+       "1.90",
+       "–"
+      ],
+      [
+       "E° (M⁺/M) / V",
+       "−3.04",
+       "−2.714",
+       "−2.925",
+       "−2.930",
+       "−2.927",
+       "–"
+      ]
+     ]
+    },
+    {
+     "type": "anim",
+     "name": "group-explorer",
+     "title": "Group 1 and group 2 property explorer",
+     "caption": "Choose a group and a property to see a bar chart of the Table 10.1 and 10.2 values. Tap an element to see its value and the reason for the trend."
+    },
+    {
+     "type": "p",
+     "text": "**10.1.5 Physical properties**"
+    },
+    {
+     "type": "p",
+     "text": "All alkali metals are silvery white, soft and light. Their large atoms give them low densities; density generally rises from Li to Cs, but potassium is lighter than sodium. Each atom gives only one electron to the metallic bond, so the bonding is weak and the melting and boiling points are low."
+    },
+    {
+     "type": "p",
+     "text": "The alkali metals and their salts colour a flame. The heat of the flame excites the outer electron to a higher energy level; when it drops back to the ground state, visible light is given out. The colour identifies the metal in a flame test, and the amount can be measured by [[flame-photometry]] or atomic absorption spectroscopy."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Metal",
+      "Flame colour",
+      "λ / nm"
+     ],
+     "rows": [
+      [
+       "Li",
+       "Crimson red",
+       "670.8"
+      ],
+      [
+       "Na",
+       "Yellow",
+       "589.2"
+      ],
+      [
+       "K",
+       "Violet",
+       "766.5"
+      ],
+      [
+       "Rb",
+       "Red-violet",
+       "780.0"
+      ],
+      [
+       "Cs",
+       "Blue",
+       "455.5"
+      ]
+     ]
+    },
+    {
+     "type": "anim",
+     "name": "flame-colours",
+     "title": "Flame test",
+     "caption": "Pick a metal and put its salt in the flame. The flame colour and the wavelength of the emitted light are marked on the spectrum."
+    },
+    {
+     "type": "p",
+     "text": "Caesium and potassium have such low ionisation enthalpies that light alone knocks electrons out of their surfaces. That is why these two metals are used in [[photoelectric-cell]]s."
+    },
+    {
+     "type": "p",
+     "text": "**10.1.6 Chemical properties**"
+    },
+    {
+     "type": "p",
+     "text": "Because of their large size and low ionisation enthalpy, the alkali metals are very reactive, and the reactivity rises down the group."
+    },
+    {
+     "type": "p",
+     "text": "**(i) Reaction with air.** In dry air the bright surface of an alkali metal tarnishes as an oxide forms; moisture then turns the oxide into hydroxide. In oxygen the metals burn: lithium forms the monoxide, sodium the [[peroxide]], and potassium, rubidium and caesium the [[superoxide]]. A large cation stabilises a large anion such as O₂⁻."
+    },
+    {
+     "type": "formula",
+     "label": "Burning in oxygen",
+     "text": "4Li + O₂ → 2Li₂O (oxide)\n2Na + O₂ → Na₂O₂ (peroxide)\nM + O₂ → MO₂ (superoxide; M = K, Rb, Cs)"
+    },
+    {
+     "type": "p",
+     "text": "In all these oxides the alkali metal has oxidation state +1. Lithium is the exception in another way: it also reacts with the nitrogen of the air, forming the nitride Li₃N. Because they react so readily with air and water, alkali metals are stored under kerosene."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 10.1",
+     "text": "What is the oxidation state of K in KO₂?\n**Solution:** The superoxide ion is O₂⁻ (total charge −1). The compound is neutral, so K = +1."
+    },
+    {
+     "type": "anim",
+     "name": "air-oxides",
+     "title": "Burning in air: oxide, peroxide, superoxide",
+     "caption": "Pick an alkali metal. See the main product of burning, the charge on the oxygen ion, its unpaired electrons and its magnetic behaviour."
+    },
+    {
+     "type": "p",
+     "text": "**(ii) Reaction with water.** The alkali metals react with water to give the hydroxide and dihydrogen. Lithium has the most negative E°, yet it reacts less vigorously than sodium, because of its very small size and very high hydration energy. The other metals react explosively with water. They also react with proton donors such as alcohol, gaseous ammonia and alkynes."
+    },
+    {
+     "type": "formula",
+     "label": "With water",
+     "text": "2M + 2H₂O → 2M⁺ + 2OH⁻ + H₂   (M = an alkali metal)"
+    },
+    {
+     "type": "anim",
+     "name": "water-reaction",
+     "title": "Reaction with water",
+     "caption": "Drop a metal into water. Compare the rate of H₂ bubbles, E° and what is seen; group 2 metals are included too."
+    },
+    {
+     "type": "p",
+     "text": "**(iii) Reaction with dihydrogen.** At about 673 K (lithium at 1073 K) the alkali metals react with dihydrogen to form hydrides. These are ionic solids (M⁺H⁻) with high melting points."
+    },
+    {
+     "type": "formula",
+     "label": "Hydride",
+     "text": "2M + H₂ → 2M⁺H⁻"
+    },
+    {
+     "type": "p",
+     "text": "**(iv) Reaction with halogens.** The alkali metals react vigorously with halogens to form ionic halides M⁺X⁻. Lithium halides, however, are partly covalent. The tiny Li⁺ ion has the greatest power of [[polarisation]]: it pulls and distorts the electron cloud of the anion. A large anion is distorted most easily, so among the lithium halides LiI is the most covalent."
+    },
+    {
+     "type": "p",
+     "text": "**(v) Reducing nature.** The alkali metals are strong [[reducing-agent]]s. Lithium is the strongest and sodium the weakest of them (E° in Table 10.1). The [[electrode-potential]] depends on the total energy of the three steps below. Lithium's ionisation enthalpy is higher, but the tiny Li⁺ ion has such a large hydration enthalpy that its E° is the most negative."
+    },
+    {
+     "type": "formula",
+     "label": "Three steps of M(s) → M⁺(aq)",
+     "text": "M(s) → M(g)   (sublimation enthalpy)\nM(g) → M⁺(g) + e⁻   (ionisation enthalpy)\nM⁺(g) + H₂O → M⁺(aq)   (hydration enthalpy)"
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 10.2",
+     "text": "Arrange in decreasing order of reducing power: I⁻, Ag, Cl⁻, Li, Na. Given: E°(Cl₂/Cl⁻) = +1.36 V, E°(I₂/I⁻) = +0.53 V, E°(Ag⁺/Ag) = +0.79 V, E°(Na⁺/Na) = −2.71 V, E°(Li⁺/Li) = −3.04 V.\n**Solution:** The more negative the E°, the stronger the reducing agent. So the order is Li > Na > I⁻ > Ag > Cl⁻."
+    },
+    {
+     "type": "p",
+     "text": "**(vi) Solutions in liquid ammonia.** The alkali metals dissolve in liquid ammonia to give deep blue solutions that conduct electricity. The solution holds metal ions and [[ammoniated-electron]]s. The ammoniated electron absorbs energy from the red part of visible light, so the solution looks blue. Its unpaired electrons make it [[paramagnetic]]. On standing it slowly gives off hydrogen and forms the amide. In concentrated solutions the colour turns bronze and the solution becomes [[diamagnetic]]."
+    },
+    {
+     "type": "formula",
+     "label": "In liquid ammonia",
+     "text": "M + (x + y) NH₃ → [M(NH₃)ₓ]⁺ + [e(NH₃)ᵧ]⁻\nM⁺(am) + e⁻(am) + NH₃(l) → MNH₂(am) + ½H₂(g)   (am = dissolved in ammonia)"
+    },
+    {
+     "type": "anim",
+     "name": "ammonia-solution",
+     "title": "Alkali metal in liquid ammonia",
+     "caption": "Raise the metal concentration: the dilute solution is blue and paramagnetic, the concentrated one bronze and diamagnetic."
+    },
+    {
+     "type": "p",
+     "text": "**10.1.7 Uses**"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Lithium makes strong alloys: with lead, \"white metal\" for motor-engine bearings; with aluminium, aircraft parts; with magnesium, armour plates.",
+      "Lithium is used in thermonuclear reactions and in electrochemical cells.",
+      "Sodium–lead alloy is used to make tetraethyl lead (PbEt₄) and tetramethyl lead (PbMe₄); these organolead compounds were once added to petrol as anti-knock agents, but lead-free petrol is used now.",
+      "Liquid sodium is the coolant in fast breeder nuclear reactors.",
+      "Potassium is vital in biology; KCl is a fertiliser, KOH is used to make soft soap and to absorb carbon dioxide.",
+      "Caesium is used in photoelectric cells."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "alkali-compounds",
+   "title": "10.2 General characteristics of the compounds of the alkali metals",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Compounds of the alkali metals are generally ionic. The main features of their compounds are given below."
+    },
+    {
+     "type": "p",
+     "text": "**10.2.1 Oxides and hydroxides**"
+    },
+    {
+     "type": "p",
+     "text": "Burnt in excess air, lithium gives mainly Li₂O (with a little Li₂O₂), sodium gives Na₂O₂ (with a little NaO₂), and potassium, rubidium and caesium give superoxides MO₂. Peroxides and superoxides become more stable as the metal ion grows, because a large cation stabilises a large anion through the [[lattice-enthalpy]]."
+    },
+    {
+     "type": "p",
+     "text": "These oxides react readily with water to give hydroxides."
+    },
+    {
+     "type": "formula",
+     "label": "Oxides with water",
+     "text": "M₂O + H₂O → 2M⁺ + 2OH⁻\nM₂O₂ + 2H₂O → 2M⁺ + 2OH⁻ + H₂O₂\n2MO₂ + 2H₂O → 2M⁺ + 2OH⁻ + H₂O₂ + O₂"
+    },
+    {
+     "type": "p",
+     "text": "The pure oxides and peroxides are colourless; the superoxides are yellow or orange and paramagnetic. Sodium peroxide is widely used as an oxidising agent in inorganic chemistry."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 10.3",
+     "text": "Why is KO₂ paramagnetic?\n**Solution:** The superoxide ion O₂⁻ has one unpaired electron in a π*2p molecular orbital, so it is paramagnetic."
+    },
+    {
+     "type": "p",
+     "text": "The hydroxides are white crystalline solids and the strongest of all bases. They dissolve readily in water, giving out much heat because of strong hydration."
+    },
+    {
+     "type": "p",
+     "text": "**10.2.2 Halides**"
+    },
+    {
+     "type": "p",
+     "text": "The alkali metal halides MX (X = F, Cl, Br, I) are colourless crystalline solids with high melting points. They are made by reacting the right oxide, hydroxide or carbonate with the hydrohalic acid HX. All have very negative enthalpies of formation (ΔfH°). Down the group ΔfH° of the fluorides becomes less negative, while that of the chlorides, bromides and iodides becomes more negative. For a given metal, ΔfH° becomes less negative from fluoride to iodide."
+    },
+    {
+     "type": "formula",
+     "label": "Order of melting and boiling points",
+     "text": "fluoride > chloride > bromide > iodide"
+    },
+    {
+     "type": "p",
+     "text": "All the halides dissolve in water. LiF has a very high lattice enthalpy, so it is only slightly soluble. CsI is also poorly soluble, because both ions are large and their hydration enthalpy is small. Being partly covalent, lithium halides dissolve in ethanol, acetone and ethyl acetate; LiCl dissolves in pyridine too."
+    },
+    {
+     "type": "p",
+     "text": "**10.2.3 Salts of oxo-acids**"
+    },
+    {
+     "type": "p",
+     "text": "An oxo-acid has oxo groups and hydroxyl groups (each with an acidic hydrogen) on a central atom, for example carbonic acid H₂CO₃ (OC(OH)₂) and sulphuric acid H₂SO₄ (O₂S(OH)₂). The alkali metals form salts with all the oxo-acids; these are generally soluble in water and thermally stable."
+    },
+    {
+     "type": "p",
+     "text": "The carbonates (M₂CO₃) and most hydrogencarbonates (MHCO₃) are very stable to heat. Electropositivity rises down the group, and so does the [[thermal-stability]] of the carbonates and hydrogencarbonates. Lithium carbonate is not so stable: the small Li⁺ ion polarises the large CO₃²⁻ ion and drives it to the more stable Li₂O and CO₂. Lithium hydrogencarbonate is not obtained as a solid."
+    },
+    {
+     "type": "note",
+     "kind": "exam",
+     "label": "Exam tip",
+     "text": "Exercise 10.14: Li₂CO₃ decomposes at a low temperature but Na₂CO₃ only at a high one. Write two points: Li⁺ is small with a high polarising power; the product Li₂O is stabilised by its high lattice enthalpy."
+    }
+   ]
+  },
+  {
+   "id": "lithium-anomaly",
+   "title": "10.3 Anomalous properties of lithium",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Lithium differs in several ways from the other alkali metals. The two main reasons are (i) the very small size of its atom and ion and (ii) its very high power of [[polarisation]] (charge/radius ratio). As a result its compounds are more covalent and dissolve better in organic solvents. Lithium also shows a [[diagonal]] with magnesium."
+    },
+    {
+     "type": "p",
+     "text": "**10.3.1 Points of difference between lithium and the other alkali metals**"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Lithium is much harder than the other alkali metals; its melting and boiling points are higher.",
+      "Lithium is the least reactive but the strongest reducing agent. Burnt in air it gives mainly the monoxide Li₂O and the nitride Li₃N; the others do not form a nitride.",
+      "LiCl is [[deliquescent]] and crystallises as the hydrate LiCl·2H₂O; the other alkali metal chlorides do not form hydrates.",
+      "Lithium hydrogencarbonate is not obtained as a solid; the other alkali metals form solid hydrogencarbonates.",
+      "Lithium does not form an ethynide with ethyne; the other alkali metals do.",
+      "Lithium nitrate gives Li₂O on heating; the other alkali metal nitrates give the nitrite.",
+      "LiF and Li₂O are much less soluble in water than the fluorides and oxides of the other alkali metals."
+     ],
+     "ordered": true
+    },
+    {
+     "type": "formula",
+     "label": "Heating the nitrates",
+     "text": "4LiNO₃ → 2Li₂O + 4NO₂ + O₂\n2NaNO₃ → 2NaNO₂ + O₂"
+    },
+    {
+     "type": "p",
+     "text": "**10.3.2 Points of similarity between lithium and magnesium**"
+    },
+    {
+     "type": "p",
+     "text": "Lithium and magnesium are alike mainly because they are almost the same size: atomic radii Li = 152 pm and Mg = 160 pm; ionic radii Li⁺ = 76 pm and Mg²⁺ = 72 pm."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Both are harder and lighter than the other elements of their groups.",
+      "Both react slowly with water. Their oxides and hydroxides are much less soluble, and the hydroxides decompose easily on heating. Both combine directly with nitrogen to give Li₃N and Mg₃N₂.",
+      "Li₂O and MgO do not form superoxides even in excess oxygen.",
+      "The carbonates of Li and Mg decompose on heating to the oxide and CO₂; neither forms a solid hydrogencarbonate.",
+      "LiCl and MgCl₂ are both soluble in ethanol.",
+      "LiCl and MgCl₂ are both deliquescent and crystallise from water as hydrates (LiCl·2H₂O and MgCl₂·8H₂O)."
+     ],
+     "ordered": true
+    },
+    {
+     "type": "anim",
+     "name": "diagonal",
+     "title": "Diagonal relationship: Li–Mg and Be–Al",
+     "caption": "Pick a pair. Compare the size and charge/radius ratio of the two ions and see their similarities."
+    }
+   ]
+  },
+  {
+   "id": "sodium-compounds",
+   "title": "10.4 Some important compounds of sodium",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Among the industrially important compounds of sodium are sodium carbonate, sodium hydroxide, sodium chloride and sodium hydrogencarbonate. How they are made and used is given below."
+    },
+    {
+     "type": "p",
+     "text": "**Sodium carbonate (washing soda), Na₂CO₃·10H₂O**"
+    },
+    {
+     "type": "p",
+     "text": "Sodium carbonate is usually made by the [[solvay]]. The key fact is that sodium hydrogencarbonate is only slightly soluble in water. When CO₂ is passed through a concentrated NaCl solution saturated with ammonia, ammonium carbonate and then ammonium hydrogencarbonate form; this reacts with NaCl and NaHCO₃ precipitates."
+    },
+    {
+     "type": "formula",
+     "label": "Reactions of the Solvay process",
+     "text": "2NH₃ + H₂O + CO₂ → (NH₄)₂CO₃\n(NH₄)₂CO₃ + H₂O + CO₂ → 2NH₄HCO₃\nNH₄HCO₃ + NaCl → NH₄Cl + NaHCO₃ ↓\n2NaHCO₃ → Na₂CO₃ + CO₂ + H₂O   (on heating)\n2NH₄Cl + Ca(OH)₂ → 2NH₃ + CaCl₂ + 2H₂O"
+    },
+    {
+     "type": "p",
+     "text": "Ammonia is recovered by treating the NH₄Cl solution with Ca(OH)₂; calcium chloride is obtained as a by-product. Potassium carbonate cannot be made this way, because potassium hydrogencarbonate is too soluble to precipitate."
+    },
+    {
+     "type": "anim",
+     "name": "solvay",
+     "title": "The Solvay process, step by step",
+     "caption": "Press Next to follow what happens in each tower or vessel: ammoniated brine, the carbonating tower, filtering, heating and ammonia recovery."
+    },
+    {
+     "type": "p",
+     "text": "Sodium carbonate is a white crystalline solid that exists as the decahydrate Na₂CO₃·10H₂O, called [[washing-soda]]. It dissolves readily in water. On heating it first gives the monohydrate; above 373 K it becomes completely anhydrous, a white powder called [[soda-ash]]. Its aqueous solution is alkaline because the carbonate ion is hydrolysed."
+    },
+    {
+     "type": "formula",
+     "label": "Heating and hydrolysis",
+     "text": "Na₂CO₃·10H₂O → Na₂CO₃·H₂O + 9H₂O   (375 K)\nNa₂CO₃·H₂O → Na₂CO₃ + H₂O   (> 373 K)\nCO₃²⁻ + H₂O → HCO₃⁻ + OH⁻"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Water softening, laundering and cleaning.",
+      "Making glass, soap, borax and caustic soda.",
+      "In the paper, paint and textile industries.",
+      "As a laboratory reagent in qualitative and quantitative analysis."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Sodium chloride, NaCl**"
+    },
+    {
+     "type": "p",
+     "text": "The main source of sodium chloride is sea water, which contains 2.7–2.9% NaCl by mass. In a warm country like India salt is obtained by evaporating sea water; about 50 lakh (5 million) tonnes a year are made this way in India. Crude salt contains sodium sulphate, calcium sulphate, calcium chloride and magnesium chloride. CaCl₂ and MgCl₂ are deliquescent, so crude salt becomes damp."
+    },
+    {
+     "type": "p",
+     "text": "To get pure NaCl, crude salt is dissolved in a little water and the insoluble impurities are filtered off; hydrogen chloride gas is then passed into the solution and pure NaCl crystallises out. CaCl₂ and MgCl₂ are more soluble and stay in solution. NaCl melts at 1081 K; 36 g dissolves in 100 g of water at 273 K, and the solubility rises only a little with temperature."
+    },
+    {
+     "type": "list",
+     "items": [
+      "As common (table) salt for food.",
+      "For making Na₂O₂, NaOH and Na₂CO₃."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Sodium hydroxide (caustic soda), NaOH**"
+    },
+    {
+     "type": "p",
+     "text": "Sodium hydroxide is usually made by electrolysing [[brine]] in the [[castner-kellner]]. The cell has a mercury cathode and a carbon anode. Sodium set free at the cathode dissolves in mercury to form an amalgam, and chlorine gas is released at the anode. The amalgam is then treated with water to give NaOH and hydrogen."
+    },
+    {
+     "type": "formula",
+     "label": "Castner–Kellner cell",
+     "text": "Cathode: Na⁺ + e⁻ → Na-amalgam   (Hg)\nAnode: Cl⁻ → ½Cl₂ + e⁻\n2Na-amalgam + 2H₂O → 2NaOH + 2Hg + H₂"
+    },
+    {
+     "type": "p",
+     "text": "NaOH is a white, translucent solid that melts at 591 K. It dissolves readily in water to give a strongly alkaline solution. Its crystals are deliquescent. Left in the open, it reacts with CO₂ in the air and becomes coated with white Na₂CO₃."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Making soap, paper, artificial silk and many chemicals.",
+      "Petroleum refining and purifying bauxite.",
+      "Mercerising cotton fabrics in the textile industry.",
+      "Preparing pure fats and oils, and as a laboratory reagent."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Sodium hydrogencarbonate (baking soda), NaHCO₃**"
+    },
+    {
+     "type": "p",
+     "text": "Sodium hydrogencarbonate is called [[baking-soda]] because on heating it decomposes and gives bubbles of CO₂, which make cakes and pastries light and soft. It is made by passing CO₂ through a solution of sodium carbonate; being less soluble, it separates out. It is used as a mild antiseptic for skin infections and in fire extinguishers."
+    },
+    {
+     "type": "formula",
+     "label": "Preparation",
+     "text": "Na₂CO₃ + H₂O + CO₂ → 2NaHCO₃"
+    }
+   ]
+  },
+  {
+   "id": "na-k-bio",
+   "title": "10.5 Biological importance of sodium and potassium",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "A 70 kg person contains about 90 g of sodium and 170 g of potassium, compared with only 5 g of iron and 0.06 g of copper."
+    },
+    {
+     "type": "p",
+     "text": "Sodium ions are found mainly outside cells, in blood plasma and the interstitial fluid around cells. They take part in sending nerve signals, control the flow of water across cell membranes and help carry sugars and amino acids into cells. Potassium ions are the most abundant cations inside cells; they activate many enzymes, take part in producing ATP from the oxidation of glucose, and with sodium help to send nerve signals."
+    },
+    {
+     "type": "p",
+     "text": "Chemically Na⁺ and K⁺ are very alike, but they differ greatly in their ability to cross cell membranes, in how they are transported and in how well they activate enzymes. So their concentrations on the two sides of a cell membrane are very different:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Fluid",
+      "Na⁺ (mmol L⁻¹)",
+      "K⁺ (mmol L⁻¹)"
+     ],
+     "rows": [
+      [
+       "Blood plasma (outside cells)",
+       "143",
+       "5"
+      ],
+      [
+       "Inside red blood cells",
+       "10",
+       "105"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "To keep up this difference, the cell membrane runs an active system called the [[na-k-pump]]. In each cycle it uses one ATP molecule to move Na⁺ out and K⁺ in. More than one third of the ATP used by a resting animal goes into this job, which comes to about 15 kg of ATP per 24 hours for a person."
+    },
+    {
+     "type": "anim",
+     "name": "na-k-pump",
+     "title": "The sodium–potassium pump",
+     "caption": "For each ATP the pump moves 3 Na⁺ out and 2 K⁺ in. Watch the steps of the cycle and see how the concentration difference is kept up."
+    },
+    {
+     "type": "note",
+     "kind": "remember",
+     "label": "Remember",
+     "text": "Na⁺: high outside (143 vs 10 mmol L⁻¹). K⁺: high inside (105 vs 5 mmol L⁻¹). This difference is the basis of nerve signals."
+    }
+   ]
+  },
+  {
+   "id": "alkaline-earth",
+   "title": "10.6 Group 2 elements: alkaline earth metals",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "The group 2 elements are beryllium, magnesium, calcium, strontium, barium and radium. The first, beryllium, behaves differently from the rest and shows a diagonal relationship with aluminium. Their atomic and physical properties are given in Table 10.2."
+    },
+    {
+     "type": "p",
+     "text": "**10.6.1 Electronic configuration**"
+    },
+    {
+     "type": "p",
+     "text": "These elements have two electrons in the s orbital of the outer shell: the general configuration is [noble gas] ns². Like those of the alkali metals, their compounds are mainly ionic."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Element",
+      "Symbol",
+      "Electronic configuration"
+     ],
+     "rows": [
+      [
+       "Beryllium",
+       "Be",
+       "1s² 2s² = [He] 2s²"
+      ],
+      [
+       "Magnesium",
+       "Mg",
+       "[Ne] 3s²"
+      ],
+      [
+       "Calcium",
+       "Ca",
+       "[Ar] 4s²"
+      ],
+      [
+       "Strontium",
+       "Sr",
+       "[Kr] 5s²"
+      ],
+      [
+       "Barium",
+       "Ba",
+       "[Xe] 6s²"
+      ],
+      [
+       "Radium",
+       "Ra",
+       "[Rn] 7s²"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**10.6.2 Atomic and ionic radii**"
+    },
+    {
+     "type": "p",
+     "text": "Alkaline earth atoms and ions are smaller than those of the alkali metals in the same period, because the larger nuclear charge pulls the electrons in. Down the group the radii increase as new shells are added."
+    },
+    {
+     "type": "p",
+     "text": "**10.6.3 Ionisation enthalpy**"
+    },
+    {
+     "type": "p",
+     "text": "Their atoms are large, so the ionisation enthalpies of the alkaline earth metals are low, and they fall down the group. Being smaller, they have higher first ionisation enthalpies than the alkali metals of the same period. Note, though, that their second ionisation enthalpies are lower than the second ionisation enthalpies of the alkali metals (for example Mg 1450 kJ mol⁻¹; removing a second electron from Na⁺ means breaking into a noble-gas shell)."
+    },
+    {
+     "type": "p",
+     "text": "**10.6.4 Hydration enthalpy**"
+    },
+    {
+     "type": "p",
+     "text": "As with the alkali metals, the hydration enthalpy of the alkaline earth ions falls as the ions grow down the group. Being small and doubly charged, they have much larger hydration enthalpies than alkali metal ions. Their compounds are therefore more hydrated: MgCl₂ and CaCl₂ crystallise as MgCl₂·6H₂O and CaCl₂·6H₂O, while NaCl and KCl form no such hydrates."
+    },
+    {
+     "type": "formula",
+     "label": "Order of hydration enthalpy",
+     "text": "Be²⁺ > Mg²⁺ > Ca²⁺ > Sr²⁺ > Ba²⁺"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Property (Table 10.2)",
+      "Be",
+      "Mg",
+      "Ca",
+      "Sr",
+      "Ba",
+      "Ra"
+     ],
+     "rows": [
+      [
+       "Atomic number",
+       "4",
+       "12",
+       "20",
+       "38",
+       "56",
+       "88"
+      ],
+      [
+       "Atomic mass (u)",
+       "9.01",
+       "24.31",
+       "40.08",
+       "87.62",
+       "137.33",
+       "226.03"
+      ],
+      [
+       "ΔiH₁ (kJ mol⁻¹)",
+       "899",
+       "737",
+       "590",
+       "549",
+       "503",
+       "509"
+      ],
+      [
+       "ΔiH₂ (kJ mol⁻¹)",
+       "1757",
+       "1450",
+       "1145",
+       "1064",
+       "965",
+       "979"
+      ],
+      [
+       "Hydration enthalpy (kJ mol⁻¹)",
+       "−2494",
+       "−1921",
+       "−1577",
+       "−1443",
+       "−1305",
+       "–"
+      ],
+      [
+       "Metallic radius (pm)",
+       "112",
+       "160",
+       "197",
+       "215",
+       "222",
+       "–"
+      ],
+      [
+       "Ionic radius M²⁺ (pm)",
+       "31",
+       "72",
+       "100",
+       "118",
+       "135",
+       "148"
+      ],
+      [
+       "Melting point (K)",
+       "1560",
+       "924",
+       "1124",
+       "1062",
+       "1002",
+       "973"
+      ],
+      [
+       "Boiling point (K)",
+       "2745",
+       "1363",
+       "1767",
+       "1655",
+       "2078",
+       "(1973)"
+      ],
+      [
+       "Density (g cm⁻³)",
+       "1.84",
+       "1.74",
+       "1.55",
+       "2.63",
+       "3.59",
+       "(5.5)"
+      ],
+      [
+       "E° (M²⁺/M) / V",
+       "−1.97",
+       "−2.36",
+       "−2.84",
+       "−2.89",
+       "−2.92",
+       "−2.92"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**10.6.5 Physical properties**"
+    },
+    {
+     "type": "p",
+     "text": "The alkaline earth metals are generally silvery white, lustrous and fairly soft, but harder than the alkali metals. Beryllium and magnesium are greyish. Their smaller size gives them higher melting and boiling points than the alkali metals, but the change down the group is not regular. Their low ionisation enthalpies make them strongly electropositive, and electropositivity rises from Be to Ba."
+    },
+    {
+     "type": "p",
+     "text": "Calcium, strontium and barium colour a Bunsen flame brick red, crimson and apple green. The electrons of beryllium and magnesium are held too tightly for a Bunsen flame to excite them, so these two give no flame colour. Flame tests identify Ca, Sr and Ba in qualitative analysis, and flame photometry measures their amounts. Like the alkali metals, the alkaline earth metals are good conductors of heat and electricity."
+    },
+    {
+     "type": "p",
+     "text": "**10.6.6 Chemical properties**"
+    },
+    {
+     "type": "p",
+     "text": "The alkaline earth metals are less reactive than the alkali metals. Their reactivity increases down the group."
+    },
+    {
+     "type": "p",
+     "text": "**(i) Reactivity towards air and water.** Beryllium and magnesium are kinetically inert to air and water because a thin oxide film forms on their surface. Powdered beryllium, however, burns brilliantly in air to give BeO and Be₃N₂. Magnesium is more electropositive; it burns in air with a dazzling light to give MgO and Mg₃N₂. Calcium, strontium and barium react readily with air to form the oxide and nitride, and also react readily with cold water to give hydroxides."
+    },
+    {
+     "type": "p",
+     "text": "**(ii) Reactivity towards the halogens.** At high temperatures all the alkaline earth metals combine with halogens to give halides. BeF₂ is best made by heating (NH₄)₂BeF₄, and BeCl₂ is made from the oxide."
+    },
+    {
+     "type": "formula",
+     "label": "Halides",
+     "text": "M + X₂ → MX₂   (X = F, Cl, Br, I)\nBeO + C + Cl₂ → BeCl₂ + CO   (600–800 K)"
+    },
+    {
+     "type": "p",
+     "text": "**(iii) Reactivity towards hydrogen.** All the elements except beryllium combine with hydrogen on heating to form hydrides MH₂. BeH₂ is made indirectly, from BeCl₂ and LiAlH₄."
+    },
+    {
+     "type": "formula",
+     "label": "BeH₂",
+     "text": "2BeCl₂ + LiAlH₄ → 2BeH₂ + LiCl + AlCl₃"
+    },
+    {
+     "type": "p",
+     "text": "**(iv) Reactivity towards acids.** The alkaline earth metals react readily with acids, releasing dihydrogen: M + 2HCl → MCl₂ + H₂."
+    },
+    {
+     "type": "p",
+     "text": "**(v) Reducing nature.** Like the alkali metals, the alkaline earth metals are strong reducing agents, as their large negative E° values show (Table 10.2). Their reducing power is less than that of the alkali metals. Beryllium has a less negative E° (−1.97 V) than the others. Despite the large hydration energy of Be²⁺, (i) its atomisation enthalpy is high and (ii) the sum of its first and second ionisation enthalpies is large."
+    },
+    {
+     "type": "p",
+     "text": "**(vi) Solutions in liquid ammonia.** Like the alkali metals, the alkaline earth metals dissolve in liquid ammonia to give deep blue-black solutions. Ammoniates [M(NH₃)₆]²⁺ can be recovered from these solutions."
+    },
+    {
+     "type": "formula",
+     "label": "In liquid ammonia",
+     "text": "M + (x + y) NH₃ → [M(NH₃)ₓ]²⁺ + 2[e(NH₃)ᵧ]⁻"
+    },
+    {
+     "type": "p",
+     "text": "**10.6.7 Uses**"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Beryllium is used in alloys: copper–beryllium alloys make high-strength springs. Metallic beryllium is used for the windows of X-ray tubes.",
+      "Magnesium forms alloys with aluminium, zinc, manganese and tin; magnesium–aluminium alloys are light and are used in aircraft.",
+      "Magnesium (powder and ribbon) is used in flash powders and bulbs, incendiary bombs and signals. A suspension of Mg(OH)₂ in water (milk of magnesia) is an antacid, and MgCO₃ is an ingredient of toothpaste.",
+      "Calcium is used to extract metals from oxides that carbon cannot reduce. Calcium and barium, which combine readily with oxygen and nitrogen, are used to remove air from vacuum tubes.",
+      "Radium salts are used in radiotherapy, for example in treating cancer."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ae-compounds",
+   "title": "10.7 General characteristics of compounds of the alkaline earth metals",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "The alkaline earth metals show the +2 (M²⁺) oxidation state in their compounds. These compounds are mainly ionic, but less so than the matching alkali metal compounds, because of the higher nuclear charge and smaller ion. The oxides and other compounds of beryllium and magnesium are more covalent than those of the larger Ca, Sr and Ba."
+    },
+    {
+     "type": "p",
+     "text": "**(i) Oxides and hydroxides.** The alkaline earth metals burn in oxygen to give the monoxide MO. Except BeO, the oxides have the rock-salt structure of NaCl. BeO is essentially covalent. These oxides have very high enthalpies of formation, so they are very stable to heat. BeO is [[amphoteric]]; the others are basic and react with water to give sparingly soluble hydroxides."
+    },
+    {
+     "type": "formula",
+     "label": "Oxide to hydroxide",
+     "text": "MO + H₂O → M(OH)₂"
+    },
+    {
+     "type": "p",
+     "text": "From Mg(OH)₂ to Ba(OH)₂ the solubility, thermal stability and basic character of the hydroxides rise with atomic number. They are less basic and less stable than the alkali metal hydroxides. Beryllium hydroxide is amphoteric: it reacts with both acids and alkalis, giving the [[beryllate]] with alkali."
+    },
+    {
+     "type": "formula",
+     "label": "Be(OH)₂ is amphoteric",
+     "text": "Be(OH)₂ + 2OH⁻ → [Be(OH)₄]²⁻\nBe(OH)₂ + 2HCl + 2H₂O → [Be(OH)₄]Cl₂"
+    },
+    {
+     "type": "p",
+     "text": "**(ii) Halides.** Apart from the beryllium halides, all the alkaline earth metal halides are ionic. Beryllium halides are essentially covalent and dissolve in organic solvents. Solid beryllium chloride has a chain structure; in the vapour, BeCl₂ forms a chloro-bridged dimer, which splits into the linear monomer at about 1200 K."
+    },
+    {
+     "type": "p",
+     "text": "The tendency to form halide hydrates falls down the group (for example MgCl₂·8H₂O, CaCl₂·6H₂O, SrCl₂·6H₂O and BaCl₂·2H₂O). The hydrated chlorides of Ca, Sr and Ba can be dehydrated by heating, but the matching hydrated halides of Be and Mg are hydrolysed on heating. Because of their high lattice energies, the fluorides are less soluble than the chlorides."
+    },
+    {
+     "type": "p",
+     "text": "**(iii) Salts of oxo-acids.** The alkaline earth metals form salts of oxo-acids such as carbonates, sulphates and nitrates."
+    },
+    {
+     "type": "p",
+     "text": "*Carbonates.* The alkaline earth metal carbonates are insoluble in water; they precipitate when sodium or ammonium carbonate is added to a solution of their salts. Their solubility falls down the group. All the carbonates decompose on heating to the oxide and CO₂. Beryllium carbonate is unstable and can be kept only in an atmosphere of CO₂. The thermal stability of the carbonates rises with the size of the cation."
+    },
+    {
+     "type": "p",
+     "text": "*Sulphates.* The alkaline earth metal sulphates are white solids and stable to heat. BeSO₄ and MgSO₄ dissolve readily in water; from CaSO₄ to BaSO₄ the solubility falls. BeSO₄ and MgSO₄ are soluble because the hydration enthalpies of Be²⁺ and Mg²⁺ outweigh the lattice enthalpy."
+    },
+    {
+     "type": "p",
+     "text": "*Nitrates.* Nitrates are made by dissolving the carbonates in dilute nitric acid. Magnesium nitrate crystallises with six water molecules, whereas barium nitrate crystallises as the anhydrous salt: the tendency to form hydrates falls as the ion grows and its hydration enthalpy drops. All the nitrates decompose on heating to give the oxide (like lithium nitrate)."
+    },
+    {
+     "type": "formula",
+     "label": "Decomposition of nitrates",
+     "text": "2M(NO₃)₂ → 2MO + 4NO₂ + O₂   (M = Be, Mg, Ca, Sr, Ba)"
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 10.4",
+     "text": "Why does the solubility of the alkaline earth metal hydroxides in water increase down the group?\n**Solution:** The anion (OH⁻) is the same in all of them, so the lattice enthalpy depends on the cation radius. As the cation grows, the lattice enthalpy falls much faster than the hydration enthalpy. So the solubility rises down the group."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 10.5",
+     "text": "Why does the solubility of the alkaline earth metal carbonates and sulphates decrease down the group?\n**Solution:** The anion (CO₃²⁻, SO₄²⁻) is much bigger than the cation, so the lattice enthalpy stays nearly constant within the group. The hydration enthalpy, however, falls down the group. So the solubility decreases."
+    },
+    {
+     "type": "anim",
+     "name": "g2-trends",
+     "title": "Group 2 salts: solubility and thermal stability",
+     "caption": "Choose hydroxides, sulphates or carbonates. See the trend for each metal (on a log scale) and the lattice versus hydration enthalpy argument."
+    },
+    {
+     "type": "note",
+     "kind": "try",
+     "label": "Try it yourself",
+     "text": "Exercise 10.32: which carbonate is thermally the most stable: MgCO₃, CaCO₃, SrCO₃ or BaCO₃? (Check with the animation above.)"
+    }
+   ]
+  },
+  {
+   "id": "beryllium-anomaly",
+   "title": "10.8 Anomalous behaviour of beryllium",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Beryllium, the first member of group 2, behaves anomalously compared with the rest of the group, and shows a diagonal relationship with aluminium."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Beryllium has an exceptionally small atom and ion, so it cannot be compared with the others. Because of its high ionisation enthalpy and small size, its compounds are largely covalent and are easily hydrolysed.",
+      "Beryllium has only four orbitals (2s and three 2p) in its valence shell, so its coordination number cannot exceed four. The other members can use d orbitals, so their coordination number can be 6.",
+      "The oxide and hydroxide of beryllium are amphoteric; those of the other members are not."
+     ],
+     "ordered": true
+    },
+    {
+     "type": "p",
+     "text": "**10.8.1 Diagonal relationship between beryllium and aluminium**"
+    },
+    {
+     "type": "p",
+     "text": "The Be²⁺ ion has a radius of 31 pm. Its charge/radius ratio is nearly the same as that of the Al³⁺ ion. So beryllium resembles aluminium in several ways:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Like aluminium, beryllium is coated by an oxide film, so it is not readily attacked by acids.",
+      "Beryllium hydroxide dissolves in excess alkali to give the beryllate ion [Be(OH)₄]²⁻; aluminium hydroxide likewise gives the aluminate ion [Al(OH)₄]⁻.",
+      "In the vapour, the chlorides of both beryllium and aluminium have Cl⁻ bridges. Both chlorides dissolve in organic solvents, are strong Lewis acids and are used as Friedel–Crafts catalysts.",
+      "Beryllium and aluminium ions have a strong tendency to form complexes, for example BeF₄²⁻ and AlF₆³⁻."
+     ],
+     "ordered": true
+    },
+    {
+     "type": "note",
+     "kind": "remember",
+     "label": "Remember",
+     "text": "The key to the diagonal relationship is the charge/radius ratio (polarising power). It rises across a period and falls down a group, so moving diagonally the two effects nearly cancel."
+    }
+   ]
+  },
+  {
+   "id": "calcium-compounds",
+   "title": "10.9 Some important compounds of calcium",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "The important compounds of calcium are calcium oxide, calcium hydroxide, calcium sulphate, calcium carbonate and cement. They are vital to industry."
+    },
+    {
+     "type": "p",
+     "text": "**Calcium oxide or quick lime, CaO**"
+    },
+    {
+     "type": "p",
+     "text": "Commercially, [[quicklime]] is made by heating limestone (CaCO₃) in a rotary kiln at 1070–1270 K. The reaction is reversible; the CO₂ is removed as soon as it forms so that the reaction goes to completion."
+    },
+    {
+     "type": "formula",
+     "label": "Decomposing limestone",
+     "text": "CaCO₃ ⇌ CaO + CO₂"
+    },
+    {
+     "type": "p",
+     "text": "Calcium oxide is a white amorphous solid that melts at 2870 K. In air it absorbs moisture and carbon dioxide. Adding a limited amount of water breaks the lumps of lime; this is called [[slaking]]. Quick lime slaked with soda gives solid sodalime. Being a basic oxide, it combines with acidic oxides at high temperature."
+    },
+    {
+     "type": "formula",
+     "label": "Reactions",
+     "text": "CaO + H₂O → Ca(OH)₂\nCaO + CO₂ → CaCO₃\nCaO + SiO₂ → CaSiO₃\n6CaO + P₄O₁₀ → 2Ca₃(PO₄)₂"
+    },
+    {
+     "type": "list",
+     "items": [
+      "It is a cheap alkali and a key ingredient of cement.",
+      "In making sodium carbonate from caustic soda.",
+      "In purifying sugar and making dyestuffs."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Calcium hydroxide (slaked lime), Ca(OH)₂**"
+    },
+    {
+     "type": "p",
+     "text": "[[slaked-lime]] is made by adding water to quick lime. It is a white amorphous powder, only slightly soluble in water. Its aqueous solution is [[lime-water]] and its suspension in water is [[milk-of-lime]]."
+    },
+    {
+     "type": "p",
+     "text": "Passing carbon dioxide through lime water forms calcium carbonate and the water turns milky. With excess CO₂ the precipitate dissolves as soluble calcium hydrogencarbonate and the solution clears again. Milk of lime reacts with chlorine to form hypochlorite, a component of bleaching powder."
+    },
+    {
+     "type": "formula",
+     "label": "Lime water and CO₂",
+     "text": "Ca(OH)₂ + CO₂ → CaCO₃ + H₂O\nCaCO₃ + CO₂ + H₂O → Ca(HCO₃)₂\n2Ca(OH)₂ + 2Cl₂ → CaCl₂ + Ca(OCl)₂ + 2H₂O   (bleaching powder)"
+    },
+    {
+     "type": "list",
+     "items": [
+      "In making mortar, a building material.",
+      "In white-wash, because it kills germs.",
+      "In glass making, the tanning industry, making bleaching powder and purifying sugar."
+     ]
+    },
+    {
+     "type": "anim",
+     "name": "lime-cycle",
+     "title": "The lime cycle",
+     "caption": "Follow limestone to quick lime, slaked lime and lime water, then pass CO₂ to turn it milky and finally clear again."
+    },
+    {
+     "type": "p",
+     "text": "**Calcium carbonate, CaCO₃**"
+    },
+    {
+     "type": "p",
+     "text": "Calcium carbonate occurs in nature as limestone, chalk and marble. It is made by passing CO₂ through slaked lime or by adding sodium carbonate to calcium chloride. Excess CO₂ must be avoided, since it gives the soluble hydrogencarbonate. It is a white, very fine powder, almost insoluble in water. Heated to 1200 K, it decomposes into CaO and CO₂. With dilute acids it gives off CO₂."
+    },
+    {
+     "type": "formula",
+     "label": "Preparation and reactions",
+     "text": "CaCl₂ + Na₂CO₃ → CaCO₃ + 2NaCl\nCaCO₃ → CaO + CO₂   (1200 K)\nCaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂\nCaCO₃ + H₂SO₄ → CaSO₄ + H₂O + CO₂"
+    },
+    {
+     "type": "p",
+     "text": "As marble it is a building material and is used to make quick lime. Mixed with magnesium carbonate, it is a flux in extracting metals such as iron. Specially precipitated CaCO₃ is used in making high-quality paper, and as an antacid, a mild abrasive in toothpaste, and a filler in chewing gum and cosmetics."
+    },
+    {
+     "type": "p",
+     "text": "**Calcium sulphate (plaster of Paris), CaSO₄·½H₂O**"
+    },
+    {
+     "type": "p",
+     "text": "This is the hemihydrate of calcium sulphate. [[plaster-of-paris]] is made by heating gypsum (CaSO₄·2H₂O) to 393 K. Above 393 K all the water of crystallisation is lost and anhydrous CaSO₄ forms; this is called [[dead-burnt]]."
+    },
+    {
+     "type": "formula",
+     "label": "From gypsum",
+     "text": "2(CaSO₄·2H₂O) → 2(CaSO₄)·H₂O + 3H₂O   (393 K)"
+    },
+    {
+     "type": "p",
+     "text": "Its remarkable property is [[setting]]: mixed with enough water it forms a paste that, within 5–10 minutes, turns into a hard solid mass of gypsum."
+    },
+    {
+     "type": "list",
+     "items": [
+      "In the building industry and for plastering walls.",
+      "For immobilising a part of the body after a bone fracture or sprain.",
+      "In dentistry, in ornamental work and for making casts of statues and busts."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Cement**"
+    },
+    {
+     "type": "p",
+     "text": "[[cement]] is a vital building material. It was first made by Joseph Aspdin in England in 1824. It is called Portland cement because it looks like a natural limestone quarried at Portland in England."
+    },
+    {
+     "type": "p",
+     "text": "Cement is a product rich in CaO, together with silica (SiO₂) and the oxides of aluminium, iron and magnesium. In good cement the ratio of silica to alumina should be between 2.5 and 4, and the ratio of lime (CaO) to the total of the other oxides (SiO₂, Al₂O₃, Fe₂O₃) should be close to 2."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Component",
+      "Per cent"
+     ],
+     "rows": [
+      [
+       "CaO",
+       "50–60"
+      ],
+      [
+       "SiO₂",
+       "20–25"
+      ],
+      [
+       "Al₂O₃",
+       "5–10"
+      ],
+      [
+       "MgO",
+       "2–3"
+      ],
+      [
+       "Fe₂O₃",
+       "1–2"
+      ],
+      [
+       "SO₃",
+       "1–2"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "The raw materials for cement are limestone and clay. Heated strongly together, they fuse into [[clinker]]. The clinker is mixed with 2–3% gypsum (CaSO₄·2H₂O) and ground to a fine powder to give cement. The main constituents of Portland cement are dicalcium silicate (Ca₂SiO₄) 26%, tricalcium silicate (Ca₃SiO₅) 51% and tricalcium aluminate (Ca₃Al₂O₆) 11%."
+    },
+    {
+     "type": "p",
+     "text": "*Setting of cement.* Mixed with water, cement sets within a few hours into a hard, strong mass. This is due to hydration and rearrangement of the molecules of its constituents. Gypsum is added to slow down the setting so that the cement has time to become hard enough."
+    },
+    {
+     "type": "anim",
+     "name": "plaster-cement",
+     "title": "Plaster of Paris and cement",
+     "caption": "Change the temperature to see gypsum lose its water (with the mass worked out), and look at the make-up of cement."
+    },
+    {
+     "type": "p",
+     "text": "**Uses:** after iron and steel, cement has become one of a nation's most important commodities. It is used in concrete and reinforced concrete, in plastering, and in building houses, bridges, dams and roads."
+    }
+   ]
+  },
+  {
+   "id": "mg-ca-bio",
+   "title": "10.10 Biological importance of magnesium and calcium",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "An adult body contains about 25 g of magnesium and 1200 g of calcium, compared with only 5 g of iron and 0.06 g of copper."
+    },
+    {
+     "type": "p",
+     "text": "Magnesium is needed as a [[cofactor]] by all the enzymes that use ATP to transfer phosphate. Chlorophyll, the main pigment plants use to absorb light, contains magnesium."
+    },
+    {
+     "type": "p",
+     "text": "About 99% of the body's calcium is in bones and teeth. Calcium also plays key roles in neuromuscular function, interneuronal transmission, cell membrane integrity and blood coagulation. Plasma calcium is held at about 100 mg L⁻¹ by two hormones, calcitonin and parathyroid hormone."
+    },
+    {
+     "type": "p",
+     "text": "Bone is not an inert, unchanging substance: it is constantly being dissolved and laid down again. In a person about 400 mg of calcium a day passes this way between bone and plasma."
+    },
+    {
+     "type": "note",
+     "kind": "try",
+     "label": "Try it yourself",
+     "text": "Exercise 10.24: write one job each of Na⁺, K⁺, Mg²⁺ and Ca²⁺ in body fluids. (Hint: nerve signals, enzyme activation, ATP cofactor, bones and blood clotting.)"
+    }
+   ]
+  }
+ ],
+ "summary": [
+  "Group 1 ([[alkali-metal]]s) and group 2 ([[alkaline-earth]]s) make up the [[s-block]]. Their outer shells hold ns¹ and ns² electrons.",
+  "These metals are very reactive and readily form M⁺ (group 1) and M²⁺ (group 2) ions.",
+  "Down a group the atomic and ionic sizes increase while the [[ionisation-enthalpy]] and [[hydration-enthalpy]] decrease, a regular change seen in Tables 10.1 and 10.2.",
+  "The first members, lithium and beryllium, behave differently from their groups and show a [[diagonal]] with the second member of the next group (Mg, Al).",
+  "The alkali metals are silvery, soft and low-melting. Their compounds are mainly ionic; the oxides and hydroxides dissolve to give strong alkalis. Burning gives the oxide, [[peroxide]] and [[superoxide]] (Li₂O, Na₂O₂, KO₂).",
+  "Important sodium compounds: Na₂CO₃ (by the [[solvay]]), NaCl, NaOH (by the [[castner-kellner]]) and NaHCO₃.",
+  "The alkaline earth metals resemble the alkali metals, with differences due to their smaller size and higher charge. Their oxides and hydroxides are less basic. Hydroxide solubility rises down the group, but carbonate and sulphate solubility falls.",
+  "Important calcium compounds: CaO ([[quicklime]]), Ca(OH)₂ ([[slaked-lime]]), CaSO₄·½H₂O ([[plaster-of-paris]]), CaCO₃ and Portland [[cement]].",
+  "Na⁺, K⁺, Mg²⁺ and Ca²⁺ are plentiful in body fluids, where they keep the ionic balance and serve in nerve signalling, enzyme action and bone building."
+ ]
+}

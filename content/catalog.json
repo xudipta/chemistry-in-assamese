@@ -272,12 +272,16 @@
         {
           "id": "class-11/ch10-s-block",
           "no": 10,
-          "status": "soon",
+          "status": "ready",
           "title": {
             "as": "s- গোষ্ঠীৰ মৌলসমূহ",
             "en": "The s-Block Elements"
           },
-          "part": 2
+          "part": 2,
+          "langs": [
+            "as",
+            "en"
+          ]
         },
         {
           "id": "class-11/ch11-p-block",
@@ -296,7 +300,8 @@
         {
           "id": "class-11/ch12-organic-basics",
           "no": 12,
-          "status": "soon",
+          "status": "ready",
+          "langs": ["as", "en"],
           "title": {
             "as": "জৈৱ ৰসায়ন- কিছুমান মূলনীতি আৰু কৌশল",
             "en": "Organic Chemistry: Some Basic Principles and Techniques"

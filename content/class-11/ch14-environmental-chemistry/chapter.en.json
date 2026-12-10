@@ -1,0 +1,938 @@
+{
+ "id": "class-11/ch14-environmental-chemistry",
+ "class": 11,
+ "number": 14,
+ "title": {
+  "as": "পৰিৱেশ ৰসায়ন",
+  "en": "Environmental Chemistry"
+ },
+ "scripts": [
+  "anim.js"
+ ],
+ "goals": [
+  "Understand what [[env-chem]] means",
+  "Explain atmospheric pollution and the causes of [[global-warming]], the [[greenhouse]] and [[acid-rain]]",
+  "Describe why the [[ozone-layer]] is depleted and what its effects are",
+  "Know the causes of water pollution and the international standards for drinking water",
+  "Understand soil pollution and the harm done by [[pesticide]]s",
+  "Discuss ways to control environmental pollution and [[waste-mgmt]]",
+  "Appreciate the importance of [[green-chem]] in daily life"
+ ],
+ "glossary": {
+  "env-chem": {
+   "as": "পৰিৱেশ ৰসায়ন",
+   "en": "environmental chemistry",
+   "def": "The study of the origin, transport, reactions, effects and fate of chemical species in the environment."
+  },
+  "pollution": {
+   "as": "পৰিৱেশ প্ৰদূষণ",
+   "en": "environmental pollution",
+   "def": "An unwanted change in our surroundings that harms plants, animals and human beings."
+  },
+  "pollutant": {
+   "as": "প্ৰদূষক",
+   "en": "pollutant",
+   "def": "A substance that causes pollution; it may be a solid, liquid or gas, at a concentration above its natural level."
+  },
+  "degradable": {
+   "as": "অপক্ষয়ী",
+   "en": "degradable",
+   "def": "Broken down quickly by natural processes (for example discarded vegetables)."
+  },
+  "troposphere": {
+   "as": "ট্ৰ'পস্ফিয়াৰ",
+   "en": "troposphere",
+   "def": "The lowest layer of the atmosphere, up to about 10 km above sea level; we live in it."
+  },
+  "stratosphere": {
+   "as": "ষ্ট্ৰেট'স্ফিয়াৰ",
+   "en": "stratosphere",
+   "def": "The layer above the troposphere, from about 10 km to 50 km; it holds the ozone layer."
+  },
+  "uv": {
+   "as": "অতিবেঙুনীয়া ৰশ্মি",
+   "en": "ultraviolet (UV) radiation",
+   "def": "High-energy radiation of shorter wavelength than visible light; harmful to living things."
+  },
+  "tropo-pollution": {
+   "as": "ট্ৰ'পস্ফেৰীয় প্ৰদূষণ",
+   "en": "tropospheric pollution",
+   "def": "Pollution of the troposphere by unwanted solid or gaseous substances in the air."
+  },
+  "particulate": {
+   "as": "প্ৰদূষক পদাৰ্থকণা",
+   "en": "particulate pollutant",
+   "def": "Minute solid particles or liquid droplets suspended in air (dust, smoke, mist and so on)."
+  },
+  "carboxyhb": {
+   "as": "কাৰ্বক্সিহিম'গ্ল'বিন",
+   "en": "carboxyhaemoglobin",
+   "def": "The compound of CO with haemoglobin; about 300 times more stable than oxyhaemoglobin, so it blocks oxygen transport."
+  },
+  "carcinogen": {
+   "as": "কেন্সাৰ কাৰক",
+   "en": "carcinogenic",
+   "def": "Able to cause cancer."
+  },
+  "greenhouse": {
+   "as": "সেউজগৃহ প্ৰভাৱ",
+   "en": "greenhouse effect",
+   "def": "Gases in the atmosphere trap the infrared heat given off by the Earth and keep its surface warm."
+  },
+  "ghg": {
+   "as": "সেউজগৃহ গেছ",
+   "en": "greenhouse gas",
+   "def": "A gas that absorbs infrared radiation: CO₂, CH₄, water vapour, N₂O, CFCs, O₃."
+  },
+  "global-warming": {
+   "as": "গোলকীয় উত্তাপ বৃদ্ধি",
+   "en": "global warming",
+   "def": "The rise in the Earth's average temperature as greenhouse gases increase."
+  },
+  "acid-rain": {
+   "as": "এছিড বৰষুণ",
+   "en": "acid rain",
+   "def": "Rain with pH below 5.6, caused by oxides of sulphur and nitrogen."
+  },
+  "dry-dep": {
+   "as": "শুকান অৱক্ষেপন",
+   "en": "dry deposition",
+   "def": "Acidic oxides settling from the air on to the ground with solid particles."
+  },
+  "wet-dep": {
+   "as": "সিক্ত অৱক্ষেপন",
+   "en": "wet deposition",
+   "def": "Acidic oxides reaching the ground with rain, fog or snow."
+  },
+  "cat-conv": {
+   "as": "অনুঘটকীয় পৰিৱৰ্তক",
+   "en": "catalytic converter",
+   "def": "A Pt/Pd/Rh-coated ceramic unit that turns CO, NOₓ and unburnt fuel in exhaust into CO₂ and N₂."
+  },
+  "smog": {
+   "as": "ধুৱলী",
+   "en": "smog",
+   "def": "Pollution formed from smoke and fog together."
+  },
+  "classical-smog": {
+   "as": "ধ্ৰুপদী ধুৱলী",
+   "en": "classical smog",
+   "def": "A reducing smog of smoke, fog and SO₂ that forms in cool, humid weather."
+  },
+  "photo-smog": {
+   "as": "আলোকৰাসায়নিক ধুৱলী",
+   "en": "photochemical smog",
+   "def": "An oxidising smog formed when sunlight acts on NOₓ and hydrocarbons in warm, dry, sunny weather."
+  },
+  "pan": {
+   "as": "পেৰক্সিএছিটাইল নাইট্ৰেট",
+   "en": "peroxyacetyl nitrate (PAN)",
+   "def": "An eye-irritating compound in photochemical smog, CH₃COONO₂."
+  },
+  "ozone-layer": {
+   "as": "অ'জন স্তৰ",
+   "en": "ozone layer",
+   "def": "The layer of O₃ in the stratosphere that absorbs the Sun's ultraviolet radiation."
+  },
+  "ozone-hole": {
+   "as": "অ'জন ছিদ্ৰ",
+   "en": "ozone hole",
+   "def": "A strong thinning of the ozone layer over a region such as Antarctica."
+  },
+  "cfc": {
+   "as": "ক্ল'ৰ'ফ্লুৰ'কাৰ্বন",
+   "en": "chlorofluorocarbon (CFC)",
+   "def": "Freons: inert compounds used in refrigerators and air conditioners that destroy the ozone layer."
+  },
+  "psc": {
+   "as": "মেৰু অঞ্চলীয় ষ্ট্ৰেট'স্ফিয়াৰৰ ডাৱৰ",
+   "en": "polar stratospheric cloud",
+   "def": "A special cloud formed over Antarctica in winter, on whose surface chlorine is activated."
+  },
+  "point-source": {
+   "as": "উৎস বিন্দু",
+   "en": "point source",
+   "def": "An easily identified source of pollution, such as a discharge pipe."
+  },
+  "pathogen": {
+   "as": "ৰোগোৎপাদক",
+   "en": "pathogen",
+   "def": "A disease-causing microorganism such as a bacterium."
+  },
+  "do": {
+   "as": "দ্ৰৱীভূত অক্সিজেন",
+   "en": "dissolved oxygen (DO)",
+   "def": "O₂ dissolved in water; at most about 10 ppm in cold water."
+  },
+  "bod": {
+   "as": "জৈৱৰাসায়নিক অক্সিজেন দাবী",
+   "en": "biochemical oxygen demand (BOD)",
+   "def": "The amount of oxygen bacteria need to break down the organic matter in a given volume of water."
+  },
+  "aerobic": {
+   "as": "সবাতীয়",
+   "en": "aerobic",
+   "def": "Needing oxygen (of bacteria)."
+  },
+  "anaerobic": {
+   "as": "অবাতীয়",
+   "en": "anaerobic",
+   "def": "Not needing oxygen (of bacteria)."
+  },
+  "biodegradable": {
+   "as": "জীৱক্ৰমক্ষয়যুক্ত",
+   "en": "biodegradable",
+   "def": "Able to be broken down by microorganisms."
+  },
+  "non-biodegradable": {
+   "as": "জীৱক্ৰমক্ষয়হীন",
+   "en": "non-biodegradable",
+   "def": "Not broken down by microorganisms; it stays in the environment for a long time."
+  },
+  "eutrophication": {
+   "as": "অতিপুষ্টিকৰণ",
+   "en": "eutrophication",
+   "def": "Algae overgrow in a nutrient-rich water body, oxygen falls and aquatic life dies."
+  },
+  "pesticide": {
+   "as": "কীটনাশক",
+   "en": "pesticide",
+   "def": "A chemical that kills insects, fungi and other pests."
+  },
+  "herbicide": {
+   "as": "বননাশক",
+   "en": "herbicide",
+   "def": "A chemical that kills weeds, such as NaClO₃."
+  },
+  "trophic": {
+   "as": "পৌষ্টিক স্তৰ",
+   "en": "trophic level",
+   "def": "A step in a food chain; toxins become more concentrated at each higher step."
+  },
+  "fly-ash": {
+   "as": "ফ্লাই এছ",
+   "en": "fly ash",
+   "def": "The fine ash left after coal is burnt in thermal power plants."
+  },
+  "waste-mgmt": {
+   "as": "আৱৰ্জনা ব্যৱস্থাপনা",
+   "en": "waste management",
+   "def": "The collection, sorting, recycling and disposal of waste."
+  },
+  "recycling": {
+   "as": "পুনঃনৱীকৰণ",
+   "en": "recycling",
+   "def": "Turning waste back into usable material."
+  },
+  "green-chem": {
+   "as": "সেউজ ৰসায়ন",
+   "en": "green chemistry",
+   "def": "A way of making chemicals with the least possible pollution of the environment."
+  }
+ },
+ "sections": [
+  {
+   "id": "pollution",
+   "title": "14.1 Environmental pollution",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "You studied environmental pollution in earlier classes. Environmental studies looks at the social, economic, biological, physical and chemical relations around us. The main subject of this chapter is [[env-chem]]: where chemical species in the environment come from, how they move from place to place, what reactions they undergo, what effects they have and what finally becomes of them."
+    },
+    {
+     "type": "p",
+     "text": "[[pollution]] is an unwanted change in our surroundings whose effects are harmful to plants, animals and people. A substance that causes pollution is called a [[pollutant]]. Pollutants may be solids, liquids or gases, and their concentration is usually higher than the natural level. They come from human activities or from natural disasters."
+    },
+    {
+     "type": "p",
+     "text": "A healthy person needs about 12–15 times more air than food (by mass). So even a small amount of a pollutant in air does more harm than the same amount in food."
+    },
+    {
+     "type": "p",
+     "text": "Some pollutants are [[degradable]]: discarded vegetables, for example, break down quickly by natural processes. Others break down slowly or stay unchanged for decades, such as DDT (dichlorodiphenyltrichloroethane), plastics, heavy metals, many chemicals and nuclear wastes. Once released into the environment these are hard to remove, and they harm living things."
+    },
+    {
+     "type": "note",
+     "text": "The journey of a pollutant: it is produced at a source → carried by air or water → or dumped in soil by people. Pollution can be tackled at any of these three stages.",
+     "label": "Remember",
+     "kind": "remember"
+    }
+   ]
+  },
+  {
+   "id": "atmosphere",
+   "title": "14.2 Atmospheric pollution",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "The atmosphere around the Earth is not the same at every height; it is made of several concentric layers of different density. The lowest layer, in which we and other living things live, is the [[troposphere]], up to about 10 km above sea level. It is turbulent and dusty; it holds air, much water vapour and clouds, and strong air currents form clouds."
+    },
+    {
+     "type": "p",
+     "text": "Above the troposphere, from about 10 km to 50 km, is the [[stratosphere]]. It holds dinitrogen, dioxygen, ozone and a little water vapour. Ozone in the stratosphere stops about 99.5% of the Sun's harmful [[uv]] from reaching the surface, and so protects all life, humans included."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Layer",
+      "Height",
+      "Main features"
+     ],
+     "rows": [
+      [
+       "Troposphere",
+       "0–10 km",
+       "Turbulent; dust, water vapour, clouds; where life exists"
+      ],
+      [
+       "Stratosphere",
+       "10–50 km",
+       "N₂, O₂, O₃, little water vapour; the ozone layer absorbs UV"
+      ]
+     ]
+    },
+    {
+     "type": "anim",
+     "name": "atm-layers",
+     "title": "Layers of the atmosphere and temperature",
+     "caption": "Move the height slider to see which layer you are in and the approximate temperature there. In the troposphere the temperature falls with height; in the stratosphere it rises again because ozone absorbs UV."
+    },
+    {
+     "type": "p",
+     "text": "Atmospheric pollution is usually studied in two parts: tropospheric pollution and stratospheric pollution."
+    }
+   ]
+  },
+  {
+   "id": "gases",
+   "title": "14.2.1 Tropospheric pollution: gaseous pollutants",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "[[tropo-pollution]] happens when unwanted solid or gaseous substances are present in the air. The main pollutants of the troposphere are of two kinds:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Gaseous air pollutants:** oxides of carbon, sulphur and nitrogen, hydrogen sulphide, hydrocarbons, ozone and other oxidants.",
+      "**Particulate pollutants:** dust, mist, fumes, smoke, smog and so on."
+     ],
+     "ordered": true
+    },
+    {
+     "type": "anim",
+     "name": "pollutant-explorer",
+     "title": "Gaseous pollutants: sources and effects",
+     "caption": "Pick a pollutant to see where it comes from, which reactions it takes part in and how it harms people, plants and materials."
+    },
+    {
+     "type": "p",
+     "text": "**(a) Oxides of sulphur:** burning sulphur-containing fossil fuel gives oxides of sulphur; the main one is SO₂, which harms both animals and plants. Even a low concentration of SO₂ can cause respiratory disease in people (asthma, bronchitis); it irritates the eyes, making them water and turn red. At high SO₂ levels flower buds stiffen and fall off plants."
+    },
+    {
+     "type": "p",
+     "text": "Without an enzyme the oxidation of SO₂ is slow, but particulate matter in polluted air catalyses its oxidation to SO₃. O₃ and H₂O₂ also oxidise SO₂."
+    },
+    {
+     "type": "formula",
+     "label": "Oxidation of SO₂",
+     "text": "2SO₂(g) + O₂(g) → 2SO₃(g)\nSO₂(g) + O₃(g) → SO₃(g) + O₂(g)\nSO₂(g) + H₂O₂(l) → H₂SO₄(aq)"
+    },
+    {
+     "type": "p",
+     "text": "**(b) Oxides of nitrogen:** N₂ and O₂, the two main gases of air, do not react at ordinary temperatures. Lightning makes them combine into oxides of nitrogen; NO₂ ends up as nitrate ions (NO₃⁻) in rain water and acts as a fertiliser in soil. In car engines, where petrol or diesel burns at high temperature, N₂ and O₂ combine to give a lot of NO and NO₂."
+    },
+    {
+     "type": "formula",
+     "label": "Formation of NO and NO₂",
+     "text": "N₂(g) + O₂(g) → 2NO(g)   (1483 K)\n2NO(g) + O₂(g) → 2NO₂(g)\nNO(g) + O₃(g) → NO₂(g) + O₂(g)"
+    },
+    {
+     "type": "p",
+     "text": "NO reacts very quickly with O₃ in the stratosphere to give NO₂. The red haze seen in heavy traffic is due to oxides of nitrogen. High NO₂ damages leaves and slows photosynthesis. NO₂ is a lung irritant that can cause acute respiratory disease in children; it is toxic to living tissue and also damages textile fibres and metals."
+    },
+    {
+     "type": "p",
+     "text": "**(c) Hydrocarbons:** compounds of carbon and hydrogen, formed by incomplete combustion of fuel in cars. They are [[carcinogen]]. In plants they cause early ageing and breakdown of tissue, and the shedding of leaves, flowers and twigs."
+    },
+    {
+     "type": "p",
+     "text": "**(d) Carbon monoxide (CO):** a colourless, odourless and very poisonous gas, formed by incomplete combustion of carbon, mainly from vehicles. CO combines with haemoglobin to form [[carboxyhb]], about 300 times more stable than oxyhaemoglobin. When carboxyhaemoglobin reaches 3–4% of the blood, its oxygen-carrying capacity falls sharply, causing headache, weak eyesight, nervousness and cardiovascular disorder. Smoking also produces CO; raised CO in a pregnant woman's blood can cause miscarriage or birth defects."
+    },
+    {
+     "type": "anim",
+     "name": "co-hb",
+     "title": "CO and haemoglobin",
+     "caption": "Change the CO concentration in air (ppm). Taking CO to bind about 300 times more strongly than O₂, see how much haemoglobin ends up holding CO after long exposure."
+    },
+    {
+     "type": "p",
+     "text": "**(e) Carbon dioxide (CO₂):** CO₂ is released by respiration, by burning fossil fuels and by decomposing limestone in cement making; volcanoes also emit it. CO₂ is found only in the troposphere, normally about 0.03% of air by volume. Green plants take in CO₂ in photosynthesis and give out O₂, keeping the balance; but deforestation and burning of fossil fuels are raising CO₂, and this extra CO₂ is the main cause of [[global-warming]]."
+    }
+   ]
+  },
+  {
+   "id": "greenhouse",
+   "title": "Global warming and the greenhouse effect",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "About 75% of the solar energy reaching the Earth is absorbed by the surface, which warms up. The rest of the heat goes back towards the atmosphere as infrared radiation. Part of it is trapped by CO₂, methane, ozone, CFCs and water vapour, so the atmosphere warms. This is how [[global-warming]] happens."
+    },
+    {
+     "type": "p",
+     "text": "In cold countries flowers, vegetables and fruit are grown in glass houses, called greenhouses. Glass is transparent to visible light but opaque to infrared. Light warms the soil and plants inside; the warm soil gives off infrared radiation, which cannot pass through the glass: the glass absorbs part of it and sends part back. So the inside stays warm. The atmosphere acts as a similar blanket that keeps the Earth warm; this is the natural [[greenhouse]], and it is why the Earth's temperature suits life."
+    },
+    {
+     "type": "p",
+     "text": "CO₂ molecules are transparent to visible light but absorb infrared and radiate it again. If CO₂ rises above a certain proportion (0.03%), the balance of the natural greenhouse is upset. Besides CO₂, other [[ghg]]es are methane, water vapour, nitrous oxide, CFCs and ozone. Methane comes from plant matter rotting without oxygen, paddy fields, coal mines, rotting garbage dumps and fossil fuels. CFCs are man-made industrial compounds used in air conditioning. Nitrous oxide is rising because of chemical fertilisers and fossil fuels."
+    },
+    {
+     "type": "anim",
+     "name": "greenhouse",
+     "title": "The greenhouse effect and CO₂",
+     "caption": "Change the CO₂ concentration. The Sun's visible light (yellow) passes through the atmosphere; the Earth's infrared (red) is trapped by CO₂. The read-out estimates how much warmer it gets, for example when CO₂ doubles."
+    },
+    {
+     "type": "p",
+     "text": "If greenhouse gases keep rising, polar ice will melt and low-lying land will go under water. Higher temperatures also spread infectious diseases such as dengue, malaria, yellow fever and sleeping sickness."
+    },
+    {
+     "type": "note",
+     "text": "What can we do to reduce global warming? Use vehicles less, cycle or take public transport, plant more trees, stop burning dry leaves and straw, and do not smoke in public places: smoking harms not only the smoker but others too.",
+     "label": "Think it over",
+     "kind": "try"
+    }
+   ]
+  },
+  {
+   "id": "acid-rain",
+   "title": "Acid rain",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Rain water reacts with CO₂ in the air to give carbonic acid (H₂CO₃), which dissociates to give H⁺ ions. Because of this H⁺, normal rain water has a pH of about 5.6."
+    },
+    {
+     "type": "formula",
+     "label": "Normal rain, pH ≈ 5.6",
+     "text": "H₂O(l) + CO₂(g) ⇌ H₂CO₃(aq)\nH₂CO₃(aq) ⇌ H⁺(aq) + HCO₃⁻(aq)"
+    },
+    {
+     "type": "p",
+     "text": "When the pH of rain water is below 5.6 it is called [[acid-rain]]. Acid deposition brings acids from the atmosphere down to the surface. Oxides of nitrogen and sulphur are acidic; when they settle on the ground with solid particles it is [[dry-dep]], and when they come down with rain, fog or snow it is [[wet-dep]]."
+    },
+    {
+     "type": "p",
+     "text": "People are mainly responsible for acid rain. Fossil fuels such as coal and oil contain sulphur and nitrogen; burning them in power stations and furnaces, and burning petrol and diesel in vehicles, gives SO₂ and NO₂. These are oxidised and react with water to give acid rain; particulates in polluted air catalyse the oxidation."
+    },
+    {
+     "type": "formula",
+     "label": "How acid rain forms",
+     "text": "2SO₂(g) + O₂(g) + 2H₂O(l) → 2H₂SO₄(aq)\n4NO₂(g) + O₂(g) + 2H₂O(l) → 4HNO₃(aq)"
+    },
+    {
+     "type": "p",
+     "text": "Ammonium salts also form in the atmosphere, and their fine aerosol particles give a thin haze. The aerosol particles join rain drops and come down as wet deposition; SO₂ can also be absorbed directly on solid and liquid surfaces and settle as dry deposition."
+    },
+    {
+     "type": "anim",
+     "name": "acid-rain",
+     "title": "The pH of rain",
+     "caption": "Change the CO₂ and the amount of sulphuric/nitric acid in the air and see the pH of rain. With CO₂ alone the pH is about 5.6; more SO₂/NO₂ pushes it below 5.6."
+    },
+    {
+     "type": "p",
+     "text": "Acid rain harms crops and plants because it dissolves and washes away the nutrients they need to grow. It causes respiratory illness in people and animals. When it reaches rivers and lakes it damages the aquatic ecosystem. It corrodes water pipes, so iron, lead and copper get into drinking water, and it damages buildings of stone and metal. The Taj Mahal too has been damaged by acid rain."
+    },
+    {
+     "type": "p",
+     "text": "To reduce acid rain, SO₂ and NO₂ emissions must fall: use fewer fossil-fuel vehicles, burn low-sulphur fuel or natural gas (a better fuel than coal) in power plants, and fit vehicles with a [[cat-conv]]. The converter is a ceramic honeycomb coated with Pd, Pt or Rh; when unburnt fuel, CO and NOₓ pass through it at about 573 K they are changed into CO₂ and N₂. Acidity in soil can be neutralised with powdered limestone."
+    },
+    {
+     "type": "note",
+     "text": "Agra has many industries and power plants, and local people burn low-grade coal, kerosene and firewood, so the air is rich in oxides of nitrogen and sulphur. Acid rain reacts with marble (CaCO₃):\nCaCO₃ + H₂SO₄ → CaSO₄ + H₂O + CO₂\nThe marble has lost its lustre and colour. In early 1995 the central government began a plan to clean the air of the 'Taj Trapezium' (Agra, Firozabad, Mathura and Bharatpur): more than 2000 industries must switch from coal and oil to natural gas or LPG, a pipeline will supply more than half a million cubic metres of natural gas a day, and vehicles on the highway will use low-sulphur diesel.",
+     "label": "The Taj Mahal and acid rain",
+     "kind": "example"
+    },
+    {
+     "type": "note",
+     "text": "Collect a few samples of drinking water from your neighbourhood, measure and record their pH, and discuss the results in class.",
+     "label": "Activity 1",
+     "kind": "try"
+    }
+   ]
+  },
+  {
+   "id": "particulates",
+   "title": "Particulate pollutants and their effects",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Minute solid particles or liquid droplets suspended in air are [[particulate]]s. Their sources are vehicle exhaust, smoke from fires, dust and ash from industries. They may be viable (living) or non-viable. Viable particles are tiny organisms such as bacteria, fungi, moulds and algae; some fungi cause allergic reactions in people and diseases in plants. Non-viable particles are classified by their nature and size:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Smoke particulates:** solid particles, or a mixture of solid and liquid, from burning organic matter (cigarette smoke, fossil fuels, garbage dumps, dry leaves, oil smoke).",
+      "**Dust:** fine solid particles (diameter above 1 µm), made by crushing and grinding: sand blasting, sawdust, pulverised coal, cement and fly ash.",
+      "**Mist:** droplets of sprayed liquid or condensed vapour, such as sulphuric acid mist; spraying herbicides and insecticides also makes mists.",
+      "**Fumes:** condensed vapours from sublimation, distillation, boiling and some reactions; organic solvents, metals and metal oxides form fume particles."
+     ],
+     "ordered": true
+    },
+    {
+     "type": "p",
+     "text": "The effect of particulate pollutants depends largely on particle size. Particles larger than 5 µm get trapped in the nasal passage, but particles of about 1.0 µm enter the lungs easily. Vehicles used to burn leaded petrol, which released lead particles with the exhaust; this was the main source of lead in the air of Indian cities. Unleaded petrol has now eased the problem. Lead interferes with the development and maturing of red blood cells."
+    },
+    {
+     "type": "anim",
+     "name": "particle-size",
+     "title": "Particle size and the airway",
+     "caption": "Change the particle diameter (µm) and see where it stops in the airway: particles over 5 µm are trapped in the nose, those of about 1 µm reach the lungs."
+    }
+   ]
+  },
+  {
+   "id": "smog",
+   "title": "Smog",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "The word smog comes from smoke and fog. [[smog]] is common in many cities of the world. There are two kinds: [[classical-smog]] and [[photo-smog]]."
+    },
+    {
+     "type": "p",
+     "text": "**Classical smog** forms in cool, humid weather; it is a mixture of smoke, fog and SO₂. Chemically it is reducing, so it is called reducing smog. **Photochemical smog** forms in warm, dry, sunny weather; it is rich in oxidising agents, so it is called oxidising smog."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Feature",
+      "Classical smog",
+      "Photochemical smog"
+     ],
+     "rows": [
+      [
+       "Weather",
+       "Cool, humid",
+       "Warm, dry, bright sunshine"
+      ],
+      [
+       "Main components",
+       "Smoke, fog, SO₂",
+       "O₃, NO, NO₂, acrolein, formaldehyde, PAN"
+      ],
+      [
+       "Chemical nature",
+       "Reducing",
+       "Oxidising"
+      ],
+      [
+       "Main source",
+       "Burning coal and similar fuels",
+       "NOₓ and hydrocarbons from vehicles + sunlight"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Formation of photochemical smog:** burning fossil fuels puts many pollutants into the troposphere; two of the main ones are hydrocarbons (unburnt fuel) and nitric oxide (NO). When they build up, sunlight starts a chain reaction. First NO is oxidised to NO₂; NO₂ absorbs energy from sunlight and splits into NO and an oxygen atom (i). The oxygen atom is very reactive and combines with O₂ to give ozone (ii). Ozone reacts with NO to give NO₂ again (iii). NO₂ is a brown gas, and at high levels it causes haze."
+    },
+    {
+     "type": "formula",
+     "label": "Photochemical reactions",
+     "text": "NO₂(g) →(hν) NO(g) + O(g)   (i)\nO(g) + O₂(g) ⇌ O₃(g)   (ii)\nNO(g) + O₃(g) → NO₂(g) + O₂(g)   (iii)"
+    },
+    {
+     "type": "p",
+     "text": "O₃ is a toxic gas, and O₃ and NO₂ are both strong oxidising agents. They react with unburnt hydrocarbons in the air to give formaldehyde, acrolein and [[pan]]."
+    },
+    {
+     "type": "formula",
+     "label": "Secondary pollutants",
+     "text": "3CH₄ + 2O₃ → 3CH₂=O + 3H₂O   (formaldehyde)\nCH₂=CHCHO (acrolein)\nCH₃COONO₂ (PAN)"
+    },
+    {
+     "type": "anim",
+     "name": "smog",
+     "title": "Photochemical smog through the day",
+     "caption": "Advance the time: morning traffic emits NO and hydrocarbons, then NO₂ builds up, and O₃ peaks in the strong midday sun. The curve shapes are typical, not measured data. Choose 'classical' to compare."
+    },
+    {
+     "type": "p",
+     "text": "**Effects:** the usual components of photochemical smog are O₃, NO, acrolein, formaldehyde and PAN. PAN and O₃ irritate the eyes; O₃ and NO irritate the nose and throat. At high levels they cause headache, chest pain, dry throat, cough and difficulty in breathing. Smog cracks rubber, damages plants, and corrodes metals, stone, building materials and painted surfaces."
+    },
+    {
+     "type": "p",
+     "text": "**Control:** the primary precursors of photochemical smog are NO₂ and hydrocarbons. Controlling them also cuts the secondary products such as O₃ and PAN. That is why vehicles carry catalytic converters, which stop NOₓ and hydrocarbons from reaching the air. Plants such as Pinus, Juniparus, Quercus, Pyrus and Vitis metabolise nitrogen oxides, so planting them also helps."
+    }
+   ]
+  },
+  {
+   "id": "ozone",
+   "title": "14.2.2 Stratospheric pollution: the ozone layer",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "The upper stratosphere holds a good amount of ozone; this [[ozone-layer]] protects us from the Sun's harmful [[uv]]. UV radiation causes skin cancer (melanoma) in people, so the ozone blanket is essential."
+    },
+    {
+     "type": "p",
+     "text": "In the stratosphere UV radiation splits O₂ molecules into two free oxygen atoms; an oxygen atom combines with O₂ to give ozone. O₃ is thermodynamically unstable and breaks back down to O₂. So there is a dynamic equilibrium between the formation and breakdown of O₃, and the amount of ozone stays steady."
+    },
+    {
+     "type": "formula",
+     "label": "Formation of ozone",
+     "text": "O₂(g) →(UV) O(g) + O(g)\nO(g) + O₂(g) ⇌(UV) O₃(g)"
+    },
+    {
+     "type": "p",
+     "text": "However, certain chemicals have begun to deplete the ozone blanket. The main culprits are [[cfc]]s, or freons. CFCs are inert, non-flammable, non-toxic organic molecules, so they are used in refrigerators, air conditioners, plastic foam and for cleaning computer parts. CFCs released into the air slowly drift up to the stratosphere, where UV radiation breaks them to give chlorine free radicals (Cl·) (i). Cl· reacts with O₃ to give the chlorine monoxide radical (ClO·) and O₂ (ii); ClO· reacts with an oxygen atom to give Cl· back (iii). So Cl· is regenerated again and again, and one Cl· destroys many O₃ molecules."
+    },
+    {
+     "type": "formula",
+     "label": "Ozone destruction by CFCs",
+     "text": "CF₂Cl₂(g) →(UV) Cl·(g) + ·CF₂Cl(g)   (i)\nCl·(g) + O₃(g) → ClO·(g) + O₂(g)   (ii)\nClO·(g) + O(g) → Cl·(g) + O₂(g)   (iii)"
+    },
+    {
+     "type": "anim",
+     "name": "ozone-cycle",
+     "title": "The ozone-destroying chain",
+     "caption": "Press 'Next step' to go through the reactions. 'Mid-latitudes' shows the Cl· cycle (i–iii); 'Antarctic' shows the polar reactions of summer, winter and spring (iv–ix). The counter shows how many O₃ molecules one Cl· has destroyed."
+    },
+    {
+     "type": "p",
+     "text": "**The ozone hole:** in 1980 scientists working in Antarctica found that the ozone layer in the stratosphere over the South Pole was being depleted; this is called the [[ozone-hole]]. In summer, NO₂ and CH₄ react with ClO· and Cl· to give chlorine 'sinks' (ClONO₂, HCl) (iv, v), so little ozone is lost. In winter special clouds form over Antarctica: [[psc]]s. On their surface chlorine nitrate is hydrolysed to hypochlorous acid (HOCl) (vi), and reacts with HCl to give Cl₂ (vii). In spring the Sun returns, the clouds break up, and light splits HOCl and Cl₂ into Cl· (viii, ix), which destroys ozone as above."
+    },
+    {
+     "type": "formula",
+     "label": "Polar reactions",
+     "text": "ClO·(g) + NO₂(g) → ClONO₂(g)   (iv)\nCl·(g) + CH₄(g) → ·CH₃(g) + HCl(g)   (v)\nClONO₂(g) + H₂O(g) → HOCl(g) + HNO₃(g)   (vi)\nClONO₂(g) + HCl(g) → Cl₂(g) + HNO₃(g)   (vii)\nHOCl(g) →(hν) ·OH(g) + Cl·(g)   (viii)\nCl₂(g) →(hν) 2Cl·(g)   (ix)"
+    },
+    {
+     "type": "p",
+     "text": "**Effects of depletion of the ozone layer:** with less ozone, more UV reaches the troposphere. It causes ageing of skin, cataract, sunburn and skin cancer; it kills phytoplankton and harms fish reproduction. UV damages plant proteins and causes harmful mutations in cells. It increases evaporation of water through the stomata of leaves, so soil moisture falls. Paints and coloured fabrics fade faster."
+    },
+    {
+     "type": "note",
+     "text": "In ozone depletion Cl· acts like a catalyst: adding (ii) and (iii) gives the net reaction O₃ + O → 2O₂, and Cl· comes out unchanged.",
+     "label": "Exam tip",
+     "kind": "exam"
+    }
+   ]
+  },
+  {
+   "id": "water",
+   "title": "14.3 Water pollution",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "No living thing can survive without water, so water must be pure. But human activity has polluted both surface water and ground water. A source of pollution that is easy to identify is a [[point-source]], such as municipal or industrial discharge pipes. Run-off from farms (animals, fields), acid rain, and storm water from roads and gardens have no single source and are hard to trace (non-point sources)."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Pollutant",
+      "Source"
+     ],
+     "rows": [
+      [
+       "Microorganisms",
+       "Domestic sewage"
+      ],
+      [
+       "Organic wastes",
+       "Domestic sewage, animal excreta, decaying animals and plants, food-processing waste"
+      ],
+      [
+       "Plant nutrients",
+       "Chemical fertilisers"
+      ],
+      [
+       "Toxic heavy metals",
+       "Industries and chemical factories"
+      ],
+      [
+       "Sediments",
+       "Erosion from farming and mining"
+      ],
+      [
+       "Pesticides",
+       "Chemicals used to kill insects, fungi and weeds"
+      ],
+      [
+       "Radioactive substances",
+       "Mining of uranium-containing minerals"
+      ],
+      [
+       "Heat",
+       "Water used for cooling in industries"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**(i) Pathogens:** some bacteria and other microorganisms cause disease in our bodies; these are [[pathogen]]s. They enter water through domestic sewage and animal excreta. Human excreta contain Escherichia coli and Streptococcus faecalis, which cause gastrointestinal diseases."
+    },
+    {
+     "type": "p",
+     "text": "**(ii) Organic wastes:** organic matter such as leaves, grass and trash is a major water pollutant; excessive growth of phytoplankton also pollutes water. These wastes are [[biodegradable]]: bacteria in the water break them down and use up oxygen doing so. Very little oxygen dissolves in water: the [[do]] in cold water is at most about 10 ppm, while air holds about 200000 ppm of oxygen. So even a little decomposing organic matter lowers DO a lot. Below 6 ppm of DO, fish growth is inhibited."
+    },
+    {
+     "type": "p",
+     "text": "Oxygen enters water from two sources: from the atmosphere and from photosynthesis by green aquatic plants. At night there is no photosynthesis but the plants keep respiring, so DO falls. If there is a lot of organic matter, nearly all the DO is used up and aquatic life dies. Then [[anaerobic]] bacteria break down the organic waste and give foul-smelling chemicals harmful to health. [[aerobic]] bacteria use oxygen to break down organic waste and so lower the DO."
+    },
+    {
+     "type": "p",
+     "text": "The amount of oxygen bacteria need to break down the organic matter in a given volume of water is the [[bod]]. BOD measures how much organic matter the water holds: more organic matter, higher BOD. Clean water has a BOD below 5 ppm, while highly polluted water has a BOD of 17 ppm or more."
+    },
+    {
+     "type": "anim",
+     "name": "do-bod",
+     "title": "Dissolved oxygen and BOD",
+     "caption": "See how a river's DO changes after waste is added. Raising the BOD makes the DO dip further; below 6 ppm fish growth suffers. The water classes (clean < 5 ppm, highly polluted ≥ 17 ppm) are the book's values."
+    },
+    {
+     "type": "p",
+     "text": "**(iii) Chemical pollutants:** water is an excellent solvent, so many inorganic substances dissolve in it. Heavy metals such as cadmium, mercury and nickel are major water pollutants. The body cannot excrete them; over time they build up beyond the tolerance limit and damage the kidneys, central nervous system and liver. Acid drained from mines (such as H₂SO₄) and salts spread to melt ice in cold places (NaCl, CaCl₂) are water-soluble chemical pollutants."
+    },
+    {
+     "type": "p",
+     "text": "Besides inorganic matter, many organic substances pollute water: petroleum products (oil spilled from ships pollutes the sea), organic pesticides (first in soil, then in water), polychlorinated biphenyls (PCBs, used as cleansing solvents in industry and suspected carcinogens), detergents and chemical fertilisers. Today's detergents are biodegradable, but the bacteria feeding on them multiply and use up the DO."
+    },
+    {
+     "type": "p",
+     "text": "Chemical fertilisers contain phosphates, which speed up the growth of algae in water. The algae cover the water surface completely and use up oxygen; conditions become anaerobic and aquatic life dies and rots. This process, in which algae flourish in a nutrient-rich water body while other life dies for lack of oxygen, is called [[eutrophication]]; it destroys biodiversity."
+    }
+   ]
+  },
+  {
+   "id": "standards",
+   "title": "14.3.2 International standards for drinking water",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "The international standards for drinking water are given below; they must always be followed."
+    },
+    {
+     "type": "p",
+     "text": "**Fluoride:** a little fluoride ion in drinking water is desirable. Too little causes tooth decay, so soluble fluoride is added to bring it to about 1 ppm (1 mg dm⁻³). F⁻ ions turn the hydroxyapatite [3(Ca₃(PO₄)₂)·Ca(OH)₂] of tooth enamel into much harder fluorapatite [3(Ca₃(PO₄)₂)·CaF₂]. But above 2 ppm it causes brown mottling of teeth, and above 10 ppm it harms bones and teeth, as seen in parts of Rajasthan."
+    },
+    {
+     "type": "p",
+     "text": "**Lead:** water carried in lead pipes dissolves lead. The maximum permitted lead concentration in drinking water is about 50 ppb (parts per billion). Lead damages the kidneys, liver and reproductive system."
+    },
+    {
+     "type": "p",
+     "text": "**Sulphate:** too much sulphate (above 500 ppm) in drinking water has a laxative effect; moderate amounts are harmless. **Nitrate:** the maximum limit is 50 ppm; excess nitrate causes methemoglobinemia ('blue baby syndrome'). **Other metals:** the maximum concentrations are in the table below."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Metal",
+      "Maximum concentration (ppm or mg dm⁻³)"
+     ],
+     "rows": [
+      [
+       "Fe",
+       "0.2"
+      ],
+      [
+       "Mn",
+       "0.05"
+      ],
+      [
+       "Al",
+       "0.2"
+      ],
+      [
+       "Cu",
+       "3.0"
+      ],
+      [
+       "Zn",
+       "5.0"
+      ],
+      [
+       "Cd",
+       "0.005"
+      ]
+     ]
+    },
+    {
+     "type": "anim",
+     "name": "water-checker",
+     "title": "Drinking-water sample checker",
+     "caption": "Pick a sample or set the values yourself with the sliders. Each ion and metal is compared with the book's limit, and the read-out says whether the water is fit to drink."
+    },
+    {
+     "type": "note",
+     "text": "Mind the units: 1 ppm = 1 mg dm⁻³ (in water), and 50 ppb = 0.05 ppm. The lead limit is in ppb, the others in ppm.",
+     "label": "Exam tip",
+     "kind": "exam"
+    },
+    {
+     "type": "note",
+     "text": "Visit the water sources around you (rivers, ponds, lakes, reservoirs) and measure the pH of each. Decide whether the water is unpolluted, slightly, moderately or highly polluted, and identify the source of pollution (a river, town or industry). You can send this to the Pollution Control Board.\nWhat you can do: never throw waste into domestic or industrial drains; use compost instead of chemical fertilisers; use dried neem leaves instead of DDT, malathion and the like; add a measured amount of KMnO₄ or bleaching powder to the household water tank.",
+     "label": "Activity 2",
+     "kind": "try"
+    }
+   ]
+  },
+  {
+   "id": "soil",
+   "title": "14.4 Soil pollution",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "India is an agricultural country; improving farming, fisheries and livestock matters greatly, and so does keeping the food produced from spoiling. Insects, rodents, weeds and crop diseases destroy crops; [[pesticide]]s and [[herbicide]]s are used to protect them. But they pollute the soil, so they should be used only as needed and in measured amounts."
+    },
+    {
+     "type": "p",
+     "text": "**14.4.1 Pesticides:** before the Second World War natural substances were used to control pests, such as nicotine: tobacco plants were grown in fields to keep pests away. During the war DDT proved very effective against malaria and other insect-borne diseases, so it was later used on farms too. Once its harmful effects were proven, DDT was banned in India."
+    },
+    {
+     "type": "p",
+     "text": "Pesticides are basically synthetic toxic chemicals. Repeated use of the same pesticide lets pests develop resistance, and it stops working; this is what happened with DDT. Then came aldrin and dieldrin. These are insoluble in water and non-biodegradable, so they pass unchanged from lower to higher [[trophic]]s of the food chain. The concentration rises at each level (about 10 times, as the book's figure shows), and in the end it causes metabolic and physiological disorders in our bodies."
+    },
+    {
+     "type": "anim",
+     "name": "biomagnification",
+     "title": "Pesticide build-up along the food chain",
+     "caption": "Set the pesticide concentration in water and press 'Next level' to climb the food chain. As in the book's figure, the concentration rises about 10 times at each trophic level."
+    },
+    {
+     "type": "p",
+     "text": "Chlorinated pesticides persist for a long time, so more biodegradable pesticides such as organophosphates and carbamates have been introduced. But these are severe nerve poisons and have caused deaths of farm workers. Pests are becoming resistant to them too."
+    },
+    {
+     "type": "p",
+     "text": "The pesticide industry has now turned to [[herbicide]]s such as sodium chlorate (NaClO₃) and sodium arsenite (Na₃AsO₃). Chemical weed control is replacing mechanical methods. Most herbicides are toxic to mammals, but they are not as persistent as the organochlorines: they decompose within a few months. Even so they enter food chains, some cause birth defects, and fields treated with herbicides are more easily attacked by insects and disease."
+    }
+   ]
+  },
+  {
+   "id": "industrial",
+   "title": "14.5 Industrial waste",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Solid industrial waste is of two kinds: [[biodegradable]] and [[non-biodegradable]]. Biodegradable waste comes from cotton mills, food-processing units, paper mills and textile factories."
+    },
+    {
+     "type": "p",
+     "text": "Non-biodegradable waste comes from many sources: [[fly-ash]] from thermal power plants; slag from iron and steel works; mud and other waste from making aluminium, zinc and copper; gypsum as a by-product of fertiliser factories. Industries making drugs and pharmaceuticals, pesticides and rubber goods give off highly inflammable or highly reactive substances."
+    },
+    {
+     "type": "p",
+     "text": "If this waste is not disposed of properly it can endanger the environment. But much of it can be put to use: fly ash and slag are used in the cement industry. Highly toxic waste is destroyed by controlled incineration; less toxic waste is burnt in open garbage dumps."
+    },
+    {
+     "type": "note",
+     "text": "[[recycling]]:\n• Fuel made from waste plastic has a high octane number and contains no lead; it is called green fuel.\n• Ways have been found to make fabric fibres from plastic waste.\n• From garbage dumps, metals, plastic, glass and paper are removed; the rest is mixed with water and bacteria turn it into methane (biogas), which generates electricity, and the residue is used as manure.",
+     "label": "Recycling of waste",
+     "kind": "remember"
+    }
+   ]
+  },
+  {
+   "id": "strategies",
+   "title": "14.6 Strategies to control environmental pollution",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "We have studied pollution of air, water and soil and by industrial waste. To keep the Earth fit to live on for future generations, all of us must act: each of us should think how the air, water, soil and waste of our own neighbourhood can be looked after."
+    },
+    {
+     "type": "p",
+     "text": "**14.6.1 Waste management:** homes produce many kinds of waste, and there is also medical, agricultural, industrial and mining waste. If it is not removed properly, the environment is spoilt; so [[waste-mgmt]] is very important."
+    },
+    {
+     "type": "p",
+     "text": "The Clean India Mission (Swachh Bharat Mission) started by the Government of India has two parts: Swachh Bharat Mission-Urban (SBM-U) and Swachh Bharat Mission-Gramin (SBM-G). SBM-U aims to make cities free of open defecation and to manage all waste scientifically; SBM-G aims to raise cleanliness in villages and end open defecation. The target was universal sanitation by 2 October 2019, Mahatma Gandhi's birth anniversary."
+    },
+    {
+     "type": "p",
+     "text": "**Collection and disposal:** household waste is first collected in small bins; municipal workers then take it to community bins and on to a disposal site. There biodegradable and non-biodegradable materials are separated. Plastic, glass, metal scraps and the like are sent for reuse; biodegradable matter is buried in the ground, where it turns into compost."
+    },
+    {
+     "type": "p",
+     "text": "Waste that is not collected finds its way into drains, and cattle and goats eat it. Polythene bags and metal scraps choke drains and cause waterlogging, and cattle can die from eating polythene. Waste can also pollute ground water and cause epidemics. Waste workers face the greatest danger, since they usually work without protective devices such as gloves, waterproof boots and gas masks."
+    },
+    {
+     "type": "note",
+     "text": "Two strategies reduce pollution: (i) waste management, meaning proper disposal and recycling of materials and energy; (ii) everyday methods that cut pollution, one of which is green chemistry.",
+     "label": "Remember",
+     "kind": "remember"
+    }
+   ]
+  },
+  {
+   "id": "green",
+   "title": "14.7 Green chemistry",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**14.7.1 Introduction:** since the late twentieth century, better farming, fertilisers and pesticides, improved seeds and irrigation have raised food production and made the country self-sufficient in food. But overuse of soil and excessive fertilisers and pesticides have lowered the quality of soil, water and air. Development cannot stop; instead we need new methods that reduce damage to the environment. [[green-chem]] grows out of this idea: using knowledge of chemistry and other sciences to cut harmful effects on the environment. In other words, green chemistry is a way of producing the substances we need while causing the least pollution or damage."
+    },
+    {
+     "type": "p",
+     "text": "Making one substance often gives other by-products too. If these cannot be used profitably they pollute, and both making and disposing of them is costly. So the starting materials should be chosen so that nearly all (100%) of them end up in the desired product, using optimum conditions of temperature, pressure, catalyst and so on. Organic solvents such as benzene, toluene and carbon tetrachloride are very toxic; where possible water is the better medium: it has a high specific heat, is not very volatile, is cheap, non-flammable and does not cause cancer."
+    },
+    {
+     "type": "note",
+     "text": "Yves Chauvin, Robert H. Grubbs and Richard R. Schrock won the 2005 Nobel Prize in Chemistry. They developed the metathesis method in organic synthesis, in which the atoms of molecules are rearranged. It is widely used in the drug, biotechnology and food industries and cuts hazardous waste.",
+     "label": "Nobel prize-winning green chemists",
+     "kind": "example"
+    },
+    {
+     "type": "p",
+     "text": "**14.7.2 Green chemistry in day-to-day life:**"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Dry cleaning of clothes:** tetrachloroethene (Cl₂C=CCl₂) used to be the solvent; it pollutes ground water and is a suspected carcinogen. It is being replaced by liquefied CO₂ with a suitable detergent, which is less harmful to ground water. In laundries H₂O₂ is used to bleach clothes, giving better results and using less water.",
+      "**Bleaching of paper:** Cl₂ gas used to be used; now H₂O₂ is used with a suitable catalyst, which speeds up the bleaching.",
+      "**Synthesis of chemicals:** ethanal (CH₃CHO) is made in one step by oxidising ethene in water in the presence of ionic catalysts (Pd(II)/Cu(II)); the yield is about 90%.",
+      "**A 'green solution' for turbid water:** powdered tamarind seed is very effective for clearing turbid domestic and industrial water. It is non-toxic, biodegradable and cheap, and comes from farm waste. Alum, used at present, leaves more toxic ions in the treated water, which may cause disease."
+     ],
+     "ordered": true
+    },
+    {
+     "type": "formula",
+     "label": "Ethanal from ethene (green synthesis)",
+     "text": "CH₂=CH₂ + O₂ →(catalyst: Pd(II)/Cu(II), water) CH₃CHO (90%)"
+    },
+    {
+     "type": "anim",
+     "name": "green-chem",
+     "title": "Old method versus green method",
+     "caption": "Pick a process to compare the old and the green method. For ethanal synthesis the read-out works out what fraction of the atoms ends up in the product (atom economy)."
+    },
+    {
+     "type": "p",
+     "text": "In short, green chemistry is a low-cost approach: it uses less material and energy and produces less waste."
+    },
+    {
+     "type": "note",
+     "text": "What is your part in protecting the environment? You can put household organic waste in a pit to make compost, which cuts the use of chemical fertilisers. You can take a cloth bag instead of plastic bags to the market. Find out whether paper, glass and aluminium are recycled near you, and if not, talk to the department concerned. Protecting the environment begins with ourselves.",
+     "label": "Think it over",
+     "kind": "try"
+    }
+   ]
+  }
+ ],
+ "summary": [
+  "[[env-chem]] studies the origin, transport, reactions, effects and fate of chemicals in the environment. [[pollution]] is an unwanted change harmful to plants, animals and people; pollutants occur in all three states of matter.",
+  "Atmospheric pollution is studied as tropospheric (the lowest ~10 km) and stratospheric (10–50 km). The main tropospheric pollutants are oxides of sulphur, nitrogen, carbon and halogens, and particulates.",
+  "The surface absorbs about 75% of incoming solar energy and radiates the rest. [[ghg]]es such as CO₂, CH₄, O₃, CFCs and water vapour trap heat; as they increase, [[global-warming]] follows, polar ice melts and coastal areas may flood.",
+  "Normal rain has a pH of about 5.6 (because of CO₂); when H₂SO₄ and HNO₃ from SO₂ and NO₂ push it lower, it is [[acid-rain]].",
+  "[[classical-smog]] is a reducing smog of cool, humid weather; [[photo-smog]] is an oxidising smog (O₃, PAN, acrolein, formaldehyde) made by light acting on NOₓ and hydrocarbons in warm, sunny weather.",
+  "Cl· released from CFCs destroys ozone in a chain reaction; this causes the [[ozone-hole]] and lets more UV reach the Earth, which causes gene mutations and skin cancer.",
+  "Pathogens, organic waste, toxic heavy metals, pesticides and so on pollute water. [[bod]] is below 5 ppm in clean water and 17 ppm or more in highly polluted water; below 6 ppm DO fish growth suffers. The international drinking-water standards (F⁻ ≈ 1 ppm, Pb ≤ 50 ppb, SO₄²⁻ ≤ 500 ppm, NO₃⁻ ≤ 50 ppm) must be kept.",
+  "Industrial waste and overuse of pesticides and herbicides pollute soil and water; non-biodegradable pesticides become more concentrated at each [[trophic]] of the food chain.",
+  "Strategies to reduce pollution: (i) [[waste-mgmt]], with proper disposal and recycling; (ii) [[green-chem]] in daily life, using chemistry to cut the production of polluting substances."
+ ]
+}

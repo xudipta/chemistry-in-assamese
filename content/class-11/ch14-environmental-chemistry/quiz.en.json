@@ -1,0 +1,224 @@
+{
+ "questions": [
+  {
+   "q": "Up to roughly what height above sea level does the troposphere extend?",
+   "options": [
+    "About 1 km",
+    "About 10 km",
+    "About 50 km",
+    "About 100 km"
+   ],
+   "answer": 1,
+   "explain": "The troposphere reaches about 10 km; above it lies the stratosphere, from 10 to 50 km."
+  },
+  {
+   "q": "Roughly what percentage of the Sun's ultraviolet radiation does stratospheric ozone stop from reaching the Earth?",
+   "options": [
+    "50%",
+    "75%",
+    "90%",
+    "99.5%"
+   ],
+   "answer": 3,
+   "explain": "According to the book the ozone layer blocks about 99.5% of UV radiation."
+  },
+  {
+   "q": "Why is carbon monoxide so poisonous?",
+   "options": [
+    "It makes acid in the lungs",
+    "It forms very stable carboxyhaemoglobin and blocks O₂ transport",
+    "It destroys the ozone layer",
+    "It causes red haze"
+   ],
+   "answer": 1,
+   "explain": "Carboxyhaemoglobin is about 300 times more stable than oxyhaemoglobin; at 3–4% the oxygen-carrying capacity already falls sharply."
+  },
+  {
+   "q": "Which of these is NOT a greenhouse gas?",
+   "options": [
+    "CH₄",
+    "N₂",
+    "Water vapour",
+    "CFC"
+   ],
+   "answer": 1,
+   "explain": "N₂ does not absorb infrared; CO₂, CH₄, water vapour, N₂O, CFCs and O₃ are greenhouse gases."
+  },
+  {
+   "q": "About how much of the solar energy reaching the Earth is absorbed by the surface?",
+   "options": [
+    "25%",
+    "50%",
+    "75%",
+    "100%"
+   ],
+   "answer": 2,
+   "explain": "About 75% is absorbed by the surface; the rest goes back as infrared radiation."
+  },
+  {
+   "q": "Why is the pH of normal (unpolluted) rain about 5.6?",
+   "options": [
+    "Because SO₂ dissolves in it",
+    "Because CO₂ from the air dissolves to give H₂CO₃",
+    "Because NH₃ dissolves in it",
+    "Because O₃ dissolves in it"
+   ],
+   "answer": 1,
+   "explain": "H₂O + CO₂ ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻; this H⁺ gives pH ≈ 5.6. Only rain below that counts as acid rain."
+  },
+  {
+   "q": "Which reaction shows acid rain damaging the marble of the Taj Mahal?",
+   "options": [
+    "CaCO₃ + H₂SO₄ → CaSO₄ + H₂O + CO₂",
+    "CaO + H₂O → Ca(OH)₂",
+    "CaCO₃ → CaO + CO₂",
+    "Ca(OH)₂ + CO₂ → CaCO₃ + H₂O"
+   ],
+   "answer": 0,
+   "explain": "Marble is CaCO₃; sulphuric acid turns it into CaSO₄, releasing CO₂."
+  },
+  {
+   "q": "What metals coat the honeycomb of a catalytic converter?",
+   "options": [
+    "Fe, Ni",
+    "Pd, Pt, Rh",
+    "Cu, Zn",
+    "Na, K"
+   ],
+   "answer": 1,
+   "explain": "The ceramic honeycomb is coated with Pd, Pt or Rh; at about 573 K, CO, NOₓ and unburnt fuel become CO₂ and N₂."
+  },
+  {
+   "q": "Particles of what size can easily enter the lungs?",
+   "options": [
+    "About 1.0 µm",
+    "Larger than 5 µm",
+    "About 50 µm",
+    "About 1 mm"
+   ],
+   "answer": 0,
+   "explain": "Particles larger than 5 µm stop in the nose; those of about 1.0 µm reach the lungs."
+  },
+  {
+   "q": "Which statement about photochemical smog is correct?",
+   "options": [
+    "It forms in cool, humid weather and is reducing",
+    "It forms in warm, sunny weather and is oxidising",
+    "Its main components are SO₂ and smoke",
+    "Sunlight plays no part in it"
+   ],
+   "answer": 1,
+   "explain": "Photochemical smog contains oxidants such as O₃ and PAN and forms in warm, dry, sunny weather. Classical smog is the reducing one."
+  },
+  {
+   "q": "What is the first step towards O₃ formation in photochemical smog?",
+   "options": [
+    "NO₂(g) →(hν) NO(g) + O(g)",
+    "O₃ → O₂ + O",
+    "N₂ + O₂ → 2NO",
+    "2SO₂ + O₂ → 2SO₃"
+   ],
+   "answer": 0,
+   "explain": "NO₂ absorbs sunlight and splits into NO and an O atom; then O + O₂ ⇌ O₃."
+  },
+  {
+   "q": "Which reactive species formed from CFCs destroys ozone in the stratosphere?",
+   "options": [
+    "Chlorine free radical (Cl·)",
+    "Fluorine molecule (F₂)",
+    "Carbon dioxide",
+    "Hydrogen ion"
+   ],
+   "answer": 0,
+   "explain": "UV splits CF₂Cl₂ to give Cl·; Cl· + O₃ → ClO· + O₂ and ClO· + O → Cl· + O₂, so Cl· is regenerated."
+  },
+  {
+   "q": "Why does the Antarctic ozone hole appear mainly in spring?",
+   "options": [
+    "CFC emissions rise in spring",
+    "HOCl and Cl₂ built up on polar clouds in winter are split by spring sunlight into Cl·",
+    "Ozone formation stops completely in spring",
+    "NO₂ increases in spring"
+   ],
+   "answer": 1,
+   "explain": "In winter HOCl and Cl₂ form on polar stratospheric clouds; in spring sunlight photolyses them, releasing Cl·."
+  },
+  {
+   "q": "What is roughly the maximum dissolved oxygen in cold water?",
+   "options": [
+    "1 ppm",
+    "10 ppm",
+    "100 ppm",
+    "200000 ppm"
+   ],
+   "answer": 1,
+   "explain": "At most about 10 ppm of O₂ dissolves in water; air holds about 200000 ppm."
+  },
+  {
+   "q": "A water sample has a BOD of 20 ppm. By the book's values, what kind of water is it?",
+   "options": [
+    "Clean water",
+    "Highly polluted water",
+    "Distilled water",
+    "Fit for drinking"
+   ],
+   "answer": 1,
+   "explain": "Clean water has BOD < 5 ppm; highly polluted water ≥ 17 ppm. So 20 ppm is highly polluted."
+  },
+  {
+   "q": "What is it called when excess phosphate fertiliser makes algae overgrow, oxygen fall and aquatic life die?",
+   "options": [
+    "Eutrophication",
+    "Biological magnification",
+    "Acid deposition",
+    "Photolysis"
+   ],
+   "answer": 0,
+   "explain": "Algal overgrowth in a nutrient-rich water body, with oxygen loss and death of life, is eutrophication."
+  },
+  {
+   "q": "What happens if fluoride in drinking water exceeds 2 ppm?",
+   "options": [
+    "Tooth decay",
+    "Brown mottling of teeth",
+    "Blue baby syndrome",
+    "A laxative effect"
+   ],
+   "answer": 1,
+   "explain": "About 1 ppm is desirable; above 2 ppm causes mottling, and above 10 ppm harms bones and teeth."
+  },
+  {
+   "q": "What is the maximum nitrate limit in drinking water, and what does excess nitrate cause?",
+   "options": [
+    "50 ppm; methemoglobinemia",
+    "500 ppm; laxative effect",
+    "50 ppb; kidney damage",
+    "1 ppm; tooth decay"
+   ],
+   "answer": 0,
+   "explain": "The nitrate limit is 50 ppm; excess causes methemoglobinemia (blue baby syndrome). 500 ppm is the sulphate limit and 50 ppb the lead limit."
+  },
+  {
+   "q": "Why do pesticides such as DDT and aldrin become most concentrated in animals high in the food chain?",
+   "options": [
+    "They dissolve easily in water",
+    "They are non-biodegradable, build up in the body and increase at each trophic level",
+    "They break down quickly",
+    "Higher animals make them themselves"
+   ],
+   "answer": 1,
+   "explain": "These pesticides are insoluble and non-biodegradable; they pass up the food chain and become about 10 times more concentrated at each level."
+  },
+  {
+   "q": "In green chemistry, what replaces tetrachloroethene for dry cleaning?",
+   "options": [
+    "Benzene",
+    "Liquefied CO₂ with a suitable detergent",
+    "Carbon tetrachloride",
+    "Chlorine gas"
+   ],
+   "answer": 1,
+   "explain": "Cl₂C=CCl₂ pollutes ground water and is a suspected carcinogen; liquefied CO₂ is far less harmful."
+  }
+ ]
+}

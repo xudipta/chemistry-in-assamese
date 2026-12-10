@@ -17,6 +17,7 @@ English term in brackets. Installable as a web app and works offline.
 | 11 | 5 · তাপগতি বিজ্ঞান (Thermodynamics) | ✅ 8 sections, 10 animations, 20-question quiz; Assamese + English (Part I) |
 | 11 | 6 · সাম্য (Equilibrium) | ✅ 11 sections, 12 animations, 22-question quiz; Assamese + English (Part I) |
 | 11 | 8 · ৰেডক্স বিক্ৰিয়া (Redox Reactions) | ✅ 10 sections, 11 animations, 22-question quiz; Assamese + English (Part II) |
+| 11 | 11 · p-গোষ্ঠীৰ মৌলসমূহ (The p-Block Elements) | ✅ 10 sections, 12 animations, 22-question quiz; Assamese + English (Part II) |
 | 11 | 14 · পৰিৱেশ ৰসায়ন (Environmental Chemistry) | ✅ 14 sections, 12 animations, 20-question quiz; Assamese + English (Part II) |
 | 11 | 8–14 (Part II) | listed as "Coming soon". Chapter list now checked against the Assamese book (Part I = chapters 1–6, Part II = chapters 8–14; the book has no chapter 7 and no States of Matter) |
 | 12 | 1 · দ্ৰৱ (Solutions) | ✅ 7 sections, 9 animations, 12-question quiz; terminology checked against the Assamese textbook; **also available in English** |

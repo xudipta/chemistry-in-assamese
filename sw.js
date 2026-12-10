@@ -1,7 +1,7 @@
 /* Service worker: makes the site work offline.
    Network-first, so a new deploy shows up as soon as you are online; the cache is the offline fallback.
    Bump VERSION to drop old caches after a big change. */
-const VERSION = 'chem-as-v42';
+const VERSION = 'chem-as-v43';
 const SHELL = [
   './', 'index.html', 'chapter.html', 'manifest.webmanifest',
   'assets/css/base.css',
@@ -40,6 +40,11 @@ const SHELL = [
   'content/class-11/ch08-redox/chapter.en.json',
   'content/class-11/ch08-redox/quiz.en.json',
   'content/class-11/ch08-redox/anim.js',
+  'content/class-11/ch11-p-block/chapter.json',
+  'content/class-11/ch11-p-block/quiz.json',
+  'content/class-11/ch11-p-block/chapter.en.json',
+  'content/class-11/ch11-p-block/quiz.en.json',
+  'content/class-11/ch11-p-block/anim.js',
   'content/class-11/ch04-chemical-bonding/chapter.json',
   'content/class-11/ch04-chemical-bonding/quiz.json',
   'content/class-11/ch04-chemical-bonding/chapter.en.json',

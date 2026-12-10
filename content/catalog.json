@@ -308,12 +308,16 @@
         {
           "id": "class-11/ch14-environmental-chemistry",
           "no": 14,
-          "status": "soon",
+          "status": "ready",
           "title": {
             "as": "পৰিৱেশ ৰসায়ন",
             "en": "Environmental Chemistry"
           },
-          "part": 2
+          "part": 2,
+          "langs": [
+            "as",
+            "en"
+          ]
         }
       ],
       "parts": [

@@ -262,12 +262,16 @@
         {
           "id": "class-11/ch09-hydrogen",
           "no": 9,
-          "status": "soon",
+          "status": "ready",
           "title": {
             "as": "হাইড্ৰ'জেন",
             "en": "Hydrogen"
           },
-          "part": 2
+          "part": 2,
+          "langs": [
+            "as",
+            "en"
+          ]
         },
         {
           "id": "class-11/ch10-s-block",

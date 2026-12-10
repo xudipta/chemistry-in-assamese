@@ -1,0 +1,246 @@
+{
+ "questions": [
+  {
+   "q": "What is the oxidation number of Mn in KMnO₄?",
+   "options": [
+    "+2",
+    "+4",
+    "+6",
+    "+7"
+   ],
+   "answer": 3,
+   "explain": "+1 + x + 4(−2) = 0, so x = +7."
+  },
+  {
+   "q": "In terms of electrons, what is oxidation?",
+   "options": [
+    "Gain of electrons",
+    "Loss of electrons",
+    "Gain of protons",
+    "Loss of neutrons"
+   ],
+   "answer": 1,
+   "explain": "Oxidation is the loss of one or more electrons; reduction is the gain."
+  },
+  {
+   "q": "In Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s), which is the oxidising agent?",
+   "options": [
+    "Zn",
+    "Cu²⁺",
+    "Zn²⁺",
+    "Cu"
+   ],
+   "answer": 1,
+   "explain": "Cu²⁺ takes two electrons from Zn and is itself reduced — so it is the oxidant."
+  },
+  {
+   "q": "What is the oxidation number of oxygen in KO₂?",
+   "options": [
+    "−2",
+    "−1",
+    "−½",
+    "+½"
+   ],
+   "answer": 2,
+   "explain": "KO₂ is a superoxide (O₂⁻): +1 + 2x = 0, x = −½."
+  },
+  {
+   "q": "What is the oxidation number of oxygen in OF₂?",
+   "options": [
+    "−2",
+    "+1",
+    "+2",
+    "−1"
+   ],
+   "answer": 2,
+   "explain": "F is always −1: x + 2(−1) = 0, x = +2. Fluorine is more electronegative than oxygen."
+  },
+  {
+   "q": "What is the oxidation number of hydrogen in NaH?",
+   "options": [
+    "+1",
+    "0",
+    "−1",
+    "+2"
+   ],
+   "answer": 2,
+   "explain": "Binary metal hydrides contain H⁻, so it is −1."
+  },
+  {
+   "q": "What is the Stock notation for MnO₂?",
+   "options": [
+    "Mn(II)O₂",
+    "Mn(IV)O₂",
+    "Mn(VII)O₂",
+    "Mn(VI)O₂"
+   ],
+   "answer": 1,
+   "explain": "x + 2(−2) = 0, x = +4, so Mn(IV)O₂."
+  },
+  {
+   "q": "What is the average oxidation number of sulphur in the S₄O₆²⁻ ion?",
+   "options": [
+    "+2",
+    "+2.5",
+    "+5",
+    "0"
+   ],
+   "answer": 1,
+   "explain": "4x + 6(−2) = −2, x = 2.5. In fact the two end S atoms are +5 and the two middle ones 0."
+  },
+  {
+   "q": "What is the highest oxidation number of Cl (group 17)?",
+   "options": [
+    "+5",
+    "+7",
+    "+17",
+    "−1"
+   ],
+   "answer": 1,
+   "explain": "Highest oxidation number = group number − 10 = 7; e.g. HClO₄."
+  },
+  {
+   "q": "Which of these is a disproportionation reaction?",
+   "options": [
+    "2KClO₃ → 2KCl + 3O₂",
+    "Cl₂ + 2OH⁻ → ClO⁻ + Cl⁻ + H₂O",
+    "Cl₂ + 2KBr → 2KCl + Br₂",
+    "C + O₂ → CO₂"
+   ],
+   "answer": 1,
+   "explain": "Cl (0) in Cl₂ is oxidised to ClO⁻ (+1) and reduced to Cl⁻ (−1) at the same time."
+  },
+  {
+   "q": "Which oxoanion of chlorine does not disproportionate?",
+   "options": [
+    "ClO⁻",
+    "ClO₂⁻",
+    "ClO₃⁻",
+    "ClO₄⁻"
+   ],
+   "answer": 3,
+   "explain": "In ClO₄⁻ chlorine is in its highest oxidation state (+7) and cannot be oxidised further."
+  },
+  {
+   "q": "Which of these is not a redox reaction?",
+   "options": [
+    "2H₂O → 2H₂ + O₂",
+    "2NaH → 2Na + H₂",
+    "CaCO₃ → CaO + CO₂",
+    "2KClO₃ → 2KCl + 3O₂"
+   ],
+   "answer": 2,
+   "explain": "In the decomposition of CaCO₃, Ca (+2), C (+4) and O (−2) all stay the same."
+  },
+  {
+   "q": "Why does fluorine not disproportionate?",
+   "options": [
+    "It is a gas",
+    "It is the most electronegative element and shows no positive oxidation state",
+    "It is insoluble in water",
+    "Its oxidation number is always 0"
+   ],
+   "answer": 1,
+   "explain": "Disproportionation needs both a higher and a lower state; F has only −1 in its compounds."
+  },
+  {
+   "q": "Which halogen oxidises I⁻ to I₂ but does not oxidise Cl⁻ to Cl₂?",
+   "options": [
+    "F₂",
+    "Cl₂",
+    "Br₂",
+    "I₂"
+   ],
+   "answer": 2,
+   "explain": "E°: Cl₂ 1.36 V > Br₂ 1.09 V > I₂ 0.54 V. Br₂ oxidises I⁻ but cannot oxidise Cl⁻."
+  },
+  {
+   "q": "Balancing Cr₂O₇²⁻ + 3SO₃²⁻ → 2Cr³⁺ + 3SO₄²⁻ in acidic medium, how many H⁺ are needed on the left?",
+   "options": [
+    "4",
+    "6",
+    "8",
+    "14"
+   ],
+   "answer": 2,
+   "explain": "The charge is −8 on the left and 0 on the right, so 8H⁺, with 4H₂O on the right."
+  },
+  {
+   "q": "In Cr₂O₇²⁻ + 14H⁺ + ne⁻ → 2Cr³⁺ + 7H₂O, what is n?",
+   "options": [
+    "2",
+    "3",
+    "6",
+    "7"
+   ],
+   "answer": 2,
+   "explain": "Each Cr falls from +6 to +3; for two Cr that is 6 electrons. The charge agrees: −2 + 14 − 6 = +6."
+  },
+  {
+   "q": "Which redox titrant needs no separate indicator?",
+   "options": [
+    "K₂Cr₂O₇",
+    "KMnO₄",
+    "Na₂S₂O₃",
+    "I₂"
+   ],
+   "answer": 1,
+   "explain": "MnO₄⁻ is deep purple; a tiny excess after the end point gives a faint pink — it is its own indicator."
+  },
+  {
+   "q": "What is used as the indicator in iodometry?",
+   "options": [
+    "Phenolphthalein",
+    "Diphenylamine",
+    "Starch",
+    "Methyl orange"
+   ],
+   "answer": 2,
+   "explain": "Starch gives an intense blue with I₂; the blue disappears when thiosulphate has used up all the I₂."
+  },
+  {
+   "q": "What is the standard potential of the Daniell cell? (E°: Zn²⁺/Zn = −0.76 V, Cu²⁺/Cu = 0.34 V)",
+   "options": [
+    "0.42 V",
+    "1.10 V",
+    "−1.10 V",
+    "0.34 V"
+   ],
+   "answer": 1,
+   "explain": "E°(cell) = E°(cathode) − E°(anode) = 0.34 − (−0.76) = 1.10 V."
+  },
+  {
+   "q": "According to Table 8.1, which is the strongest reducing agent?",
+   "options": [
+    "F⁻",
+    "Li",
+    "Na",
+    "H₂"
+   ],
+   "answer": 1,
+   "explain": "Li⁺/Li has E° = −3.05 V, the most negative in the table, so Li gives up electrons most readily."
+  },
+  {
+   "q": "Why do Ag(s) and Fe³⁺(aq) not react? (E°: Ag⁺/Ag = 0.80 V, Fe³⁺/Fe²⁺ = 0.77 V)",
+   "options": [
+    "Ag⁺ takes electrons more readily than Fe³⁺, so Fe³⁺ cannot oxidise Ag",
+    "Ag is insoluble",
+    "Fe³⁺ is a reductant",
+    "Both have the same E°"
+   ],
+   "answer": 0,
+   "explain": "For Ag to be oxidised, E°(cell) = 0.77 − 0.80 = −0.03 V, which is negative, so the reaction is not spontaneous."
+  },
+  {
+   "q": "What does the salt bridge do in a Daniell cell?",
+   "options": [
+    "Carries electrons",
+    "Completes the circuit without letting the solutions mix",
+    "Turns Zn into Cu",
+    "Raises the potential"
+   ],
+   "answer": 1,
+   "explain": "Its ions move to keep both solutions electrically neutral; electrons travel only through the outer wire."
+  }
+ ]
+}

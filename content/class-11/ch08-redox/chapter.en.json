@@ -1,0 +1,984 @@
+{
+ "id": "class-11/ch08-redox",
+ "class": 11,
+ "number": 8,
+ "title": {
+  "as": "ৰেডক্স বিক্ৰিয়া",
+  "en": "Redox Reactions"
+ },
+ "scripts": [
+  "anim.js"
+ ],
+ "goals": [
+  "Understand that in a [[redox]] [[oxidation]] and [[reduction]] always happen together",
+  "Define oxidation, reduction, [[oxidant]] and [[reductant]] in three ways: oxygen/hydrogen, electron transfer and oxidation number",
+  "Use the rules to find the [[ox-number]] of an element in a compound or ion, and write [[stock]]",
+  "Classify redox reactions as combination, decomposition, displacement and disproportionation",
+  "Compare oxidants and reductants and understand the [[activity-series]]",
+  "Balance redox equations by the [[on-method]] and the [[ion-electron]]",
+  "Learn about redox titrations, electrode processes, the [[daniell]] and the [[std-potential]]"
+ ],
+ "glossary": {
+  "redox": {
+   "as": "ৰেডক্স বিক্ৰিয়া",
+   "en": "redox reaction",
+   "def": "A reaction in which oxidation and reduction happen together; the oxidation numbers of elements change."
+  },
+  "oxidation": {
+   "as": "জাৰণ",
+   "en": "oxidation",
+   "def": "Loss of electrons, i.e. an increase in oxidation number."
+  },
+  "reduction": {
+   "as": "বিজাৰণ",
+   "en": "reduction",
+   "def": "Gain of electrons, i.e. a decrease in oxidation number."
+  },
+  "oxidant": {
+   "as": "জাৰক",
+   "en": "oxidising agent (oxidant)",
+   "def": "An electron acceptor; it oxidises another substance and is itself reduced."
+  },
+  "reductant": {
+   "as": "বিজাৰক",
+   "en": "reducing agent (reductant)",
+   "def": "An electron donor; it reduces another substance and is itself oxidised."
+  },
+  "electroneg": {
+   "as": "বিদ্যুৎঋণাত্মক মৌল",
+   "en": "electronegative element",
+   "def": "An element with a strong pull on bonding electrons (e.g. F, O, Cl)."
+  },
+  "electropos": {
+   "as": "বিদ্যুৎধনাত্মক মৌল",
+   "en": "electropositive element",
+   "def": "An element that easily gives up electrons to form positive ions (e.g. Na, K, Mg)."
+  },
+  "half-reaction": {
+   "as": "অৰ্ধ বিক্ৰিয়া",
+   "en": "half reaction",
+   "def": "Only the oxidation part or only the reduction part of a redox reaction, with the electrons shown."
+  },
+  "activity-series": {
+   "as": "সক্ৰিয়তা শ্ৰেণী",
+   "en": "activity (electrochemical) series",
+   "def": "Metals arranged in order of their tendency to give up electrons."
+  },
+  "galvanic": {
+   "as": "গেলভেনিক কোষ",
+   "en": "galvanic cell",
+   "def": "A cell that turns the chemical energy of a redox reaction into electrical energy."
+  },
+  "ox-number": {
+   "as": "জাৰণ সংখ্যা",
+   "en": "oxidation number",
+   "def": "The charge an atom would carry if all bonding electrons went fully to the more electronegative atom."
+  },
+  "ox-state": {
+   "as": "জাৰণ অৱস্থা",
+   "en": "oxidation state",
+   "def": "Another name for oxidation number; e.g. O is in the −2 oxidation state in H₂O."
+  },
+  "peroxide": {
+   "as": "পেৰক্সাইড",
+   "en": "peroxide",
+   "def": "A compound with an O–O link (H₂O₂, Na₂O₂); here O has oxidation number −1."
+  },
+  "superoxide": {
+   "as": "চুপাৰঅক্সাইড",
+   "en": "superoxide",
+   "def": "A compound containing the O₂⁻ ion (KO₂, RbO₂); here O has oxidation number −½."
+  },
+  "stock": {
+   "as": "ষ্টক সংকেত",
+   "en": "Stock notation",
+   "def": "Writing a metal's oxidation number as a Roman numeral in brackets after its symbol, e.g. Fe(III)."
+  },
+  "combination": {
+   "as": "যোজন বিক্ৰিয়া",
+   "en": "combination reaction",
+   "def": "Two or more substances join to form one compound (A + B → C)."
+  },
+  "decomposition": {
+   "as": "বিযোজন বিক্ৰিয়া",
+   "en": "decomposition reaction",
+   "def": "One compound breaks into two or more substances; the reverse of combination."
+  },
+  "displacement": {
+   "as": "প্ৰতিস্থাপন বিক্ৰিয়া",
+   "en": "displacement reaction",
+   "def": "An ion or atom in a compound is replaced by another element (X + YZ → XZ + Y)."
+  },
+  "disproportionation": {
+   "as": "অসমঞ্জস বিক্ৰিয়া",
+   "en": "disproportionation reaction",
+   "def": "A reaction in which the same element, in one oxidation state, is oxidised and reduced at the same time."
+  },
+  "layer-test": {
+   "as": "লেয়াৰ পৰীক্ষা",
+   "en": "layer test",
+   "def": "Detecting Br⁻ and I⁻ by the colour of Br₂ (orange-brown) or I₂ (violet) in a CCl₄ layer."
+  },
+  "on-method": {
+   "as": "জাৰণ সংখ্যা পদ্ধতি",
+   "en": "oxidation number method",
+   "def": "Balancing a redox equation by making the total rise and fall in oxidation number equal."
+  },
+  "ion-electron": {
+   "as": "অৰ্ধ বিক্ৰিয়া পদ্ধতি",
+   "en": "half-reaction (ion-electron) method",
+   "def": "Balancing the oxidation and reduction half reactions separately and then adding them."
+  },
+  "titration": {
+   "as": "টাইট্ৰেছন",
+   "en": "titration",
+   "def": "Finding the concentration of a solution with the help of a solution of known concentration."
+  },
+  "indicator": {
+   "as": "সূচক",
+   "en": "indicator",
+   "def": "A substance that changes colour to show the end point of a titration."
+  },
+  "redox-couple": {
+   "as": "ৰেডক্স যুগ্ম",
+   "en": "redox couple",
+   "def": "The oxidised and reduced forms of the same substance taken together, e.g. Zn²⁺/Zn, Cu²⁺/Cu."
+  },
+  "salt-bridge": {
+   "as": "লৱণ সেতু",
+   "en": "salt bridge",
+   "def": "A U-tube of KCl or NH₄NO₃ in agar-agar jelly; it connects the two solutions electrically without mixing them."
+  },
+  "daniell": {
+   "as": "ডেনিয়েল কোষ",
+   "en": "Daniell cell",
+   "def": "A galvanic cell made of Zn/ZnSO₄ and Cu/CuSO₄ joined by a salt bridge."
+  },
+  "anode": {
+   "as": "এন'ড",
+   "en": "anode",
+   "def": "The electrode where oxidation happens; negative in a galvanic cell."
+  },
+  "cathode": {
+   "as": "কেথ'ড",
+   "en": "cathode",
+   "def": "The electrode where reduction happens; positive in a galvanic cell."
+  },
+  "electrode-potential": {
+   "as": "ইলেকট্ৰ'ড বিভৱ",
+   "en": "electrode potential",
+   "def": "The potential set up where a metal meets a solution of its ions."
+  },
+  "std-potential": {
+   "as": "প্ৰমাণ ইলেকট্ৰ'ড বিভৱ",
+   "en": "standard electrode potential",
+   "def": "The electrode potential E° at 1 mol L⁻¹, 1 atm and 298 K; the hydrogen electrode has E° = 0.00 V."
+  }
+ },
+ "sections": [
+  {
+   "id": "intro",
+   "title": "Introduction",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Chemistry studies substances and how one substance changes into another. Of the many kinds of chemical reaction, the [[redox]] is one of the most important. Many physical and biochemical processes are redox reactions, and they are widely used in medicine, biology, industry, metallurgy and agriculture."
+    },
+    {
+     "type": "p",
+     "text": "Burning fuels in homes, industry and transport, extracting reactive metals and non-metals by electrochemical methods, making compounds such as caustic soda, electric cells (batteries) and the corrosion of metals all involve redox reactions. Environmental topics such as the hydrogen economy (liquid hydrogen as a fuel) and the depletion of the ozone layer are also redox chemistry."
+    },
+    {
+     "type": "note",
+     "kind": "remember",
+     "label": "Remember",
+     "text": "Where there is oxidation, there is always reduction. In this chapter we look at redox reactions in three ways: (1) adding or removing oxygen and hydrogen, (2) electron transfer and (3) change in oxidation number."
+    }
+   ]
+  },
+  {
+   "id": "classical",
+   "title": "Classical idea of redox reactions — oxidation and reduction",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "At first, [[oxidation]] meant adding oxygen to an element or compound. Air contains about 20% dioxygen, so many elements combine with it; that is why many elements occur in nature as oxides. In the reactions below magnesium and sulphur are oxidised."
+    },
+    {
+     "type": "formula",
+     "label": "Adding oxygen",
+     "text": "2Mg(s) + O₂(g) → 2MgO(s)   (8.1)\nS(s) + O₂(g) → SO₂(g)   (8.2)"
+    },
+    {
+     "type": "p",
+     "text": "When methane burns, its hydrogen is replaced by oxygen. So chemists also counted the removal of hydrogen from a compound as oxidation; taking hydrogen away from H₂S is oxidation too."
+    },
+    {
+     "type": "formula",
+     "label": "Removing hydrogen",
+     "text": "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)   (8.3)\n2H₂S(g) + O₂(g) → 2S(s) + 2H₂O(l)   (8.4)"
+    },
+    {
+     "type": "p",
+     "text": "Later, adding any [[electroneg]] (F, Cl, S and so on) in place of oxygen was also called oxidation. Likewise, removing an [[electropos]] from a compound is oxidation — for example, with H₂O₂ potassium ferrocyanide loses K and becomes potassium ferricyanide."
+    },
+    {
+     "type": "formula",
+     "label": "Adding an electronegative element / removing an electropositive one",
+     "text": "Mg(s) + F₂(g) → MgF₂(s)   (8.5)\nMg(s) + Cl₂(g) → MgCl₂(s)   (8.6)\nMg(s) + S(s) → MgS(s)   (8.7)\n2K₄[Fe(CN)₆](aq) + H₂O₂(aq) → 2K₃[Fe(CN)₆](aq) + 2KOH(aq)"
+    },
+    {
+     "type": "p",
+     "text": "At first, removing oxygen from a compound was called [[reduction]]. Later, removing oxygen or another electronegative element, or adding hydrogen or another electropositive element, was called reduction."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Classical idea",
+      "Oxidation",
+      "Reduction"
+     ],
+     "rows": [
+      [
+       "Oxygen / electronegative element",
+       "added",
+       "removed"
+      ],
+      [
+       "Hydrogen / electropositive element",
+       "removed",
+       "added"
+      ]
+     ]
+    },
+    {
+     "type": "formula",
+     "label": "Examples of reduction",
+     "text": "2HgO(s) → 2Hg(l) + O₂(g)   (8.8)\n2FeCl₃(aq) + H₂(g) → 2FeCl₂(aq) + 2HCl(aq)   (8.9)\nCH₂=CH₂(g) + H₂(g) → H₃C–CH₃(g)   (8.10)\n2HgCl₂(aq) + SnCl₂(aq) → Hg₂Cl₂(s) + SnCl₄(aq)   (8.11)"
+    },
+    {
+     "type": "p",
+     "text": "In (8.8) oxygen leaves mercuric oxide, in (8.9) chlorine leaves ferric chloride, and in (8.10) hydrogen is added. In (8.11), as HgCl₂ is reduced, SnCl₂ is oxidised to SnCl₄, because chlorine is added to it. So oxidation and reduction always happen together — each completes the other. Such reactions are called oxidation–reduction or redox (reduction + oxidation) reactions."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 8.1",
+     "text": "Which substance is oxidised and which is reduced?\n(i) H₂S(g) + Cl₂(g) → 2HCl(g) + S(s)\n(ii) 3Fe₃O₄(s) + 8Al(s) → 9Fe(s) + 4Al₂O₃(s)\n(iii) 2Na(s) + H₂(g) → 2NaH(s)\n**Solution:** (i) H₂S is oxidised — its hydrogen goes to the more electronegative Cl (hydrogen is removed from H₂S); Cl₂ is reduced — hydrogen is added to it. (ii) Al is oxidised (oxygen added) and Fe₃O₄ is reduced (oxygen removed). (iii) Using electronegativity, Na is oxidised and H₂ is reduced — the wider definition in the next section makes this clear."
+    }
+   ]
+  },
+  {
+   "id": "electron-transfer",
+   "title": "Redox reactions in terms of electron transfer",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "In the three reactions below oxygen or another electronegative element is added to sodium, so sodium is oxidised; at the same time electropositive Na is added to Cl, O and S, so they are reduced. The products are ionic: Na⁺Cl⁻, (Na⁺)₂O²⁻ and (Na⁺)₂S²⁻."
+    },
+    {
+     "type": "formula",
+     "label": "Reactions of sodium",
+     "text": "2Na(s) + Cl₂(g) → 2NaCl(s)   (8.12)\n4Na(s) + O₂(g) → 2Na₂O(s)   (8.13)\n2Na(s) + S(s) → Na₂S(s)   (8.14)"
+    },
+    {
+     "type": "p",
+     "text": "Looking at the ionic charges, each reaction can be split into two steps: in one, an atom loses electrons; in the other, another atom takes them up. Each step is a [[half-reaction]]; adding the two gives back the whole reaction."
+    },
+    {
+     "type": "formula",
+     "label": "Forming NaCl — half reactions",
+     "text": "2Na(s) → 2Na⁺(g) + 2e⁻\nCl₂(g) + 2e⁻ → 2Cl⁻(g)\n2Na(s) + Cl₂(g) → 2Na⁺Cl⁻(s)"
+    },
+    {
+     "type": "anim",
+     "name": "et-halves",
+     "title": "Electron transfer: half reactions",
+     "caption": "Pick a reaction and press Play: electrons move from the Na atoms to the non-metal. Notice the size change — Na⁺ is smaller and the negative ion is larger."
+    },
+    {
+     "type": "p",
+     "text": "So, in terms of electrons, the definitions are:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Oxidation:** loss of one or more electrons by a substance.",
+      "**Reduction:** gain of one or more electrons by a substance.",
+      "**Oxidising agent:** an electron acceptor (Cl₂, O₂, S above).",
+      "**Reducing agent:** an electron donor (Na above)."
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "remember",
+     "label": "Remember",
+     "text": "The reducing agent is itself oxidised; the oxidising agent is itself reduced. Sodium gives up electrons (reductant); chlorine takes them (oxidant)."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 8.2",
+     "text": "Show that 2Na(s) + H₂(g) → 2NaH(s) is a redox reaction.\n**Solution:** NaH is ionic and can be written Na⁺H⁻. The two half reactions are:\n2Na(s) → 2Na⁺(g) + 2e⁻ (oxidation)\nH₂(g) + 2e⁻ → 2H⁻(g) (reduction)\nSodium loses electrons and hydrogen gains them, so the reaction is redox."
+    }
+   ]
+  },
+  {
+   "id": "competitive",
+   "title": "Competitive electron transfer reactions",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "If a zinc rod is left in aqueous copper nitrate for about an hour, a reddish coat of copper forms on the rod and the blue colour of the solution slowly fades (Fig. 8.1). Making the solution alkaline with ammonia and passing H₂S gives a white precipitate of ZnS — so Zn²⁺ ions have formed in the solution."
+    },
+    {
+     "type": "formula",
+     "label": "Zinc and copper ions",
+     "text": "Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s)   (8.15)\nZn → Zn²⁺ + 2e⁻ ;  Cu²⁺ + 2e⁻ → Cu"
+    },
+    {
+     "type": "p",
+     "text": "The zinc atom gives up two electrons to become Zn²⁺ (oxidised), and the Cu²⁺ ion takes them to become copper metal (reduced). The other way round, a copper rod in zinc sulphate solution shows no change — passing H₂S gives no black CuS, even though CuS is very insoluble. So the equilibrium of reaction (8.15) lies almost completely on the product side."
+    },
+    {
+     "type": "anim",
+     "name": "zn-cu-displace",
+     "title": "Metal rod in a solution of ions",
+     "caption": "Pick a pair and press Play. Watch the solution colour, the coat on the rod and the ion concentrations change. The starting concentration is 0.10 mol L⁻¹."
+    },
+    {
+     "type": "p",
+     "text": "Now if a copper rod is put in colourless silver nitrate solution, the solution slowly turns blue and silver deposits on the rod (Fig. 8.2). Here Cu is oxidised to Cu²⁺ and Ag⁺ is reduced to Ag; the equilibrium lies mainly towards Cu²⁺ and Ag."
+    },
+    {
+     "type": "formula",
+     "label": "Copper and silver ions",
+     "text": "Cu(s) + 2Ag⁺(aq) → Cu²⁺(aq) + 2Ag(s)"
+    },
+    {
+     "type": "p",
+     "text": "But with cobalt metal in nickel sulphate solution, both Ni²⁺ and Co²⁺ are present at moderate concentrations at equilibrium — the equilibrium does not lean strongly to either side."
+    },
+    {
+     "type": "formula",
+     "label": "Cobalt and nickel",
+     "text": "Co(s) + Ni²⁺(aq) ⇌ Co²⁺(aq) + Ni(s)"
+    },
+    {
+     "type": "p",
+     "text": "Just as acids can be compared by their power to give away protons, metals can be compared by their tendency to give away electrons. From the experiments above, zinc gives electrons to copper and copper gives electrons to silver, so the order of electron-releasing power is Zn > Cu > Ag. On this basis the [[activity-series]] (electrochemical series) of metals is built, and the [[galvanic]] was devised from it."
+    },
+    {
+     "type": "note",
+     "kind": "remember",
+     "label": "Remember",
+     "text": "Electron-releasing (reducing) power: Zn > Cu > Ag. A metal higher in the activity series displaces the ions of a lower metal from solution, not the other way round."
+    }
+   ]
+  },
+  {
+   "id": "oxidation-number",
+   "title": "Oxidation number",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Reactions of ionic compounds are easily explained by electron transfer, but for covalent compounds it is not so simple. In 2H₂ + O₂ → 2H₂O (8.18) the product H₂O is covalent; H goes from zero charge to a positive state and O from zero to a negative state, so electrons move only partly from H to O — the electron pair shifts towards O. The same happens in the reactions below."
+    },
+    {
+     "type": "formula",
+     "label": "Forming covalent compounds",
+     "text": "H₂(g) + Cl₂(g) → 2HCl(g)   (8.19)\nCH₄(g) + 4Cl₂(g) → CCl₄(l) + 4HCl(g)   (8.20)"
+    },
+    {
+     "type": "p",
+     "text": "So the idea of [[ox-number]] was introduced: the bonding electrons are assumed to go **completely** from the less electronegative atom to the more electronegative one. The charge each atom then carries is its oxidation number. Oxidation number and [[ox-state]] mean the same thing."
+    },
+    {
+     "type": "formula",
+     "label": "With oxidation numbers marked",
+     "text": "2H₂ + O₂ → 2H₂O :  H 0 → +1,  O 0 → −2   (8.21)\nH₂ + Cl₂ → 2HCl :  H 0 → +1,  Cl 0 → −1   (8.22)\nCH₄ + 4Cl₂ → CCl₄ + 4HCl :  C −4 → +4,  Cl 0 → −1   (8.23)"
+    },
+    {
+     "type": "p",
+     "text": "The rules below are used to find the oxidation number of an atom in a compound or ion. If an element has more than one atom (as in Na₂S₂O₃ or Cr₂O₇²⁻), the value found is the average oxidation number of those atoms."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Every atom of an element in the free (uncombined) state has oxidation number zero — e.g. H₂, O₂, Cl₂, O₃, P₄, S₈, Na, Mg, Al.",
+      "For a one-atom ion the oxidation number equals its charge: Na⁺ +1, Mg²⁺ +2, Fe³⁺ +3, Cl⁻ −1, O²⁻ −2. In compounds the alkali metals are always +1, the alkaline earth metals +2 and Al +3.",
+      "Oxygen in compounds is usually −2. Exceptions: −1 in a [[peroxide]] (H₂O₂, Na₂O₂), −½ in a [[superoxide]] (KO₂, RbO₂); with fluorine it is +2 in OF₂ and +1 in O₂F₂.",
+      "Hydrogen is usually +1, but −1 in binary metal hydrides (LiH, NaH, CaH₂).",
+      "Fluorine is −1 in all its compounds. Cl, Br and I are −1 as halides, but positive when joined to oxygen (oxoacids, oxoanions).",
+      "In a neutral molecule the oxidation numbers of all atoms add up to zero; in a polyatomic ion they add up to the ion's charge — e.g. −2 for CO₃²⁻."
+     ],
+     "ordered": true
+    },
+    {
+     "type": "anim",
+     "name": "ox-number",
+     "title": "Oxidation number calculator",
+     "caption": "Pick a compound or ion: the rule for each known atom, the sum equation and the oxidation number of the marked element are shown step by step. Many come from Exercises 8.1–8.2."
+    },
+    {
+     "type": "p",
+     "text": "In compounds a metal's oxidation number is always positive; a non-metal's can be positive or negative. Transition metals show several positive oxidation states. The highest oxidation number is +1 for group 1 and +2 for group 2; for other main-group elements it is the group number − 10. Along a period it rises from left to right:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Group",
+      "1",
+      "2",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17"
+     ],
+     "rows": [
+      [
+       "Element",
+       "Na",
+       "Mg",
+       "Al",
+       "Si",
+       "P",
+       "S",
+       "Cl"
+      ],
+      [
+       "Compound",
+       "NaCl",
+       "MgSO₄",
+       "AlF₃",
+       "SiCl₄",
+       "P₄O₁₀",
+       "SF₆",
+       "HClO₄"
+      ],
+      [
+       "Highest oxidation state",
+       "+1",
+       "+2",
+       "+3 (13−10)",
+       "+4 (14−10)",
+       "+5 (15−10)",
+       "+6 (16−10)",
+       "+7 (17−10)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "In [[stock]], devised by the German chemist Alfred Stock, a metal's oxidation number is written as a Roman numeral in brackets after its symbol: aurous and auric chloride are Au(I)Cl and Au(III)Cl₃; stannous and stannic chloride are Sn(II)Cl₂ and Sn(IV)Cl₄. The oxidation number tells whether the element is in an oxidised or reduced form — e.g. Hg₂(I)Cl₂ is the reduced form of Hg(II)Cl₂."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 8.3",
+     "text": "Write in Stock notation: Fe₂O₃, CuI, CuO, MnO, MnO₂, HAuCl₄, Tl₂O, FeO.\n**Solution:** Applying the rules, the metal oxidation numbers are Fe +3, Cu +1, Cu +2, Mn +2, Mn +4, Au +3, Tl +1, Fe +2. So: Fe₂(III)O₃, Cu(I)I, Cu(II)O, Mn(II)O, Mn(IV)O₂, HAu(III)Cl₄, Tl₂(I)O, Fe(II)O."
+    },
+    {
+     "type": "p",
+     "text": "In the language of oxidation number the definitions become:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Oxidation:** an increase in the oxidation number of an element.",
+      "**Reduction:** a decrease in the oxidation number of an element.",
+      "**Oxidising agent:** a substance that raises the oxidation number of another element, i.e. whose own oxidation number falls.",
+      "**Reducing agent:** a substance that lowers the oxidation number of another element.",
+      "**Redox reaction:** a reaction in which oxidation numbers change."
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 8.4",
+     "text": "Show that 2Cu₂O(s) + Cu₂S(s) → 6Cu(s) + SO₂(g) is a redox reaction, and identify the oxidant and reductant.\n**Solution:** Oxidation numbers: in Cu₂O, Cu +1 and O −2; in Cu₂S, Cu +1 and S −2; Cu 0; in SO₂, S +4 and O −2. Copper falls from +1 to 0 (reduced) and sulphur rises from −2 to +4 (oxidised), so the reaction is redox. Cu(I) in Cu₂O and in Cu₂S is the oxidant; the sulphur of Cu₂S is the reductant."
+    },
+    {
+     "type": "p",
+     "text": "**Fractional oxidation numbers.** Sometimes an oxidation number comes out as a fraction: carbon 4/3 in C₃O₂, bromine 16/3 in Br₃O₈, sulphur 2.5 in Na₂S₄O₆. Electrons cannot be shared out in fractions; in fact different atoms of the same element are in different oxidation states, and the fraction is their average. In C₃O₂ (O=C=C=C=O) the two end C atoms are +2 and the middle one 0; in Br₃O₈ the two end Br atoms are +6 and the middle one +4; in S₄O₆²⁻ the two end S atoms are +5 and the two middle ones 0."
+    },
+    {
+     "type": "anim",
+     "name": "fractional-on",
+     "title": "Fractional oxidation number: the average from the structure",
+     "caption": "Pick a molecule: see each atom's real oxidation number and their average. A bond between two atoms of the same element adds nothing to the oxidation number."
+    },
+    {
+     "type": "note",
+     "kind": "warn",
+     "label": "Careful",
+     "text": "A fractional oxidation number is always an average. In mixed oxides such as Fe₃O₄, Mn₃O₄ and Pb₃O₄ the metal's oxidation number is fractional; oxygen is +½ in O₂⁺ and −½ in O₂⁻."
+    }
+   ]
+  },
+  {
+   "id": "types",
+   "title": "Types of redox reactions",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**1. Combination reactions.** A [[combination]] can be written A + B → C. If A or B, or both, are elements, the reaction is redox. All combustion reactions in dioxygen, and many combinations with other elements, are redox."
+    },
+    {
+     "type": "formula",
+     "label": "Combination",
+     "text": "C(s) + O₂(g) → CO₂(g) :  C 0 → +4   (8.24)\n3Mg(s) + N₂(g) → Mg₃N₂(s) :  Mg 0 → +2, N 0 → −3   (8.25)\nCH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l) :  C −4 → +4"
+    },
+    {
+     "type": "p",
+     "text": "**2. Decomposition reactions.** A [[decomposition]] is the reverse of combination: one compound breaks into two or more substances, and if at least one of them is an element the reaction is redox."
+    },
+    {
+     "type": "formula",
+     "label": "Decomposition",
+     "text": "2H₂O(l) → 2H₂(g) + O₂(g)   (8.26)\n2NaH(s) → 2Na(s) + H₂(g)   (8.27)\n2KClO₃(s) → 2KCl(s) + 3O₂(g)   (8.28)"
+    },
+    {
+     "type": "note",
+     "kind": "warn",
+     "label": "Careful",
+     "text": "Not every element changes oxidation number in a redox reaction: H (+1) in burning methane and K (+1) in decomposing KClO₃ stay the same. And not every decomposition is redox — in CaCO₃(s) → CaO(s) + CO₂(g) no oxidation number changes (Ca +2, C +4, O −2)."
+    },
+    {
+     "type": "p",
+     "text": "**3. Displacement reactions.** In a [[displacement]] an ion or atom in a compound is replaced by an ion or atom of another element: X + YZ → XZ + Y. There are two kinds — metal displacement and non-metal displacement."
+    },
+    {
+     "type": "p",
+     "text": "**(a) Metal displacement:** a metal in a compound is replaced by another metal in the free state; this is widely used to extract metals. In each case the reducing metal is a stronger reductant than the metal it displaces."
+    },
+    {
+     "type": "formula",
+     "label": "Metal displacement",
+     "text": "CuSO₄(aq) + Zn(s) → Cu(s) + ZnSO₄(aq)   (8.29)\nV₂O₅(s) + 5Ca(s) → 2V(s) + 5CaO(s)   (8.30)\nTiCl₄(l) + 2Mg(s) → Ti(s) + 2MgCl₂(s)   (8.31)\nCr₂O₃(s) + 2Al(s) → Al₂O₃(s) + 2Cr(s)   (8.32)"
+    },
+    {
+     "type": "p",
+     "text": "**(b) Non-metal displacement:** this is usually hydrogen displacement; oxygen displacement is very rare. All alkali metals and Ca, Sr and Ba are good reductants — they displace hydrogen from cold water. The less active Mg and Fe give H₂ with steam. Many other metals (such as Cd and Zn) displace H₂ from acids."
+    },
+    {
+     "type": "formula",
+     "label": "Hydrogen displacement",
+     "text": "2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g)   (8.33)\nCa(s) + 2H₂O(l) → Ca(OH)₂(aq) + H₂(g)   (8.34)\nMg(s) + 2H₂O(l) → Mg(OH)₂(s) + H₂(g)   (8.35)\n2Fe(s) + 3H₂O(l) → Fe₂O₃(s) + 3H₂(g)   (8.36)\nZn(s) + 2HCl(aq) → ZnCl₂(aq) + H₂(g)   (8.37)\nMg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g)   (8.38)\nFe(s) + 2HCl(aq) → FeCl₂(aq) + H₂(g)   (8.39)"
+    },
+    {
+     "type": "p",
+     "text": "The acid reactions are used to make H₂ in the laboratory. The rate of gas evolution shows how active the metal is: slow for the less active iron and fastest for the very active magnesium. Unreactive metals such as silver and gold do not react even with HCl."
+    },
+    {
+     "type": "p",
+     "text": "Like metals, the halogens can be put in an activity series. Their oxidising power falls down group 17 (from F to I). Fluorine is so reactive that it displaces even the oxygen of water, so F₂ is not normally used to displace Cl⁻, Br⁻ or I⁻ in water. In aqueous solution chlorine displaces Br⁻ and I⁻, and bromine displaces I⁻."
+    },
+    {
+     "type": "formula",
+     "label": "Halogen displacement",
+     "text": "2H₂O(l) + 2F₂(g) → 4HF(aq) + O₂(g)   (8.40)\nCl₂(g) + 2Br⁻(aq) → 2Cl⁻(aq) + Br₂(l)   (8.41)\nCl₂(g) + 2I⁻(aq) → 2Cl⁻(aq) + I₂(s)   (8.42)\nBr₂(l) + 2I⁻(aq) → 2Br⁻(aq) + I₂(s)   (8.43)"
+    },
+    {
+     "type": "p",
+     "text": "Br₂ and I₂ are coloured and dissolve in CCl₄, so they are easy to see by the colour of the CCl₄ layer. This is used in the laboratory to detect Br⁻ and I⁻ — the [[layer-test]]. Freeing a halogen from a halide (2X⁻ → X₂ + 2e⁻) is an oxidation; Cl⁻, Br⁻ and I⁻ can be oxidised chemically, but F⁻ can be oxidised to F₂ only by electrolysis, because F₂ is the strongest oxidant of all."
+    },
+    {
+     "type": "anim",
+     "name": "halogen-layer",
+     "title": "Halogen displacement — the layer test",
+     "caption": "Choose a halogen and a halide solution and press Shake. The colour of the lower CCl₄ layer shows which halogen is set free. The E° values (Table 8.1) are compared too."
+    },
+    {
+     "type": "p",
+     "text": "**4. Disproportionation reactions.** In a [[disproportionation]] the same element, in one particular oxidation state, is oxidised and reduced at the same time. The element must have at least three oxidation states, and in the reactant it is in an intermediate one — part goes up to a higher state and the rest comes down to a lower one. The decomposition of H₂O₂ is a good example: peroxide O (−1) partly rises to O₂ (0) and partly falls to H₂O (−2)."
+    },
+    {
+     "type": "formula",
+     "label": "Disproportionation",
+     "text": "2H₂O₂(aq) → 2H₂O(l) + O₂(g) :  O −1 → −2 / 0   (8.45)\nP₄(s) + 3OH⁻(aq) + 3H₂O(l) → PH₃(g) + 3H₂PO₂⁻(aq) :  P 0 → −3 / +1   (8.46)\nS₈(s) + 12OH⁻(aq) → 4S²⁻(aq) + 2S₂O₃²⁻(aq) + 6H₂O(l) :  S 0 → −2 / +2   (8.47)\nCl₂(g) + 2OH⁻(aq) → ClO⁻(aq) + Cl⁻(aq) + H₂O(l) :  Cl 0 → +1 / −1   (8.48)"
+    },
+    {
+     "type": "p",
+     "text": "Reaction (8.48) makes household bleach; the hypochlorite ion (ClO⁻) formed oxidises coloured substances to colourless ones. In alkaline medium bromine and iodine react the same way, but fluorine behaves differently: 2F₂(g) + 2OH⁻(aq) → 2F⁻(aq) + OF₂(g) + H₂O(l) (8.49). Fluorine is the most electronegative element and never shows a positive oxidation state, so among the halogens fluorine does not disproportionate."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 8.5",
+     "text": "Which of ClO⁻, ClO₂⁻, ClO₃⁻ and ClO₄⁻ does not disproportionate, and why? Write the reactions of the others.\n**Solution:** In ClO₄⁻, Cl is in its highest oxidation state (+7) and cannot be oxidised further, so ClO₄⁻ does not disproportionate. The other three:\n3ClO⁻ → 2Cl⁻ + ClO₃⁻  (Cl +1 → −1, +5)\n6ClO₂⁻ → 4ClO₃⁻ + 2Cl⁻ (in light)  (Cl +3 → +5, −1)\n4ClO₃⁻ → Cl⁻ + 3ClO₄⁻  (Cl +5 → −1, +7)"
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 8.6",
+     "text": "Which class does each redox reaction belong to?\n(a) N₂(g) + O₂(g) → 2NO(g)\n(b) 2Pb(NO₃)₂(s) → 2PbO(s) + 4NO₂(g) + O₂(g)\n(c) NaH(s) + H₂O(l) → NaOH(aq) + H₂(g)\n(d) 2NO₂(g) + 2OH⁻(aq) → NO₂⁻(aq) + NO₃⁻(aq) + H₂O(l)\n**Solution:** (a) Two elements join to give NO — combination redox. (b) Lead nitrate breaks into three substances, one of them an element (O₂) — decomposition redox. (c) The hydride ion displaces the hydrogen of water, setting free H₂ — displacement redox. (d) N (+4) in NO₂ is reduced to NO₂⁻ (+3) and oxidised to NO₃⁻ (+5) at once — disproportionation redox."
+    },
+    {
+     "type": "anim",
+     "name": "redox-classify",
+     "title": "Classify the redox reaction",
+     "caption": "Choose a class for each reaction. Press Show oxidation numbers to see which elements change oxidation number. Not every reaction is redox!"
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 8.7",
+     "text": "Why do Pb₃O₄ + 8HCl → 3PbCl₂ + Cl₂ + 4H₂O and Pb₃O₄ + 4HNO₃ → 2Pb(NO₃)₂ + PbO₂ + 2H₂O behave differently?\n**Solution:** Pb₃O₄ can be treated as a mixture of 2PbO and 1PbO₂. Pb is +4 in PbO₂ and +2 (its stable state) in PbO. PbO₂ is an oxidant — it oxidises the Cl⁻ of HCl to Cl₂; PbO is a basic oxide. So with HCl:\n2PbO + 4HCl → 2PbCl₂ + 2H₂O (acid–base)\nPbO₂ + 4HCl → PbCl₂ + Cl₂ + 2H₂O (redox)\nHNO₃ is itself an oxidant, so PbO₂ and HNO₃ do not react; only the acid–base reaction of PbO happens: 2PbO + 4HNO₃ → 2Pb(NO₃)₂ + 2H₂O, and PbO₂ is left unchanged."
+    }
+   ]
+  },
+  {
+   "id": "balancing",
+   "title": "Balancing redox reactions",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Two methods of balancing redox equations are especially useful: the [[on-method]] and the [[ion-electron]]. Both need the correct formulas and compositions of the reactants and products."
+    },
+    {
+     "type": "p",
+     "text": "**(a) Steps of the oxidation number method:**"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Write the correct formulas of the reactants and products.",
+      "Find the oxidation number of every element; from those that change, identify the oxidant and the reductant.",
+      "Work out the total rise and fall in oxidation number and multiply by suitable numbers to make them equal. (If both substances seem to be oxidised, or both reduced, a formula or oxidation number is wrong.)",
+      "Balance the charges: add H⁺ in acidic medium and OH⁻ in basic medium.",
+      "Add H₂O on the proper side to balance hydrogen; finally check oxygen."
+     ],
+     "ordered": true
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 8.8",
+     "text": "Potassium dichromate(VI) reacts with sodium sulphite in acidic medium to give Cr³⁺ and sulphate ions. Write the balanced ionic equation.\n**Step 1:** Cr₂O₇²⁻ + SO₃²⁻ → Cr³⁺ + SO₄²⁻\n**Step 2:** Cr +6 → +3 (reduced; Cr₂O₇²⁻ is the oxidant), S +4 → +6 (oxidised; SO₃²⁻ is the reductant).\n**Step 3:** Total fall for two Cr is 6, rise for one S is 2; so SO₃²⁻ × 3: Cr₂O₇²⁻ + 3SO₃²⁻ → 2Cr³⁺ + 3SO₄²⁻\n**Step 4:** Charge on the left −8, on the right 0; acidic medium, so 8H⁺ on the left.\n**Step 5:** 4H₂O on the right:\nCr₂O₇²⁻ + 3SO₃²⁻ + 8H⁺ → 2Cr³⁺ + 3SO₄²⁻ + 4H₂O"
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 8.9",
+     "text": "Permanganate reacts with bromide in basic medium to give MnO₂ and bromate ion. Write the balanced ionic equation.\n**Step 1:** MnO₄⁻ + Br⁻ → MnO₂ + BrO₃⁻\n**Step 2:** Mn +7 → +4 (MnO₄⁻ is the oxidant), Br −1 → +5 (Br⁻ is the reductant).\n**Step 3:** Fall for Mn is 3, rise for Br is 6; so MnO₄⁻ × 2: 2MnO₄⁻ + Br⁻ → 2MnO₂ + BrO₃⁻\n**Step 4:** Left −3, right −1; basic medium, so 2OH⁻ on the right.\n**Step 5:** One H₂O on the left:\n2MnO₄⁻ + Br⁻ + H₂O → 2MnO₂ + BrO₃⁻ + 2OH⁻"
+    },
+    {
+     "type": "anim",
+     "name": "on-balance",
+     "title": "Balancing by the oxidation number method",
+     "caption": "Pick a reaction and press Next. At every step the atoms and charge on both sides are counted automatically — green means balanced."
+    },
+    {
+     "type": "p",
+     "text": "**(b) Half-reaction or ion–electron method:** here the reaction is split into oxidation and reduction half reactions, each is balanced separately, and then they are added. Example: in acidic medium dichromate (Cr₂O₇²⁻) oxidises Fe²⁺ to Fe³⁺."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Write the unbalanced equation in ionic form: Fe²⁺ + Cr₂O₇²⁻ → Fe³⁺ + Cr³⁺ (8.50)",
+      "Split into oxidation and reduction halves: Fe²⁺ → Fe³⁺ (8.51); Cr₂O₇²⁻ → Cr³⁺ (8.52)",
+      "Balance atoms other than O and H: Cr₂O₇²⁻ → 2Cr³⁺ (8.53)",
+      "In acidic medium add H₂O for O and H⁺ for H: Cr₂O₇²⁻ + 14H⁺ → 2Cr³⁺ + 7H₂O (8.54)",
+      "Add electrons to balance charge: Fe²⁺ → Fe³⁺ + e⁻ (8.55); Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O (8.56); to equalise electrons multiply the oxidation half by 6: 6Fe²⁺ → 6Fe³⁺ + 6e⁻ (8.57)",
+      "Add the two; the electrons cancel: 6Fe²⁺ + Cr₂O₇²⁻ + 14H⁺ → 6Fe³⁺ + 2Cr³⁺ + 7H₂O (8.58)",
+      "Check that each kind of atom and the charge are equal on both sides."
+     ],
+     "ordered": true
+    },
+    {
+     "type": "p",
+     "text": "In basic medium the equation is first balanced as if acidic; then, for every H⁺, the same number of OH⁻ is added to both sides. Where H⁺ and OH⁻ are on the same side they join to form water."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 8.10",
+     "text": "In basic medium MnO₄⁻ oxidises I⁻ to I₂ and is itself reduced to MnO₂. Write the balanced ionic equation.\n**Oxidation half:** 2I⁻ → I₂ + 2e⁻\n**Reduction half:** MnO₄⁻ → MnO₂ + 2H₂O; 4H⁺ for H: MnO₄⁻ + 4H⁺ → MnO₂ + 2H₂O; basic medium, 4OH⁻ on both sides: MnO₄⁻ + 2H₂O → MnO₂ + 4OH⁻; electrons: MnO₄⁻ + 2H₂O + 3e⁻ → MnO₂ + 4OH⁻\n**Equal electrons:** oxidation half × 3, reduction half × 2, then add:\n6I⁻ + 2MnO₄⁻ + 4H₂O → 3I₂ + 2MnO₂ + 8OH⁻"
+    },
+    {
+     "type": "anim",
+     "name": "half-balance",
+     "title": "Balancing by the half-reaction method",
+     "caption": "Pick a reaction and press Next. The two half reactions are balanced step by step — the atom and charge count of each is shown alongside."
+    },
+    {
+     "type": "note",
+     "kind": "try",
+     "label": "Try it yourself",
+     "text": "Exercise 8.18(b): balance MnO₄⁻ + SO₂ → Mn²⁺ + HSO₄⁻ in acidic medium. (Answer: 2MnO₄⁻ + 5SO₂ + 2H₂O + H⁺ → 2Mn²⁺ + 5HSO₄⁻ — check every atom and the charge.)"
+    }
+   ]
+  },
+  {
+   "id": "titration",
+   "title": "Redox reactions as the basis for titrations",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "In an acid–base [[titration]] the end point of neutralisation is found with a pH-sensitive [[indicator]]. In the same way a redox titration finds the strength (concentration) of an oxidant or reductant, and the end point is shown by a redox-sensitive indicator."
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Self-indicator — MnO₄⁻:** the permanganate ion is deep purple, so no separate indicator is needed. When MnO₄⁻ is added drop by drop to Fe²⁺ or oxalate (C₂O₄²⁻) solution, a faint pink that lasts about 30 s appears just after the end point. Only about 10⁻⁶ mol L⁻¹ of MnO₄⁻ is needed for this — just a tiny excess of permanganate beyond the equivalence point.",
+      "**Redox indicator — Cr₂O₇²⁻:** dichromate does not act as its own indicator. Diphenylamine is used; just after the end point Cr₂O₇²⁻ oxidises the indicator to an intense blue.",
+      "**Iodometry:** for oxidants that oxidise I⁻ and set free I₂ (such as Cu(II)): 2Cu²⁺ + 4I⁻ → Cu₂I₂(s) + I₂ (8.59). Starch gives an intense blue with I₂. The I₂ freed is titrated with thiosulphate: I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻ (8.60); when all the I₂ is used up the blue disappears. I₂ is insoluble in water but dissolves in KI solution as KI₃."
+     ],
+     "ordered": true
+    },
+    {
+     "type": "formula",
+     "label": "Permanganate titration equations (acidic medium)",
+     "text": "MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O\n2MnO₄⁻ + 5C₂O₄²⁻ + 16H⁺ → 2Mn²⁺ + 10CO₂ + 8H₂O"
+    },
+    {
+     "type": "anim",
+     "name": "kmno4-titration",
+     "title": "KMnO₄ titration",
+     "caption": "Add 0.0200 mol L⁻¹ KMnO₄ from the burette. Up to the equivalence point MnO₄⁻ is at once turned into colourless Mn²⁺; the very next drop turns the solution faint pink."
+    },
+    {
+     "type": "note",
+     "kind": "exam",
+     "label": "Exam tip",
+     "text": "In acidic medium one MnO₄⁻ takes 5 electrons (Mn +7 → +2), one Fe²⁺ gives 1 and one C₂O₄²⁻ gives 2 (C +3 → +4). So 1 mol MnO₄⁻ ≡ 5 mol Fe²⁺ ≡ 2.5 mol C₂O₄²⁻."
+    }
+   ]
+  },
+  {
+   "id": "limitations",
+   "title": "Limitations of the concept of oxidation number",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "We have seen that the idea of redox has changed over time — from oxygen and hydrogen, to electron transfer, to oxidation number — and it is still changing. Oxidation number is a bookkeeping device, because in a covalent bond electrons are not really transferred completely."
+    },
+    {
+     "type": "note",
+     "kind": "remember",
+     "label": "Remember",
+     "text": "Modern view: oxidation is a decrease in the electron density around an atom in a reaction, and reduction is an increase in electron density."
+    }
+   ]
+  },
+  {
+   "id": "electrode",
+   "title": "Redox reactions and electrode processes",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "When a zinc rod is dipped in copper sulphate solution, Zn is oxidised to Zn²⁺ and Cu²⁺ is reduced to Cu; electrons pass directly from zinc to Cu²⁺ and heat is given out. The same reaction can be carried out another way: a copper rod is placed in copper sulphate solution in one beaker, and a zinc rod in zinc sulphate solution in another."
+    },
+    {
+     "type": "p",
+     "text": "Each beaker holds a metal and its ions — the reduced and oxidised forms of the same substance; this is a [[redox-couple]]. A couple is written oxidised form first, then a vertical or slanted line, then the reduced form: Zn²⁺/Zn and Cu²⁺/Cu."
+    },
+    {
+     "type": "p",
+     "text": "The two solutions are joined by a [[salt-bridge]] — KCl or NH₄NO₃ solution heated with agar-agar, poured into a U-tube and cooled to a jelly. It connects the solutions electrically without letting them mix. Joining the two rods through a metal wire, an ammeter and a switch gives the [[daniell]]. With the switch open nothing happens; when it is closed:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "The ammeter needle moves: electrons do not go directly from zinc to Cu²⁺ but travel through the wire from the Zn rod to the Cu rod; the current flows the opposite way to the electrons.",
+      "Oxidation at the Zn rod ([[anode]], −): Zn → Zn²⁺ + 2e⁻; reduction at the Cu rod ([[cathode]], +): Cu²⁺ + 2e⁻ → Cu. The current flows because of the potential difference between the two electrodes, and the salt bridge completes the circuit."
+     ]
+    },
+    {
+     "type": "anim",
+     "name": "daniell-cell",
+     "title": "The Daniell cell",
+     "caption": "Press Close switch: electrons flow in the wire from anode to cathode, K⁺ ions of the salt bridge move towards the cathode and Cl⁻ towards the anode. Pick other cells to compare E°."
+    },
+    {
+     "type": "p",
+     "text": "The potential of each electrode is its [[electrode-potential]]. When all species in the electrode reaction are at 1 mol L⁻¹ (1 atm for a gas) and the temperature is 298 K, it is the [[std-potential]] (E°). By convention the hydrogen electrode has E° = 0.00 V. A single electrode's potential cannot be measured on its own; it is joined to a hydrogen electrode through a salt bridge to make a cell, and the cell's potential difference gives that electrode's potential."
+    },
+    {
+     "type": "p",
+     "text": "E° shows the tendency of the active species to stay in the oxidised or reduced form. A negative E° means the couple is a stronger reductant than H⁺/H₂; a positive E° means it is a weaker reductant (that is, a stronger oxidant) than H⁺/H₂. Table 8.1 lists E° for some reduction reactions; oxidising strength rises upwards and reducing strength rises downwards."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Reaction (oxidised form + ne⁻ → reduced form)",
+      "E° / V"
+     ],
+     "rows": [
+      [
+       "F₂(g) + 2e⁻ → 2F⁻",
+       "2.87"
+      ],
+      [
+       "Co³⁺ + e⁻ → Co²⁺",
+       "1.81"
+      ],
+      [
+       "H₂O₂ + 2H⁺ + 2e⁻ → 2H₂O",
+       "1.78"
+      ],
+      [
+       "MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O",
+       "1.51"
+      ],
+      [
+       "Au³⁺ + 3e⁻ → Au(s)",
+       "1.40"
+      ],
+      [
+       "Cl₂(g) + 2e⁻ → 2Cl⁻",
+       "1.36"
+      ],
+      [
+       "Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O",
+       "1.33"
+      ],
+      [
+       "O₂(g) + 4H⁺ + 4e⁻ → 2H₂O",
+       "1.23"
+      ],
+      [
+       "MnO₂(s) + 4H⁺ + 2e⁻ → Mn²⁺ + 2H₂O",
+       "1.23"
+      ],
+      [
+       "Br₂ + 2e⁻ → 2Br⁻",
+       "1.09"
+      ],
+      [
+       "NO₃⁻ + 4H⁺ + 3e⁻ → NO(g) + 2H₂O",
+       "0.97"
+      ],
+      [
+       "2Hg²⁺ + 2e⁻ → Hg₂²⁺",
+       "0.92"
+      ],
+      [
+       "Ag⁺ + e⁻ → Ag(s)",
+       "0.80"
+      ],
+      [
+       "Fe³⁺ + e⁻ → Fe²⁺",
+       "0.77"
+      ],
+      [
+       "O₂(g) + 2H⁺ + 2e⁻ → H₂O₂",
+       "0.68"
+      ],
+      [
+       "I₂(s) + 2e⁻ → 2I⁻",
+       "0.54"
+      ],
+      [
+       "Cu⁺ + e⁻ → Cu(s)",
+       "0.52"
+      ],
+      [
+       "Cu²⁺ + 2e⁻ → Cu(s)",
+       "0.34"
+      ],
+      [
+       "AgCl(s) + e⁻ → Ag(s) + Cl⁻",
+       "0.22"
+      ],
+      [
+       "AgBr(s) + e⁻ → Ag(s) + Br⁻",
+       "0.10"
+      ],
+      [
+       "2H⁺ + 2e⁻ → H₂(g)",
+       "0.00"
+      ],
+      [
+       "Pb²⁺ + 2e⁻ → Pb(s)",
+       "−0.13"
+      ],
+      [
+       "Sn²⁺ + 2e⁻ → Sn(s)",
+       "−0.14"
+      ],
+      [
+       "Ni²⁺ + 2e⁻ → Ni(s)",
+       "−0.25"
+      ],
+      [
+       "Fe²⁺ + 2e⁻ → Fe(s)",
+       "−0.44"
+      ],
+      [
+       "Cr³⁺ + 3e⁻ → Cr(s)",
+       "−0.74"
+      ],
+      [
+       "Zn²⁺ + 2e⁻ → Zn(s)",
+       "−0.76"
+      ],
+      [
+       "2H₂O + 2e⁻ → H₂(g) + 2OH⁻",
+       "−0.83"
+      ],
+      [
+       "Al³⁺ + 3e⁻ → Al(s)",
+       "−1.66"
+      ],
+      [
+       "Mg²⁺ + 2e⁻ → Mg(s)",
+       "−2.36"
+      ],
+      [
+       "Na⁺ + e⁻ → Na(s)",
+       "−2.71"
+      ],
+      [
+       "Ca²⁺ + 2e⁻ → Ca(s)",
+       "−2.87"
+      ],
+      [
+       "K⁺ + e⁻ → K(s)",
+       "−2.93"
+      ],
+      [
+       "Li⁺ + e⁻ → Li(s)",
+       "−3.05"
+      ]
+     ]
+    },
+    {
+     "type": "formula",
+     "label": "Cell potential",
+     "text": "E°(cell) = E°(cathode) − E°(anode)\nDaniell cell: E° = 0.34 − (−0.76) = 1.10 V"
+    },
+    {
+     "type": "anim",
+     "name": "e-series",
+     "title": "Standard electrode potentials: compare two couples",
+     "caption": "Choose two redox couples from Table 8.1. The couple with the higher E° is reduced (cathode) and the one with the lower E° is oxidised (anode); the overall reaction and E°(cell) are shown."
+    },
+    {
+     "type": "note",
+     "kind": "exam",
+     "label": "Exam tip",
+     "text": "In Table 8.1, F₂ is the strongest oxidant and Li the strongest reductant. The oxidised form of a couple can oxidise the reduced form of any couple below it (lower E°)."
+    },
+    {
+     "type": "note",
+     "kind": "try",
+     "label": "Try it yourself",
+     "text": "Exercise 8.26: using the table, predict which pairs react — Fe³⁺ and I⁻; Ag⁺ and Cu; Fe³⁺ and Cu; Ag and Fe³⁺; Br₂ and Fe²⁺. (Answer: all except Ag and Fe³⁺, because E°(Ag⁺/Ag) = 0.80 V is higher than E°(Fe³⁺/Fe²⁺) = 0.77 V.)"
+    }
+   ]
+  }
+ ],
+ "summary": [
+  "In a redox reaction oxidation and reduction happen together; each completes the other.",
+  "Classically, oxidation is adding oxygen or an electronegative element, or removing hydrogen or an electropositive element; reduction is the opposite.",
+  "In electron terms, oxidation = loss of electrons and reduction = gain; the oxidant accepts electrons and the reductant donates them.",
+  "Oxidation numbers are found by rules; they rise in oxidation and fall in reduction. A fractional oxidation number is an average. A metal's oxidation number is written in Stock notation.",
+  "Redox reactions are of four kinds: combination, decomposition, displacement (metal and non-metal) and disproportionation. Fluorine does not disproportionate.",
+  "Redox equations are balanced by the oxidation number method or the half-reaction (ion–electron) method, using H⁺ in acidic and OH⁻ in basic medium.",
+  "In redox titrations KMnO₄ is its own indicator; diphenylamine is used with Cr₂O₇²⁻ and starch in iodometry.",
+  "Joining two redox couples with a salt bridge gives a galvanic cell such as the Daniell cell. Standard electrode potentials (hydrogen electrode = 0.00 V) show the strength of oxidants and reductants."
+ ]
+}

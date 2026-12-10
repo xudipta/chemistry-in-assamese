@@ -1,7 +1,7 @@
 /* Service worker: makes the site work offline.
    Network-first, so a new deploy shows up as soon as you are online; the cache is the offline fallback.
    Bump VERSION to drop old caches after a big change. */
-const VERSION = 'chem-as-v41';
+const VERSION = 'chem-as-v43';
 const SHELL = [
   './', 'index.html', 'chapter.html', 'manifest.webmanifest',
   'assets/css/base.css',
@@ -35,6 +35,11 @@ const SHELL = [
   'content/class-11/ch06-equilibrium/chapter.en.json',
   'content/class-11/ch06-equilibrium/quiz.en.json',
   'content/class-11/ch06-equilibrium/anim.js',
+  'content/class-11/ch08-redox/chapter.json',
+  'content/class-11/ch08-redox/quiz.json',
+  'content/class-11/ch08-redox/chapter.en.json',
+  'content/class-11/ch08-redox/quiz.en.json',
+  'content/class-11/ch08-redox/anim.js',
   'content/class-11/ch11-p-block/chapter.json',
   'content/class-11/ch11-p-block/quiz.json',
   'content/class-11/ch11-p-block/chapter.en.json',
@@ -45,6 +50,11 @@ const SHELL = [
   'content/class-11/ch04-chemical-bonding/chapter.en.json',
   'content/class-11/ch04-chemical-bonding/quiz.en.json',
   'content/class-11/ch04-chemical-bonding/anim.js',
+  'content/class-11/ch14-environmental-chemistry/chapter.json',
+  'content/class-11/ch14-environmental-chemistry/quiz.json',
+  'content/class-11/ch14-environmental-chemistry/chapter.en.json',
+  'content/class-11/ch14-environmental-chemistry/quiz.en.json',
+  'content/class-11/ch14-environmental-chemistry/anim.js',
   'content/class-12/ch01-solutions/chapter.json',
   'content/class-12/ch01-solutions/quiz.json',
   'content/class-12/ch01-solutions/chapter.en.json',

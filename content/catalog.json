@@ -248,12 +248,16 @@
         {
           "id": "class-11/ch08-redox",
           "no": 8,
-          "status": "soon",
+          "status": "ready",
           "title": {
             "as": "ৰেডক্স বিক্ৰিয়া",
             "en": "Redox Reactions"
           },
-          "part": 2
+          "part": 2,
+          "langs": [
+            "as",
+            "en"
+          ]
         },
         {
           "id": "class-11/ch09-hydrogen",
@@ -312,12 +316,16 @@
         {
           "id": "class-11/ch14-environmental-chemistry",
           "no": 14,
-          "status": "soon",
+          "status": "ready",
           "title": {
             "as": "পৰিৱেশ ৰসায়ন",
             "en": "Environmental Chemistry"
           },
-          "part": 2
+          "part": 2,
+          "langs": [
+            "as",
+            "en"
+          ]
         }
       ],
       "parts": [

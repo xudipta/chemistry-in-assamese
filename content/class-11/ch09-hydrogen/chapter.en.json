@@ -1,0 +1,1178 @@
+{
+ "id": "class-11/ch09-hydrogen",
+ "class": 11,
+ "number": 9,
+ "title": {
+  "as": "হাইড্ৰ'জেন",
+  "en": "Hydrogen"
+ },
+ "scripts": [
+  "anim.js"
+ ],
+ "goals": [
+  "Discuss the position of hydrogen in the periodic table: its resemblance to the [[alkali-metal]] and the [[halogen]], and how it differs",
+  "Identify the three [[isotope]] of hydrogen and compare their properties",
+  "Describe how [[dihydrogen]] is made in the laboratory and in industry",
+  "Explain the formation and properties of ionic, covalent and metallic [[hydride]]s",
+  "Relate the properties of water to the structure of water and ice, and describe how [[hard-water]] is softened",
+  "Describe the preparation, structure and redox behaviour of [[h2o2]], calculate its [[volume-strength]], and know the uses of [[heavy-water]]",
+  "Understand the [[h-economy]] and the advantages and problems of dihydrogen as a fuel"
+ ],
+ "glossary": {
+  "dihydrogen": {
+   "as": "ডাইহাইড্ৰ'জেন",
+   "en": "dihydrogen",
+   "def": "The molecule H₂ made of two hydrogen atoms; what is usually called hydrogen gas."
+  },
+  "alkali-metal": {
+   "as": "ক্ষাৰ ধাতু",
+   "en": "alkali metals",
+   "def": "The group 1 metals (Li, Na, K …), with one outer electron (ns¹)."
+  },
+  "halogen": {
+   "as": "হেল'জেন",
+   "en": "halogens",
+   "def": "The group 17 elements (F, Cl, Br, I), one electron short of a noble-gas configuration."
+  },
+  "ie": {
+   "as": "আয়নীকৰণ এনথালপি",
+   "en": "ionisation enthalpy",
+   "def": "The energy needed to remove an electron from a gaseous atom; 1312 kJ mol⁻¹ for hydrogen."
+  },
+  "isotope": {
+   "as": "আইছ'ট'প",
+   "en": "isotopes",
+   "def": "Atoms of the same element with the same number of protons but different numbers of neutrons."
+  },
+  "protium": {
+   "as": "প্ৰটিয়াম",
+   "en": "protium",
+   "def": "Ordinary hydrogen ¹H, with no neutron in the nucleus."
+  },
+  "deuterium": {
+   "as": "ডয়টেৰিয়াম",
+   "en": "deuterium",
+   "def": "²H or D, with one neutron in the nucleus (heavy hydrogen)."
+  },
+  "tritium": {
+   "as": "ট্ৰিটিয়াম",
+   "en": "tritium",
+   "def": "³H or T, with two neutrons; radioactive, half-life 12.33 years."
+  },
+  "radioactive": {
+   "as": "তেজস্ক্ৰিয়",
+   "en": "radioactive",
+   "def": "Having an unstable nucleus that breaks down by itself, giving out radiation or particles such as β⁻."
+  },
+  "water-gas": {
+   "as": "ৱাটাৰ গেছ বা জল গেছ",
+   "en": "water gas",
+   "def": "A mixture of CO and H₂ made by passing steam over hot carbon or a hydrocarbon."
+  },
+  "syngas": {
+   "as": "সাংশ্লেষিক গেছ বা ছিনগেছ",
+   "en": "synthesis gas (syngas)",
+   "def": "The CO + H₂ mixture used to synthesise methanol and hydrocarbons."
+  },
+  "coal-gasification": {
+   "as": "কয়লাৰ গেছীয়কৰণ",
+   "en": "coal gasification",
+   "def": "Making syngas by reacting coal with steam at high temperature."
+  },
+  "shift": {
+   "as": "ৱাটাৰ গেছ সৰণ বিক্ৰিয়া",
+   "en": "water-gas shift reaction",
+   "def": "CO + H₂O → CO₂ + H₂ (673 K, catalyst); turns the CO of syngas into extra H₂."
+  },
+  "electrolysis": {
+   "as": "বিদ্যুৎবিশ্লেষণ",
+   "en": "electrolysis",
+   "def": "Decomposing a solution or a melt by passing electricity through it."
+  },
+  "bde": {
+   "as": "বান্ধনি বিয়োজন এনথালপি",
+   "en": "bond dissociation enthalpy",
+   "def": "The energy needed to break one mole of a bond in the gas phase; 435.88 kJ mol⁻¹ for H–H."
+  },
+  "atomic-torch": {
+   "as": "পাৰমাণৱিক হাইড্ৰ'জেন টৰ্চ",
+   "en": "atomic hydrogen torch",
+   "def": "A flame in which H atoms made in an electric arc recombine on a metal surface, giving about 4000 K."
+  },
+  "hydrogenation": {
+   "as": "হাইড্ৰ'জেন যোগকৰণ",
+   "en": "hydrogenation",
+   "def": "Adding H₂ to an unsaturated compound with a catalyst (for example vegetable oil to vanaspati ghee)."
+  },
+  "hydroformylation": {
+   "as": "হাইড্ৰ'ফৰমিলেচন",
+   "en": "hydroformylation",
+   "def": "Making aldehydes from an olefin, CO and H₂."
+  },
+  "hydride": {
+   "as": "হাইড্ৰাইড",
+   "en": "hydride",
+   "def": "A binary compound of hydrogen with another element (EHₓ or EₘHₙ)."
+  },
+  "ionic-hydride": {
+   "as": "আয়নীয় বা লৱণসদৃশ হাইড্ৰাইড",
+   "en": "ionic or saline hydrides",
+   "def": "Hydrides of the strongly electropositive s-block metals, containing H⁻ (e.g. NaH)."
+  },
+  "covalent-hydride": {
+   "as": "সহযোজী বা আণৱিক হাইড্ৰাইড",
+   "en": "covalent or molecular hydrides",
+   "def": "Covalent hydrides of the p-block elements (CH₄, NH₃, H₂O, HF), usually volatile."
+  },
+  "e-deficient": {
+   "as": "ইলেকট্ৰন-ঘাটি হাইড্ৰাইড",
+   "en": "electron-deficient hydrides",
+   "def": "Hydrides with too few electrons for a normal Lewis structure (e.g. B₂H₆); Lewis acids."
+  },
+  "e-precise": {
+   "as": "ইলেকট্ৰন-সম্যক হাইড্ৰাইড",
+   "en": "electron-precise hydrides",
+   "def": "Hydrides with exactly the electrons a Lewis structure needs (e.g. CH₄); tetrahedral."
+  },
+  "e-rich": {
+   "as": "ইলেকট্ৰন-সমৃদ্ধ হাইড্ৰাইড",
+   "en": "electron-rich hydrides",
+   "def": "Hydrides whose central atom has lone pairs (NH₃, H₂O, HF); Lewis bases."
+  },
+  "lone-pair": {
+   "as": "একাকী যুগ্ম",
+   "en": "lone pair",
+   "def": "A pair of valence electrons not used in bonding."
+  },
+  "metallic-hydride": {
+   "as": "ধাতৱ বা লেটিছৰন্ধ্ৰীয় হাইড্ৰাইড",
+   "en": "metallic or interstitial hydrides",
+   "def": "Hydrides of d- and f-block metals; conducting and usually non-stoichiometric."
+  },
+  "non-stoich": {
+   "as": "অনাষ্টয়কিঅ'মিতীয়",
+   "en": "non-stoichiometric",
+   "def": "With a composition that is not a whole-number ratio (e.g. LaH₂.₈₇); the law of constant composition does not hold."
+  },
+  "h-storage": {
+   "as": "হাইড্ৰ'জেন সঞ্চয়",
+   "en": "hydrogen storage",
+   "def": "Using the ability of Pd, Pt or alloys to absorb large volumes of H₂."
+  },
+  "h-bond": {
+   "as": "হাইড্ৰ'জেন বান্ধনি",
+   "en": "hydrogen bond",
+   "def": "The weak attraction between an H atom bonded to N, O or F and an N, O or F atom of another molecule."
+  },
+  "dielectric": {
+   "as": "পৰাবৈদ্যুতিক ধ্ৰুৱক",
+   "en": "dielectric constant",
+   "def": "A measure of how much a medium weakens the attraction between charges; 78.39 for water."
+  },
+  "amphoteric": {
+   "as": "উভধৰ্মী",
+   "en": "amphoteric",
+   "def": "Able to behave both as an acid and as a base."
+  },
+  "self-ionisation": {
+   "as": "স্ব-আয়নীকৰণ",
+   "en": "self-ionisation (autoprotolysis)",
+   "def": "Proton transfer between two water molecules: H₂O + H₂O ⇌ H₃O⁺ + OH⁻."
+  },
+  "hydrolysis": {
+   "as": "জল অপঘটন",
+   "en": "hydrolysis",
+   "def": "The breaking up of a compound by reaction with water."
+  },
+  "hydrate": {
+   "as": "হাইড্ৰেট",
+   "en": "hydrate",
+   "def": "A salt whose crystals contain water molecules (e.g. CuSO₄·5H₂O)."
+  },
+  "hard-water": {
+   "as": "কঠিন পানী",
+   "en": "hard water",
+   "def": "Water containing soluble Ca and Mg salts; it does not lather with soap."
+  },
+  "soft-water": {
+   "as": "কোমল পানী",
+   "en": "soft water",
+   "def": "Water free of Ca and Mg salts; it lathers easily with soap."
+  },
+  "temp-hard": {
+   "as": "অস্থায়ী কঠিনতা",
+   "en": "temporary hardness",
+   "def": "Hardness due to Ca and Mg bicarbonates; removed by boiling."
+  },
+  "perm-hard": {
+   "as": "স্থায়ী কঠিনতা",
+   "en": "permanent hardness",
+   "def": "Hardness due to Ca and Mg chlorides and sulphates; not removed by boiling."
+  },
+  "clark": {
+   "as": "ক্লাৰ্কৰ পদ্ধতি",
+   "en": "Clark's method",
+   "def": "Removing temporary hardness with a calculated amount of lime water, Ca(OH)₂."
+  },
+  "calgon": {
+   "as": "কেলগন",
+   "en": "Calgon",
+   "def": "Sodium hexametaphosphate Na₆P₆O₁₈; holds Ca²⁺/Mg²⁺ in solution as a complex ion."
+  },
+  "zeolite": {
+   "as": "জিঅ'লাইট বা পাৰমুটিট",
+   "en": "zeolite or permutit",
+   "def": "Hydrated sodium aluminium silicate (NaZ); exchanges Ca²⁺/Mg²⁺ for Na⁺."
+  },
+  "ion-exchange": {
+   "as": "আয়ন বিনিময় ৰেজিন",
+   "en": "ion-exchange resin",
+   "def": "A large organic molecule with –SO₃H or –NH₃⁺OH⁻ groups that swaps ions in solution for H⁺ or OH⁻."
+  },
+  "h2o2": {
+   "as": "হাইড্ৰ'জেন পেৰক্সাইড",
+   "en": "hydrogen peroxide",
+   "def": "H₂O₂, which acts as both an oxidising and a reducing agent; a bleach."
+  },
+  "volume-strength": {
+   "as": "আয়তন তীব্ৰতা",
+   "en": "volume strength",
+   "def": "The number of litres of O₂ at STP given by 1 L of H₂O₂ solution."
+  },
+  "dihedral": {
+   "as": "ডাইহেড্ৰেল কোণ",
+   "en": "dihedral angle",
+   "def": "The angle between two planes; in H₂O₂, between the two O–O–H planes."
+  },
+  "stabiliser": {
+   "as": "সুস্থিৰকাৰক",
+   "en": "stabiliser",
+   "def": "A substance added to slow down decomposition (urea for H₂O₂)."
+  },
+  "heavy-water": {
+   "as": "গধুৰ পানী",
+   "en": "heavy water",
+   "def": "D₂O, water in which the hydrogen is deuterium."
+  },
+  "moderator": {
+   "as": "মন্থৰক",
+   "en": "moderator",
+   "def": "A substance that slows down neutrons in a nuclear reactor (e.g. D₂O)."
+  },
+  "h-economy": {
+   "as": "হাইড্ৰ'জেন মিতব্যয়িতা",
+   "en": "hydrogen economy",
+   "def": "The idea of transporting and storing energy in the form of liquid or gaseous hydrogen."
+  },
+  "fuel-cell": {
+   "as": "ইন্ধন কোষ",
+   "en": "fuel cell",
+   "def": "A cell that turns the energy of the H₂ + O₂ reaction directly into electricity."
+  }
+ },
+ "sections": [
+  {
+   "id": "position",
+   "title": "Position of hydrogen in the periodic table",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "The hydrogen atom is the simplest of all the natural elements: one proton and one electron. Free hydrogen exists as two atoms joined into an H₂ molecule, called [[dihydrogen]]. Hydrogen forms more compounds than any other element, and it is seen as a major energy source of the future."
+    },
+    {
+     "type": "p",
+     "text": "Hydrogen is the first element of the periodic table, with configuration **1s¹**. With one electron in its outer shell it matches the [[alkali-metal]] (ns¹). On the other hand it is just one electron short of the configuration of the noble gas helium (1s²), and in this it resembles the [[halogen]] (ns²np⁵)."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Property",
+      "Alkali metals",
+      "Hydrogen",
+      "Halogens"
+     ],
+     "rows": [
+      [
+       "Outer configuration",
+       "ns¹",
+       "1s¹",
+       "ns²np⁵"
+      ],
+      [
+       "Losing one electron",
+       "M⁺",
+       "H⁺",
+       "—"
+      ],
+      [
+       "Gaining one electron",
+       "—",
+       "H⁻",
+       "X⁻"
+      ],
+      [
+       "Ionisation enthalpy (kJ mol⁻¹)",
+       "Li: 520",
+       "1312",
+       "F: 1680"
+      ],
+      [
+       "Form of the element",
+       "metal",
+       "diatomic H₂",
+       "diatomic X₂"
+      ],
+      [
+       "Compounds",
+       "oxides, halides, sulphides",
+       "both kinds",
+       "many covalent compounds"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Like the alkali metals, hydrogen gives a unipositive ion H⁺ and forms oxides, halides and sulphides; like the halogens it gives a uninegative ion H⁻, forms a diatomic molecule and many covalent compounds. But its [[ie]] (1312 kJ mol⁻¹) is far higher than that of the alkali metals and close to the halogens; it has no metallic character, and it is much less reactive than the halogens."
+    },
+    {
+     "type": "p",
+     "text": "The biggest difference: when the H atom loses its electron only the bare nucleus (H⁺) is left, about 1.5 × 10⁻³ pm across. Ordinary atoms and ions are 50–200 pm, so H⁺ is extremely small; it never exists free and is always attached to some other atom or molecule. Because of this unique behaviour hydrogen is placed separately, in a special position, in the periodic table."
+    },
+    {
+     "type": "anim",
+     "name": "h-position",
+     "title": "Hydrogen: alkali metal or halogen?",
+     "caption": "Pick a comparison: the H box moves to group 1, group 17 or a place of its own, with the reasons below. The last view compares the ionisation enthalpies of Li, H and F."
+    },
+    {
+     "type": "note",
+     "kind": "remember",
+     "label": "Remember",
+     "text": "Hydrogen resembles both the alkali metals and the halogens, but differs from both. That is why its position is unique."
+    }
+   ]
+  },
+  {
+   "id": "dihydrogen",
+   "title": "Dihydrogen: occurrence and isotopes",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Occurrence.** Dihydrogen is the most abundant element in the universe (about 70% of its total mass) and the principal element of the solar system. The giant planets Jupiter and Saturn consist mostly of hydrogen. Being so light, however, it is scarce in the earth's atmosphere (about 0.15% by mass). In the combined form it makes up about 15.4% of the earth's crust and oceans. Plant and animal tissue, carbohydrates, proteins, hydrides and many other compounds contain hydrogen."
+    },
+    {
+     "type": "p",
+     "text": "**Isotopes.** Hydrogen has three [[isotope]]: [[protium]] (¹₁H), [[deuterium]] (²₁H or D) and [[tritium]] (³₁H or T). They differ only in the number of neutrons: protium has none in its nucleus, deuterium one and tritium two. In 1934 the American scientist Harold C. Urey separated deuterium by physical methods and received the Nobel Prize for it."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Property",
+      "Hydrogen",
+      "Deuterium",
+      "Tritium"
+     ],
+     "rows": [
+      [
+       "Relative abundance (%)",
+       "99.985",
+       "0.0156",
+       "10⁻¹⁵"
+      ],
+      [
+       "Relative atomic mass",
+       "1.008",
+       "2.014",
+       "3.016"
+      ],
+      [
+       "Melting point (K)",
+       "13.96",
+       "18.73",
+       "20.62"
+      ],
+      [
+       "Boiling point (K)",
+       "20.39",
+       "23.67",
+       "25.0"
+      ],
+      [
+       "Density (g L⁻¹)",
+       "0.09",
+       "0.18",
+       "0.27"
+      ],
+      [
+       "Enthalpy of fusion (kJ mol⁻¹)",
+       "0.117",
+       "0.197",
+       "–"
+      ],
+      [
+       "Enthalpy of vaporisation (kJ mol⁻¹)",
+       "0.904",
+       "1.226",
+       "–"
+      ],
+      [
+       "Bond dissociation enthalpy (kJ mol⁻¹, 298 K)",
+       "435.88",
+       "443.35",
+       "–"
+      ],
+      [
+       "Internuclear distance (pm)",
+       "74.14",
+       "74.14",
+       "–"
+      ],
+      [
+       "Ionisation enthalpy (kJ mol⁻¹)",
+       "1312",
+       "–",
+       "–"
+      ],
+      [
+       "Electron gain enthalpy (kJ mol⁻¹)",
+       "−73",
+       "–",
+       "–"
+      ],
+      [
+       "Covalent radius (pm)",
+       "37",
+       "–",
+       "–"
+      ],
+      [
+       "Ionic radius, H⁻ (pm)",
+       "208",
+       "–",
+       "–"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Protium is the main form of hydrogen in nature. Terrestrial hydrogen contains about 0.015% deuterium, and only about one tritium atom per 10¹⁸ protium atoms. Of the three, only tritium is [[radioactive]]: it emits low-energy β⁻ particles, with a half-life t₁/₂ = 12.33 years."
+    },
+    {
+     "type": "p",
+     "text": "The three isotopes have the same electronic configuration, so their chemistry is the same. They differ only in reaction rates, because their bond dissociation enthalpies differ. Their masses differ a lot, so their physical properties (melting point, boiling point, density) are different."
+    },
+    {
+     "type": "anim",
+     "name": "h-isotopes",
+     "title": "Protium, deuterium and tritium",
+     "caption": "Pick an isotope: count the protons (p) and neutrons (n) in the nucleus and read its values from Table 9.1. For tritium, drag the years slider to watch the radioactive decay (half-life 12.33 years)."
+    },
+    {
+     "type": "note",
+     "kind": "warn",
+     "label": "Careful",
+     "text": "The properties in the table (melting point, boiling point, bond dissociation enthalpy …) are those of the molecules H₂, D₂ and T₂; ionisation enthalpy, electron gain enthalpy and the radii belong to the H atom."
+    }
+   ]
+  },
+  {
+   "id": "preparation",
+   "title": "Preparation of dihydrogen",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "There are several ways to make dihydrogen from metals and metal hydrides. **In the laboratory** it is usually made by reacting granulated zinc with dilute hydrochloric acid. It can also be made by reacting zinc with aqueous alkali (NaOH); sodium zincate is then formed."
+    },
+    {
+     "type": "formula",
+     "label": "Laboratory preparation",
+     "text": "Zn + 2HCl → ZnCl₂ + H₂   (Zn + 2H⁺ → Zn²⁺ + H₂)\nZn + 2NaOH → Na₂ZnO₂ + H₂"
+    },
+    {
+     "type": "anim",
+     "name": "h2-lab",
+     "title": "H₂ from zinc and acid or alkali",
+     "caption": "Choose the reagent and the mass of zinc, then press 'Add zinc'. The H₂ is collected over water, and the volume at STP is worked out (65.38 g Zn → 22.4 L H₂)."
+    },
+    {
+     "type": "p",
+     "text": "**Commercial production.** Industry commonly uses the following methods:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "[[electrolysis]] of acidified (or alkaline) water using platinum electrodes sets H₂ free.",
+      "Electrolysing warm aqueous barium hydroxide between nickel electrodes gives very pure (> 99.95%) dihydrogen.",
+      "H₂ is obtained as a by-product when brine (saturated sodium chloride solution) is electrolysed to make chlorine and sodium hydroxide.",
+      "H₂ is produced by reacting steam with hydrocarbons or coke at high temperature in the presence of a catalyst."
+     ],
+     "ordered": true
+    },
+    {
+     "type": "formula",
+     "label": "Electrolysis",
+     "text": "2H₂O(l) → 2H₂(g) + O₂(g)\nAnode: 2Cl⁻(aq) → Cl₂(g) + 2e⁻\nCathode: 2H₂O(l) + 2e⁻ → H₂(g) + 2OH⁻(aq)\nOverall: 2Na⁺ + 2Cl⁻ + 2H₂O → Cl₂ + H₂ + 2Na⁺ + 2OH⁻"
+    },
+    {
+     "type": "formula",
+     "label": "Steam with hydrocarbons / coal",
+     "text": "CₙH₂ₙ₊₂ + nH₂O → nCO + (2n+1)H₂   (1270 K, Ni)\nCH₄(g) + H₂O(g) → CO(g) + 3H₂(g)   (1270 K, Ni)\nC(s) + H₂O(g) → CO(g) + H₂(g)   (1270 K)"
+    },
+    {
+     "type": "p",
+     "text": "The mixture of CO and H₂ is called [[water-gas]]. Methanol and many hydrocarbons are synthesised from it, so it is also called [[syngas]]. Nowadays syngas is also made from sewage, garbage, sawdust, scrap wood, newspapers and so on. Making syngas from coal is called [[coal-gasification]]."
+    },
+    {
+     "type": "p",
+     "text": "Reacting the carbon monoxide of syngas with steam in the presence of an iron chromate catalyst gives still more H₂. This is the [[shift]]. The CO₂ formed is removed by scrubbing with sodium arsenite solution. Today about 77% of industrial dihydrogen comes from petrochemicals, 18% from coal, 4% from electrolysis of aqueous solutions and 1% from other sources."
+    },
+    {
+     "type": "formula",
+     "label": "Water-gas shift reaction",
+     "text": "CO(g) + H₂O(g) → CO₂(g) + H₂(g)   (673 K, catalyst)"
+    },
+    {
+     "type": "anim",
+     "name": "h2-industrial",
+     "title": "Making H₂ in industry",
+     "caption": "Choose a process and the moles fed; for steam–methane and coal, press 'Shift the CO' to see how much more H₂ the water-gas shift gives. The pie chart on the right shows the share of each source of H₂."
+    },
+    {
+     "type": "note",
+     "kind": "exam",
+     "label": "Exam tip",
+     "text": "Question: how can the yield of H₂ from coal gasification be increased? Answer: react the CO of the syngas with steam at 673 K over an iron chromate catalyst (the water-gas shift reaction) and remove the CO₂."
+    }
+   ]
+  },
+  {
+   "id": "properties",
+   "title": "Properties and uses of dihydrogen",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Physical properties.** Dihydrogen is a colourless, odourless, tasteless, combustible gas. It is lighter than air and insoluble in water. Its physical properties, and those of deuterium, are in the table above."
+    },
+    {
+     "type": "p",
+     "text": "**Chemical properties.** The chemistry of dihydrogen is governed largely by its [[bde]]. Among single bonds between two atoms of the same element, the H–H bond has the highest dissociation enthalpy (435.88 kJ mol⁻¹). At 2000 K only 0.081% of H₂ splits into atoms; at 5000 K this rises to 95.5%. So dihydrogen is fairly unreactive at ordinary temperatures. Atomic hydrogen is produced at high temperature, in an electric arc or under ultraviolet light."
+    },
+    {
+     "type": "p",
+     "text": "Hydrogen's outer shell (1s¹) is incomplete, so it combines with almost all elements. It can do so in three ways:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "by losing its only electron to form H⁺;",
+      "by gaining an electron to form H⁻;",
+      "by sharing electrons to form a single covalent bond."
+     ],
+     "ordered": true
+    },
+    {
+     "type": "anim",
+     "name": "h2-dissociate",
+     "title": "H₂ ⇌ 2H with temperature",
+     "caption": "Raise the temperature: the blue pairs are H₂ molecules and the orange dots are free H atoms. At 2000 K almost no molecule splits; at 5000 K nearly all do."
+    },
+    {
+     "type": "formula",
+     "label": "With halogens, oxygen and nitrogen",
+     "text": "H₂(g) + X₂(g) → 2HX(g)   (X = F, Cl, Br, I)\n2H₂(g) + O₂(g) → 2H₂O(l)   ΔH = −285.9 kJ (per mol H₂O)\n3H₂(g) + N₂(g) → 2NH₃(g)   (673 K, 200 atm, Fe)   ΔH = −92.6 kJ mol⁻¹"
+    },
+    {
+     "type": "p",
+     "text": "The reaction with fluorine happens even in the dark, but the reaction with iodine needs a catalyst. The reaction with oxygen is highly exothermic. The reaction with nitrogen is used to make ammonia by the Haber process. At high temperature hydrogen reacts with many metals to give metal hydrides, and it reduces the ions and oxides of metals less active than iron to the metal."
+    },
+    {
+     "type": "formula",
+     "label": "With metals, metal ions and oxides",
+     "text": "H₂(g) + 2M(g) → 2MH(s)   (M = alkali metal)\nH₂(g) + Pd²⁺(aq) → Pd(s) + 2H⁺(aq)\nyH₂(g) + MₓOᵧ(s) → xM(s) + yH₂O(l)"
+    },
+    {
+     "type": "p",
+     "text": "**With organic compounds.** In the presence of catalysts, hydrogen adds to organic compounds to give commercially useful products. [[hydrogenation]] of vegetable oils over a nickel catalyst gives edible fats (margarine, vanaspati ghee). [[hydroformylation]] of olefins gives aldehydes, which are reduced further to alcohols."
+    },
+    {
+     "type": "formula",
+     "label": "Hydroformylation",
+     "text": "H₂ + CO + RCH=CH₂ → RCH₂CH₂CHO\nH₂ + RCH₂CH₂CHO → RCH₂CH₂CH₂OH"
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 9.1",
+     "text": "Describe the reactions of dihydrogen with (i) chlorine, (ii) sodium and (iii) copper(II) oxide.\n**Solution:** (i) H₂ reduces Cl₂ to Cl⁻ and is itself oxidised; the product is the covalent molecule HCl, in which H and Cl share an electron pair. (ii) Sodium reduces H₂: an electron moves from Na to H, giving the ionic compound Na⁺H⁻ (NaH). (iii) H₂ reduces CuO to copper (oxidation number zero) and is itself oxidised to the covalent molecule H₂O."
+    },
+    {
+     "type": "p",
+     "text": "**Uses of dihydrogen:**"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Most H₂ goes into ammonia synthesis; the ammonia is used to make nitric acid and nitrogenous fertilisers.",
+      "Making vanaspati ghee by hydrogenating polyunsaturated vegetable oils such as soyabean and cotton-seed oil.",
+      "Making organic chemicals, especially methanol: CO(g) + 2H₂(g) → CH₃OH(l) (cobalt catalyst).",
+      "Making metal hydrides and chemicals such as hydrogen chloride.",
+      "Reducing heavy-metal oxides to the metals in metallurgy.",
+      "Atomic hydrogen and oxy-hydrogen torches are used to cut and weld metals; an [[atomic-torch]] reaches about 4000 K.",
+      "As a rocket fuel in space research.",
+      "Generating electricity in [[fuel-cell]]s; it causes no pollution and releases more energy per unit mass than other fuels."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hydrides",
+   "title": "Hydrides",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Under suitable conditions hydrogen combines with almost every element except the noble gases to form binary compounds called [[hydride]]s. Writing the element as E, a hydride is EHₓ (e.g. MgH₂) or EₘHₙ (e.g. B₂H₆). There are three classes: (i) ionic or saline, (ii) covalent or molecular and (iii) metallic or non-stoichiometric."
+    },
+    {
+     "type": "p",
+     "text": "**Ionic hydrides.** The hydrides of the strongly electropositive s-block elements (groups 1 and 2) are [[ionic-hydride]]. However, light hydrides such as LiH, BeH₂ and MgH₂ have considerable covalent character; BeH₂ and MgH₂ are polymeric. Ionic hydrides are crystalline, non-volatile and do not conduct in the solid state; they conduct when molten, and on electrolysis H₂ is set free at the anode, which proves that the H⁻ ion is present."
+    },
+    {
+     "type": "formula",
+     "label": "Reactions of ionic hydrides",
+     "text": "2H⁻ (melt) → H₂(g) + 2e⁻   (at the anode)\nNaH(s) + H₂O(aq) → NaOH(aq) + H₂(g)\n8LiH + Al₂Cl₆ → 2LiAlH₄ + 6LiCl\n2LiH + B₂H₆ → 2LiBH₄"
+    },
+    {
+     "type": "p",
+     "text": "Saline hydrides react violently with water, giving H₂. Lithium hydride does not react with O₂ or Cl₂ at ordinary temperatures, so it is used to synthesise other useful hydrides such as LiAlH₄ and LiBH₄."
+    },
+    {
+     "type": "p",
+     "text": "**Covalent hydrides.** Hydrogen forms [[covalent-hydride]] with most p-block elements; CH₄, NH₃, H₂O and HF are common examples. They are usually volatile. They are divided into three groups by the number of electrons and bonds in their Lewis structures:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Class",
+      "Group",
+      "Examples",
+      "Feature"
+     ],
+     "rows": [
+      [
+       "[[e-deficient]]",
+       "13",
+       "B₂H₆",
+       "fewer electrons than needed; Lewis acid (accepts electrons)"
+      ],
+      [
+       "[[e-precise]]",
+       "14",
+       "CH₄, SiH₄, GeH₄",
+       "exactly the electrons needed; tetrahedral shape"
+      ],
+      [
+       "[[e-rich]]",
+       "15–17",
+       "NH₃, H₂O, HF",
+       "extra electrons as lone pairs; Lewis base"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Electron-rich hydrides carry [[lone-pair]]s: one on NH₃, two on H₂O and three on HF. N, O and F are highly electronegative, so these hydrides form [[h-bond]]s between their molecules, which therefore associate."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 9.2",
+     "text": "Why would the hydrides of N, O and F be expected to boil lower than the hydrides of the next members of their groups? What actually happens?\n**Solution:** On molecular mass alone, NH₃, H₂O and HF should boil lower than PH₃, H₂S and HCl. But N, O and F are highly electronegative, so their hydrides are strongly hydrogen-bonded; the attraction between the molecules is larger and the boiling points rise."
+    },
+    {
+     "type": "p",
+     "text": "**Metallic hydrides.** Many d- and f-block elements form [[metallic-hydride]]; the metals of groups 7, 8 and 9 do not, and in group 6 only chromium forms one (CrH). These hydrides conduct heat and electricity, though less than the parent metals. Ionic and covalent hydrides are stoichiometric, but metallic hydrides are usually [[non-stoich]] and deficient in hydrogen: LaH₂.₈₇, YbH₂.₅₅, TiH₁.₅–₁.₈, ZrH₁.₃–₁.₇₅, VH₀.₅₆, NiH₀.₆–₀.₇, PdH₀.₆–₀.₈. The law of constant composition does not hold for them."
+    },
+    {
+     "type": "p",
+     "text": "It was once thought that hydrogen sits in the holes of the metal lattice, distorting it slightly without changing its type, so these were called interstitial hydrides. Later studies showed that, except for the hydrides of Ni, Pd, Ce and Ac, the lattice of the hydride differs from that of the parent metal. Some metals such as Pd and Pt can absorb very large volumes of hydrogen; this property is used in catalytic hydrogenation and offers a route to [[h-storage]]."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 9.3",
+     "text": "Phosphorus has the outer configuration 3s² 3p³ and forms PCl₅. Why then is there no PH₅?\n**Solution:** Phosphorus shows the +3 and +5 oxidation states. But the atomisation enthalpy of dihydrogen (Δ_{a}H) is high and the electron gain enthalpy of hydrogen (Δ_{eg}H) is not favourable enough, so hydrogen cannot bring phosphorus to the +5 state. Hence PH₅ does not form, although the more electronegative Cl gives PCl₅."
+    },
+    {
+     "type": "anim",
+     "name": "hydride-sort",
+     "title": "Sort the hydrides",
+     "caption": "Press a button to choose the class of each hydride; the block of the periodic table the element comes from is highlighted. Press 'Next' for another compound."
+    }
+   ]
+  },
+  {
+   "id": "water",
+   "title": "Water",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Water makes up most of the body of every living thing: about 65% of the human body and up to about 95% of some plants. It is essential to life and a very important solvent. The earth's water is not evenly distributed:"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Source",
+      "% of the total"
+     ],
+     "rows": [
+      [
+       "Oceans",
+       "97.33"
+      ],
+      [
+       "Saline lakes and inland seas",
+       "0.008"
+      ],
+      [
+       "Polar ice and glaciers",
+       "2.04"
+      ],
+      [
+       "Ground water",
+       "0.61"
+      ],
+      [
+       "Lakes",
+       "0.009"
+      ],
+      [
+       "Soil moisture",
+       "0.005"
+      ],
+      [
+       "Atmospheric water vapour",
+       "0.001"
+      ],
+      [
+       "Rivers",
+       "0.0001"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Physical properties.** Water is a colourless, tasteless liquid. In the condensed states (liquid and solid) its molecules are joined by [[h-bond]]s, which give water some unusual properties: compared with H₂S and H₂Se it has a higher freezing point, boiling point, enthalpy of vaporisation and enthalpy of fusion. It also has a higher specific heat, thermal conductivity, surface tension, dipole moment and [[dielectric]] than most other liquids. These properties are why water plays such a big role in the biosphere."
+    },
+    {
+     "type": "p",
+     "text": "Its high enthalpy of vaporisation and heat capacity let water moderate the climate and body temperature. It is an excellent solvent for carrying the ions and molecules needed in metabolism. Because it forms hydrogen bonds with polar molecules, even covalent compounds such as alcohols and carbohydrates dissolve readily in water."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Property",
+      "H₂O",
+      "D₂O"
+     ],
+     "rows": [
+      [
+       "Molar mass (g mol⁻¹)",
+       "18.0151",
+       "20.0276"
+      ],
+      [
+       "Melting point (K)",
+       "273.0",
+       "276.8"
+      ],
+      [
+       "Boiling point (K)",
+       "373.0",
+       "374.4"
+      ],
+      [
+       "Enthalpy of formation (kJ mol⁻¹)",
+       "−285.9",
+       "−294.6"
+      ],
+      [
+       "Enthalpy of vaporisation (kJ mol⁻¹)",
+       "40.66",
+       "41.61"
+      ],
+      [
+       "Enthalpy of fusion (kJ mol⁻¹)",
+       "6.01",
+       "–"
+      ],
+      [
+       "Temperature of maximum density (K)",
+       "276.98",
+       "284.2"
+      ],
+      [
+       "Density, 298 K (g cm⁻³)",
+       "1.0000",
+       "1.1059"
+      ],
+      [
+       "Viscosity (centipoise)",
+       "0.8903",
+       "1.107"
+      ],
+      [
+       "Dielectric constant",
+       "78.39",
+       "78.06"
+      ],
+      [
+       "Electrical conductivity, 293 K (ohm⁻¹ cm⁻¹)",
+       "5.7 × 10⁻⁸",
+       "–"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Structure of water.** In the gas phase the water molecule is bent: the H–O–H bond angle is 104.5° and the O–H bond length 95.7 pm. Oxygen is more electronegative, so the molecule is highly polar (2δ⁻ on O, δ⁺ on each H). In the liquid the molecules are linked by hydrogen bonds."
+    },
+    {
+     "type": "p",
+     "text": "**Structure of ice.** Ice is the crystalline form of water. At atmospheric pressure ice crystallises in the hexagonal form, but at very low temperatures it becomes cubic. X-ray studies show that each oxygen atom is surrounded tetrahedrally by four other oxygen atoms, 276 pm away. Hydrogen bonding arranges the molecules so that large holes are left between them; molecules of a suitable size can fit into these holes."
+    },
+    {
+     "type": "p",
+     "text": "Because of this open structure ice is less dense than water and floats on it. In winter the layer of ice on a lake acts as thermal insulation and helps the life in the water below to survive."
+    },
+    {
+     "type": "anim",
+     "name": "water-ice",
+     "title": "A water molecule, liquid water and ice",
+     "caption": "Choose a view: the angle and bond length of one molecule; liquid water with hydrogen bonds (- - -) constantly breaking and re-forming; and the open network of ice (a 2-D sketch)."
+    },
+    {
+     "type": "p",
+     "text": "**Chemical properties.** Water reacts with a large number of substances. (1) **Amphoteric nature:** water is [[amphoteric]]: it acts as an acid towards NH₃ and as a base towards H₂S. Water also undergoes [[self-ionisation]]. (2) **Redox reactions:** strongly electropositive metals readily reduce water to H₂; in photosynthesis water is oxidised to O₂; fluorine also oxidises water."
+    },
+    {
+     "type": "formula",
+     "label": "Amphoteric and redox reactions",
+     "text": "H₂O(l) + NH₃(aq) ⇌ OH⁻(aq) + NH₄⁺(aq)\nH₂O(l) + H₂S(aq) ⇌ H₃O⁺(aq) + HS⁻(aq)\nH₂O(l) + H₂O(l) ⇌ H₃O⁺(aq) + OH⁻(aq)\n2H₂O(l) + 2Na(s) → 2NaOH(aq) + H₂(g)\n6CO₂(g) + 12H₂O(l) → C₆H₁₂O₆(aq) + 6H₂O(l) + 6O₂(g)\n2F₂(g) + 2H₂O(l) → 4H⁺(aq) + 4F⁻(aq) + O₂(g)"
+    },
+    {
+     "type": "p",
+     "text": "(3) **Hydrolysis:** water has a high dielectric constant, so it hydrates ions strongly and dissolves many ionic compounds. Some covalent and ionic compounds undergo [[hydrolysis]] in water. (4) **Hydrate formation:** many salts crystallise from water as [[hydrate]]s. The water may be of three kinds: coordinated water, e.g. [Cr(H₂O)₆]³⁺ 3Cl⁻; interstitial water, e.g. BaCl₂·2H₂O; and hydrogen-bonded water, e.g. [Cu(H₂O)₄]²⁺ SO₄²⁻·H₂O in CuSO₄·5H₂O."
+    },
+    {
+     "type": "formula",
+     "label": "Hydrolysis",
+     "text": "P₄O₁₀(s) + 6H₂O(l) → 4H₃PO₄(aq)\nSiCl₄(l) + 2H₂O(l) → SiO₂(s) + 4HCl(aq)\nN³⁻(s) + 3H₂O(l) → NH₃(g) + 3OH⁻(aq)"
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 9.4",
+     "text": "How many water molecules in CuSO₄·5H₂O are held by hydrogen bonds?\n**Solution:** Only one. Four water molecules are bonded to the copper ion as ligands, [Cu(H₂O)₄]²⁺. The fifth lies outside the coordination sphere and is held by hydrogen bonds."
+    }
+   ]
+  },
+  {
+   "id": "hardness",
+   "title": "Hard and soft water",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Rain water is almost pure (it may contain some dissolved gases from the atmosphere). As it flows over the earth, water, being a good solvent, dissolves some salts. Water containing dissolved bicarbonates (hydrogencarbonates), chlorides and sulphates of calcium and magnesium is called [[hard-water]]; it does not lather with soap. Water free of these mineral salts is [[soft-water]]; it lathers easily."
+    },
+    {
+     "type": "p",
+     "text": "In hard water soap gives scum, a precipitate, instead of lather: calcium or magnesium stearate is precipitated from sodium stearate soap (C₁₇H₃₅COONa). So hard water is unsuitable for laundry. It is also harmful in boilers, because on boiling the salts deposit as scale on the bottom of the boiler, lowering its efficiency."
+    },
+    {
+     "type": "formula",
+     "label": "Soap and hard water",
+     "text": "2C₁₇H₃₅COONa(aq) + M²⁺(aq) → (C₁₇H₃₅COO)₂M↓ + 2Na⁺(aq)   (M = Ca, Mg)"
+    },
+    {
+     "type": "p",
+     "text": "Hardness of water is of two kinds: [[temp-hard]] and [[perm-hard]]."
+    },
+    {
+     "type": "p",
+     "text": "**Temporary hardness** is due to the bicarbonates of calcium and magnesium. It is removed by: (i) **Boiling:** dissolved Mg(HCO₃)₂ is precipitated as insoluble Mg(OH)₂ and Ca(HCO₃)₂ as insoluble CaCO₃. Mg(OH)₂ has a lower solubility product than MgCO₃, so it is Mg(OH)₂ that precipitates. Filtering off the precipitate leaves soft water. (ii) **[[clark]]:** a calculated amount of lime water, Ca(OH)₂, is added; calcium carbonate and magnesium hydroxide precipitate and are filtered off."
+    },
+    {
+     "type": "formula",
+     "label": "Removing temporary hardness",
+     "text": "Boiling: Mg(HCO₃)₂ → Mg(OH)₂↓ + 2CO₂↑\nBoiling: Ca(HCO₃)₂ → CaCO₃↓ + H₂O + CO₂↑\nClark: Ca(HCO₃)₂ + Ca(OH)₂ → 2CaCO₃↓ + 2H₂O\nClark: Mg(HCO₃)₂ + 2Ca(OH)₂ → 2CaCO₃↓ + Mg(OH)₂↓ + 2H₂O"
+    },
+    {
+     "type": "p",
+     "text": "**Permanent hardness** is due to the soluble chlorides and sulphates of magnesium and calcium; boiling does not remove it. It is removed by:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Washing soda (sodium carbonate):** precipitates the soluble chlorides and sulphates as insoluble carbonates.",
+      "**[[calgon]] method:** adding sodium hexametaphosphate (Na₆P₆O₁₈, sold as Calgon) ties up Mg²⁺ and Ca²⁺ in a complex anion that stays in solution.",
+      "**Ion exchange (zeolite / permutit):** hydrated sodium aluminium silicate ([[zeolite]], NaAlSiO₄, written NaZ) replaces Ca²⁺ and Mg²⁺ with Na⁺. When its Na⁺ is used up, the zeolite is regenerated by washing with NaCl solution.",
+      "**Synthetic resins:** more efficient than zeolite. A cation-exchange [[ion-exchange]] carries –SO₃H groups. In its RSO₃Na form it takes up Ca²⁺/Mg²⁺ and releases Na⁺. Passing water through a cation resin in the H⁺ form and then an anion resin in the OH⁻ form removes all ions, giving demineralised (de-ionised) water. The resins are regenerated with dilute acid and alkali."
+     ],
+     "ordered": true
+    },
+    {
+     "type": "formula",
+     "label": "Removing permanent hardness",
+     "text": "MCl₂ + Na₂CO₃ → MCO₃↓ + 2NaCl   (M = Mg, Ca)\nMSO₄ + Na₂CO₃ → MCO₃↓ + Na₂SO₄\nNa₆P₆O₁₈ → 2Na⁺ + Na₄P₆O₁₈²⁻\nM²⁺ + Na₄P₆O₁₈²⁻ → [Na₂MP₆O₁₈]²⁻ + 2Na⁺\n2NaZ(s) + M²⁺(aq) → MZ₂(s) + 2Na⁺(aq)\nMZ₂(s) + 2NaCl(aq) → 2NaZ(s) + MCl₂(aq)"
+    },
+    {
+     "type": "formula",
+     "label": "Ion-exchange resins",
+     "text": "2RSO₃Na(s) + M²⁺(aq) → (RSO₃)₂M(s) + 2Na⁺(aq)\n2RH(s) + M²⁺(aq) ⇌ MR₂(s) + 2H⁺(aq)\nRNH₂(s) + H₂O(l) ⇌ RNH₃⁺OH⁻(s)\nRNH₃⁺OH⁻(s) + X⁻(aq) ⇌ RNH₃⁺X⁻(s) + OH⁻(aq)\nH⁺(aq) + OH⁻(aq) → H₂O(l)"
+    },
+    {
+     "type": "anim",
+     "name": "hard-water",
+     "title": "Soften hard water",
+     "caption": "Choose a sample and apply the treatments. Boiling or lime water removes only bicarbonate hardness; washing soda, Calgon, zeolite and resins also remove permanent hardness. Press 'Soap test' each time to see lather or scum."
+    },
+    {
+     "type": "note",
+     "kind": "remember",
+     "label": "Remember",
+     "text": "Temporary hardness = bicarbonates (boiling, Clark's method). Permanent hardness = chlorides and sulphates (washing soda, Calgon, zeolite, resins). Calgon gives no precipitate; it locks Ca²⁺/Mg²⁺ up in solution."
+    }
+   ]
+  },
+  {
+   "id": "peroxide",
+   "title": "Hydrogen peroxide",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "[[h2o2]] (H₂O₂) is a very important chemical for controlling pollution from domestic and industrial waste."
+    },
+    {
+     "type": "p",
+     "text": "**Preparation.** (i) Adding dilute H₂SO₄ to barium peroxide precipitates BaSO₄ and leaves H₂O₂ in solution; the precipitate is filtered off and excess water removed by evaporation under reduced pressure. (ii) Electrolytic oxidation of an acidified sulphate solution at high current density gives peroxodisulphate, which on hydrolysis gives H₂O₂. This route is also used in the laboratory to make D₂O₂. (iii) In industry H₂O₂ is made by the auto-oxidation of 2-alkylanthraquinols."
+    },
+    {
+     "type": "formula",
+     "label": "Preparation",
+     "text": "BaO₂·8H₂O(s) + H₂SO₄(aq) → BaSO₄(s) + H₂O₂(aq) + 8H₂O(l)\n2HSO₄⁻(aq) → HO₃SOOSO₃H(aq)   (electrolysis)\nHO₃SOOSO₃H + 2H₂O → 2HSO₄⁻(aq) + 2H⁺(aq) + H₂O₂(aq)   (hydrolysis)\nK₂S₂O₈(s) + 2D₂O(l) → 2KDSO₄(aq) + D₂O₂(l)\n2-ethylanthraquinol ⇌ H₂O₂ + oxidised product   (O₂ air / H₂, Pd)"
+    },
+    {
+     "type": "p",
+     "text": "The last method gives about 1% H₂O₂. It is extracted with water and concentrated to about 30% (by mass) by distillation under reduced pressure; careful further distillation at low pressure raises it to about 85%. Freezing out the remaining water gives pure H₂O₂."
+    },
+    {
+     "type": "p",
+     "text": "**Physical properties.** Pure H₂O₂ is an almost colourless (very pale blue) liquid. It mixes with water in all proportions and forms the hydrate H₂O₂·H₂O (melting point 221 K). A 30% solution is sold as '100 volume' hydrogen peroxide: 1 mL of it gives 100 mL of oxygen at STP. '10 volume' solution, containing about 3% H₂O₂, is also sold. This number is called the [[volume-strength]]."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Property",
+      "Value"
+     ],
+     "rows": [
+      [
+       "Melting point (K)",
+       "272.4"
+      ],
+      [
+       "Boiling point (K)",
+       "423.0"
+      ],
+      [
+       "Vapour pressure, 298 K (mm Hg)",
+       "1.9"
+      ],
+      [
+       "Density, solid, 268.5 K (g cm⁻³)",
+       "1.64"
+      ],
+      [
+       "Density, liquid, 298 K (g cm⁻³)",
+       "1.44"
+      ],
+      [
+       "Viscosity, 290 K (centipoise)",
+       "1.25"
+      ],
+      [
+       "Dielectric constant, 298 K",
+       "70.7"
+      ],
+      [
+       "Electrical conductivity, 298 K (Ω⁻¹ cm⁻¹)",
+       "5.1 × 10⁻⁸"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 9.5",
+     "text": "Calculate the strength (g L⁻¹) of '10 volume' hydrogen peroxide solution.\n**Solution:** '10 volume' means 1 L of solution gives 10 L of O₂ at STP. From 2H₂O₂(l) → 2H₂O(l) + O₂(g), 2 × 34 g = 68 g of H₂O₂ gives 22.4 L of O₂ at STP. So 10 L of O₂ needs 68 × 10 / 22.4 = 30.36 g of H₂O₂. The strength of 10 volume H₂O₂ is **30.36 g L⁻¹** (about 3%)."
+    },
+    {
+     "type": "anim",
+     "name": "vol-strength",
+     "title": "Volume-strength calculator",
+     "caption": "Change the volume strength with the slider: the boxes show how many litres of O₂ at STP 1 L of solution gives, and the strength in g L⁻¹, the molarity and the percentage are worked out."
+    },
+    {
+     "type": "p",
+     "text": "**Structure.** Hydrogen peroxide is non-planar, like an open book: the O–O bond is the spine and the two O–H bonds lie on the two pages. The angle between the pages is the [[dihedral]]. In the gas phase: O–O 147.5 pm, O–H 95.0 pm, O–O–H angle 94.8°, dihedral angle 111.5°. In the solid (110 K): O–O 145.8 pm, O–H 98.8 pm, O–O–H angle 101.9°, dihedral angle 90.2°."
+    },
+    {
+     "type": "anim",
+     "name": "h2o2-structure",
+     "title": "The open-book structure of H₂O₂",
+     "caption": "The molecule turns by itself; use the 'Turn' slider to rotate it and look at the dihedral angle between the two 'pages'. Compare the gas-phase and solid-state dimensions."
+    },
+    {
+     "type": "p",
+     "text": "**Chemical properties.** Hydrogen peroxide acts as both an oxidising and a reducing agent, in both acidic and basic media. Oxygen in H₂O₂ has oxidation number −1; as an oxidant it goes to −2 (H₂O or OH⁻) and as a reductant to 0 (O₂)."
+    },
+    {
+     "type": "formula",
+     "label": "H₂O₂ as oxidant and reductant",
+     "text": "Acid, oxidising: 2Fe²⁺ + 2H⁺ + H₂O₂ → 2Fe³⁺ + 2H₂O\nPbS(s) + 4H₂O₂(aq) → PbSO₄(s) + 4H₂O(l)\nAcid, reducing: 2MnO₄⁻ + 6H⁺ + 5H₂O₂ → 2Mn²⁺ + 8H₂O + 5O₂\nHOCl + H₂O₂ → H₃O⁺ + Cl⁻ + O₂\nBase, oxidising: 2Fe²⁺ + H₂O₂ → 2Fe³⁺ + 2OH⁻\nMn²⁺ + H₂O₂ → Mn⁴⁺ + 2OH⁻\nBase, reducing: I₂ + H₂O₂ + 2OH⁻ → 2I⁻ + 2H₂O + O₂\n2MnO₄⁻ + 3H₂O₂ → 2MnO₂ + 3O₂ + 2H₂O + 2OH⁻"
+    },
+    {
+     "type": "anim",
+     "name": "h2o2-redox",
+     "title": "H₂O₂: oxidant or reductant?",
+     "caption": "Pick a reaction: if oxygen goes from −1 to −2 (red arrow) H₂O₂ is the oxidant; if it goes to 0 (blue arrow) it is the reductant. In decomposition both happen together."
+    },
+    {
+     "type": "p",
+     "text": "**Storage.** H₂O₂ decomposes slowly in light: 2H₂O₂(l) → 2H₂O(l) + O₂(g). Metal surfaces or traces of alkali (present in glass) speed this up. So it is kept in wax-lined glass or plastic vessels in the dark, with urea added as a [[stabiliser]]. It must also be kept away from dust, which can make the decomposition explosive."
+    },
+    {
+     "type": "p",
+     "text": "**Uses:**"
+    },
+    {
+     "type": "list",
+     "items": [
+      "At home, for bleaching hair and as a mild disinfectant; as an antiseptic it is sold as 'perhydrol'.",
+      "To make sodium perborate and sodium percarbonate, used in high-quality detergents.",
+      "In the synthesis of hydroquinone, tartaric acid, some food products and drugs such as cephalosporin.",
+      "As a bleach in the textile, paper-pulp, leather, oil and fat industries.",
+      "In green chemistry: controlling pollution by domestic and industrial effluents, oxidising cyanides and restoring aerobic conditions to sewage wastes."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "heavy-water",
+   "title": "Heavy water, D₂O",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "[[heavy-water]] is widely used as a [[moderator]] in nuclear reactors and in exchange reactions for studying reaction mechanisms. It is made by exhaustive (repeated) electrolysis of water, and is also obtained as a by-product in some fertiliser industries. Its physical properties are in the H₂O–D₂O table above: D₂O has a higher melting point, boiling point, density and viscosity than H₂O."
+    },
+    {
+     "type": "p",
+     "text": "Heavy water is used to make other deuterium compounds:"
+    },
+    {
+     "type": "formula",
+     "label": "Deuterium compounds from D₂O",
+     "text": "CaC₂ + 2D₂O → C₂D₂ + Ca(OD)₂\nSO₃ + D₂O → D₂SO₄\nAl₄C₃ + 12D₂O → 3CD₄ + 4Al(OD)₃"
+    },
+    {
+     "type": "note",
+     "kind": "try",
+     "label": "Try it yourself",
+     "text": "Compare the properties of H₂O and D₂O in the table above and decide: can D₂O be used as drinking water? (Hint: because its properties differ, biochemical reactions run at different rates in D₂O.)"
+    }
+   ]
+  },
+  {
+   "id": "fuel",
+   "title": "Dihydrogen as a fuel",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Dihydrogen releases a large amount of heat when it burns. The table compares the energy released by burning dihydrogen, LPG, methane and octane, per mole, per gram and per litre."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Energy released on combustion (kJ)",
+      "H₂ (gas)",
+      "H₂ (liquid)",
+      "LPG",
+      "CH₄ gas",
+      "Octane (liquid)"
+     ],
+     "rows": [
+      [
+       "Per mole",
+       "286",
+       "285",
+       "2220",
+       "880",
+       "5511"
+      ],
+      [
+       "Per gram",
+       "143",
+       "142",
+       "53",
+       "53",
+       "47"
+      ],
+      [
+       "Per litre",
+       "12",
+       "9968",
+       "25590",
+       "35",
+       "34005"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "The table shows that, mass for mass, dihydrogen releases about three times as much energy as petrol. It also pollutes less: only a little nitrogen oxide may form (from dinitrogen present as an impurity in the dihydrogen). Even this can be cut by injecting a little water into the cylinder to lower the temperature, since N₂ and O₂ do not react at lower temperatures."
+    },
+    {
+     "type": "p",
+     "text": "The problem is storage and transport. For the same energy, a cylinder of compressed dihydrogen would weigh about 30 times as much as a petrol tank. Dihydrogen can be liquefied by cooling to 20 K, but that needs very expensive insulated tanks. Containers of alloys such as NaNi₅, Ti–TiH₂ and Mg–MgH₂ store only small amounts. So researchers are looking for other ways."
+    },
+    {
+     "type": "anim",
+     "name": "fuel-energy",
+     "title": "Which fuel is best?",
+     "caption": "Change the basis: per mole, per gram or per litre. Per gram H₂ is first, but per litre gaseous H₂ comes last (the per-litre chart uses a log scale)."
+    },
+    {
+     "type": "p",
+     "text": "Here the idea of the [[h-economy]] is important: its basic principle is to transport and store energy in the form of liquid or gaseous dihydrogen. In India a pilot project to run vehicles on dihydrogen was started in October 2005; to begin with, 5% dihydrogen was blended with CNG for four-wheelers, and research continues to raise this percentage step by step. Dihydrogen is also used in [[fuel-cell]]s to generate electricity."
+    },
+    {
+     "type": "note",
+     "kind": "remember",
+     "label": "Remember",
+     "text": "Dihydrogen gives the most energy per gram and is almost pollution-free, but it is hard to store and transport. It is hoped to become a safe and economical energy source in the future."
+    }
+   ]
+  }
+ ],
+ "summary": [
+  "The hydrogen atom has one electron and is the lightest atom; without its electron it is just a proton. It resembles both the alkali metals and the halogens, but its unique properties give it a separate place in the periodic table.",
+  "Hydrogen has three isotopes: protium (¹H), deuterium (D or ²H) and tritium (T or ³H); only tritium is radioactive (t₁/₂ = 12.33 years).",
+  "Hydrogen is the most abundant element in the universe. It is made in the laboratory from Zn and dilute HCl, and in industry from steam with hydrocarbons or coal (via syngas and the water-gas shift reaction) and by electrolysis.",
+  "The H–H bond dissociation enthalpy (435.88 kJ mol⁻¹) is the highest for a single bond between two atoms of an element, so H₂ is unreactive at ordinary temperatures. An atomic hydrogen torch reaches about 4000 K.",
+  "Hydrides are of three kinds: ionic or saline (s-block), covalent or molecular (p-block: electron-deficient, -precise, -rich) and metallic or non-stoichiometric (d- and f-block). Metal hydrides are useful for purifying and storing hydrogen.",
+  "The water molecule is bent (104.5°) and highly polar; hydrogen bonding gives it unusual properties and makes the open structure of ice lighter than water. Water is amphoteric, an excellent solvent and forms various hydrates.",
+  "Ca and Mg bicarbonates cause temporary hardness (removed by boiling or Clark's method); their chlorides and sulphates cause permanent hardness (washing soda, Calgon, zeolite, synthetic resins).",
+  "H₂O₂ has a non-planar open-book structure (dihedral angle 111.5° in the gas, 90.2° in the solid); it is an oxidant and a reductant in both acidic and basic media. 10 volume H₂O₂ = 30.36 g L⁻¹. Heavy water (D₂O) is a moderator in nuclear reactors.",
+  "Per gram, dihydrogen gives about three times the energy of petrol and hardly pollutes; storing and moving energy as liquid or gaseous hydrogen is the hydrogen economy."
+ ]
+}

@@ -1,0 +1,246 @@
+{
+ "questions": [
+  {
+   "q": "What is the general valence-shell configuration of the alkali metals?",
+   "options": [
+    "ns²",
+    "ns¹",
+    "ns² np¹",
+    "(n−1)d¹ ns²"
+   ],
+   "answer": 1,
+   "explain": "A single s electron outside a noble-gas core: [noble gas] ns¹."
+  },
+  {
+   "q": "Which ion has the largest hydration enthalpy?",
+   "options": [
+    "Li⁺",
+    "Na⁺",
+    "K⁺",
+    "Cs⁺"
+   ],
+   "answer": 0,
+   "explain": "Li⁺ is the smallest ion (76 pm); its hydration enthalpy, −506 kJ mol⁻¹, is the largest."
+  },
+  {
+   "q": "What colour does lithium give a flame?",
+   "options": [
+    "Crimson red",
+    "Yellow",
+    "Violet",
+    "Blue"
+   ],
+   "answer": 0,
+   "explain": "Li: crimson red (670.8 nm). Na is yellow (589.2 nm), K violet, Cs blue."
+  },
+  {
+   "q": "What is the main product when potassium burns in excess oxygen?",
+   "options": [
+    "K₂O",
+    "K₂O₂",
+    "KO₂",
+    "KOH"
+   ],
+   "answer": 2,
+   "explain": "K, Rb and Cs form superoxides MO₂; the large cation stabilises the large O₂⁻ ion."
+  },
+  {
+   "q": "Why is KO₂ paramagnetic?",
+   "options": [
+    "K⁺ has an unpaired electron",
+    "O₂⁻ has one unpaired electron in a π*2p orbital",
+    "It contains the O²⁻ ion",
+    "It is a covalent compound"
+   ],
+   "answer": 1,
+   "explain": "The superoxide ion O₂⁻ has 13 valence electrons; one π*2p electron is unpaired (Example 10.3)."
+  },
+  {
+   "q": "Lithium has the most negative E°, yet it reacts with water more slowly than sodium. Why?",
+   "options": [
+    "Lithium is kept in kerosene",
+    "E° gives the energy change, not the rate; lithium is small with a very high hydration energy",
+    "Lithium has the lowest ionisation enthalpy",
+    "Lithium sinks in water"
+   ],
+   "answer": 1,
+   "explain": "E° is a thermodynamic quantity. The book's reason: lithium's small size and very high hydration energy make it react less vigorously than sodium."
+  },
+  {
+   "q": "Why is a dilute solution of an alkali metal in liquid ammonia blue?",
+   "options": [
+    "The M⁺ ion is blue",
+    "Ammoniated electrons absorb the red part of visible light",
+    "NH₃ molecules are blue",
+    "The metal amide is blue"
+   ],
+   "answer": 1,
+   "explain": "The ammoniated electron absorbs red light, so the light that remains looks blue. The solution is paramagnetic."
+  },
+  {
+   "q": "According to Example 10.2, which is the correct order of decreasing reducing power?",
+   "options": [
+    "Li > Na > I⁻ > Ag > Cl⁻",
+    "Cl⁻ > Ag > I⁻ > Na > Li",
+    "Na > Li > Ag > I⁻ > Cl⁻",
+    "Li > Na > Ag > I⁻ > Cl⁻"
+   ],
+   "answer": 0,
+   "explain": "The more negative E°, the stronger the reducing agent: Li (−3.04) > Na (−2.71) > I⁻ (+0.53) > Ag (+0.79) > Cl⁻ (+1.36)."
+  },
+  {
+   "q": "Which lithium halide is the most covalent?",
+   "options": [
+    "LiF",
+    "LiCl",
+    "LiBr",
+    "LiI"
+   ],
+   "answer": 3,
+   "explain": "Li⁺ polarises strongly, and the electron cloud of the large I⁻ ion is the easiest to distort."
+  },
+  {
+   "q": "Which alkali metal forms a nitride directly with nitrogen of the air?",
+   "options": [
+    "Li",
+    "Na",
+    "K",
+    "Cs"
+   ],
+   "answer": 0,
+   "explain": "Lithium forms Li₃N, just like magnesium (Mg₃N₂): the diagonal relationship."
+  },
+  {
+   "q": "What does LiNO₃ give on heating?",
+   "options": [
+    "LiNO₂ + O₂",
+    "Li₂O + NO₂ + O₂",
+    "Li + NO₂",
+    "Li₃N + O₂"
+   ],
+   "answer": 1,
+   "explain": "4LiNO₃ → 2Li₂O + 4NO₂ + O₂, whereas 2NaNO₃ → 2NaNO₂ + O₂."
+  },
+  {
+   "q": "Why can potassium carbonate not be made by the Solvay process?",
+   "options": [
+    "KCl is insoluble in water",
+    "KHCO₃ is too soluble to precipitate",
+    "K₂CO₃ decomposes on heating",
+    "Potassium reacts with ammonia"
+   ],
+   "answer": 1,
+   "explain": "The process relies on the hydrogencarbonate precipitating; NaHCO₃ is poorly soluble, KHCO₃ is not."
+  },
+  {
+   "q": "What is calcium hydroxide used for in the Solvay process?",
+   "options": [
+    "Recovering NH₃ from NH₄Cl",
+    "Purifying the brine",
+    "Heating NaHCO₃",
+    "Absorbing CO₂"
+   ],
+   "answer": 0,
+   "explain": "2NH₄Cl + Ca(OH)₂ → 2NH₃ + CaCl₂ + 2H₂O; CaCl₂ is the by-product."
+  },
+  {
+   "q": "What is the cathode of the Castner–Kellner cell?",
+   "options": [
+    "Carbon",
+    "Mercury",
+    "Iron",
+    "Platinum"
+   ],
+   "answer": 1,
+   "explain": "Sodium is set free at the mercury cathode as an amalgam, which gives NaOH and H₂ with water. The anode is carbon."
+  },
+  {
+   "q": "What is the approximate Na⁺ concentration in blood plasma (outside cells)?",
+   "options": [
+    "5 mmol L⁻¹",
+    "10 mmol L⁻¹",
+    "105 mmol L⁻¹",
+    "143 mmol L⁻¹"
+   ],
+   "answer": 3,
+   "explain": "Plasma: Na⁺ 143 and K⁺ 5 mmol L⁻¹; inside red cells: Na⁺ 10 and K⁺ 105 mmol L⁻¹."
+  },
+  {
+   "q": "Which element gives no colour to a Bunsen flame?",
+   "options": [
+    "Ca",
+    "Sr",
+    "Ba",
+    "Mg"
+   ],
+   "answer": 3,
+   "explain": "The electrons of Be and Mg are held too tightly for the flame to excite them. Ca is brick red, Sr crimson, Ba apple green."
+  },
+  {
+   "q": "Why is the E° of beryllium (−1.97 V) less negative than that of the other alkaline earth metals?",
+   "options": [
+    "Be²⁺ has a small hydration enthalpy",
+    "Its atomisation enthalpy and ΔiH₁ + ΔiH₂ are high",
+    "Beryllium is not a metal",
+    "The Be atom is large"
+   ],
+   "answer": 1,
+   "explain": "Be²⁺ does have a large hydration energy (−2494 kJ mol⁻¹), but the high atomisation enthalpy and ionisation enthalpies outweigh it."
+  },
+  {
+   "q": "Which hydroxide is amphoteric?",
+   "options": [
+    "Be(OH)₂",
+    "Mg(OH)₂",
+    "Ca(OH)₂",
+    "Ba(OH)₂"
+   ],
+   "answer": 0,
+   "explain": "Be(OH)₂ + 2OH⁻ → [Be(OH)₄]²⁻ (beryllate), and it also reacts with acids."
+  },
+  {
+   "q": "Which group 2 sulphate is the least soluble in water?",
+   "options": [
+    "BeSO₄",
+    "MgSO₄",
+    "CaSO₄",
+    "BaSO₄"
+   ],
+   "answer": 3,
+   "explain": "With the large SO₄²⁻ the lattice enthalpy hardly changes, but the hydration enthalpy falls down the group, so BaSO₄ is the least soluble (Example 10.5)."
+  },
+  {
+   "q": "Which carbonate is thermally the most stable?",
+   "options": [
+    "MgCO₃",
+    "CaCO₃",
+    "SrCO₃",
+    "BaCO₃"
+   ],
+   "answer": 3,
+   "explain": "A larger cation polarises CO₃²⁻ less, so thermal stability rises down the group."
+  },
+  {
+   "q": "What forms when gypsum is heated above 393 K?",
+   "options": [
+    "Plaster of Paris",
+    "Dead burnt plaster (anhydrous CaSO₄)",
+    "Quick lime",
+    "Cement clinker"
+   ],
+   "answer": 1,
+   "explain": "At 393 K the hemihydrate (plaster of Paris) forms; above it all the water goes, leaving anhydrous CaSO₄, which no longer sets."
+  },
+  {
+   "q": "Why is 2–3% gypsum added to cement clinker?",
+   "options": [
+    "To whiten the cement",
+    "To slow down setting",
+    "To make it cheaper",
+    "To add more CaO"
+   ],
+   "answer": 1,
+   "explain": "Gypsum slows the setting so that the cement gets hard enough."
+  }
+ ]
+}

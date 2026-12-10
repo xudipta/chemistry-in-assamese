@@ -280,55 +280,72 @@
         {
           "id": "class-11/ch08-redox",
           "no": 8,
-          "status": "soon",
+          "status": "ready",
           "title": {
             "as": "ৰেডক্স বিক্ৰিয়া",
             "en": "Redox Reactions"
           },
           "part": 2,
           "area": "physical",
-          "icon": "swap"
+          "icon": "swap",
+          "langs": [
+            "as",
+            "en"
+          ]
         },
         {
           "id": "class-11/ch09-hydrogen",
           "no": 9,
-          "status": "soon",
+          "status": "ready",
           "title": {
             "as": "হাইড্ৰ'জেন",
             "en": "Hydrogen"
           },
           "part": 2,
           "area": "inorganic",
-          "icon": "atom"
+          "icon": "atom",
+          "langs": [
+            "as",
+            "en"
+          ]
         },
         {
           "id": "class-11/ch10-s-block",
           "no": 10,
-          "status": "soon",
+          "status": "ready",
           "title": {
             "as": "s- গোষ্ঠীৰ মৌলসমূহ",
             "en": "The s-Block Elements"
           },
           "part": 2,
           "area": "inorganic",
-          "icon": "grid"
+          "icon": "grid",
+          "langs": [
+            "as",
+            "en"
+          ]
         },
         {
           "id": "class-11/ch11-p-block",
           "no": 11,
-          "status": "soon",
+          "status": "ready",
           "title": {
             "as": "p-গোষ্ঠীৰ মৌলসমূহ",
             "en": "The p-Block Elements"
           },
           "part": 2,
           "area": "inorganic",
-          "icon": "grid"
+          "icon": "grid",
+          "langs": [
+            "as",
+            "en"
+          ]
         },
         {
           "id": "class-11/ch12-organic-basics",
           "no": 12,
-          "status": "soon",
+          "status": "ready",
+          "langs": ["as", "en"],
           "title": {
             "as": "জৈৱ ৰসায়ন- কিছুমান মূলনীতি আৰু কৌশল",
             "en": "Organic Chemistry: Some Basic Principles and Techniques"
@@ -340,26 +357,34 @@
         {
           "id": "class-11/ch13-hydrocarbons",
           "no": 13,
-          "status": "soon",
+          "status": "ready",
           "title": {
             "as": "হাইড্ৰ'কাৰ্বন",
             "en": "Hydrocarbons"
           },
           "part": 2,
           "area": "organic",
-          "icon": "chain"
+          "icon": "chain",
+          "langs": [
+            "as",
+            "en"
+          ]
         },
         {
           "id": "class-11/ch14-environmental-chemistry",
           "no": 14,
-          "status": "soon",
+          "status": "ready",
           "title": {
             "as": "পৰিৱেশ ৰসায়ন",
             "en": "Environmental Chemistry"
           },
           "part": 2,
           "area": "general",
-          "icon": "leaf"
+          "icon": "leaf",
+          "langs": [
+            "as",
+            "en"
+          ]
         }
       ],
       "parts": [

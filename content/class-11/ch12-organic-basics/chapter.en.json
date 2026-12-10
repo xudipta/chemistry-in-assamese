@@ -1,0 +1,1584 @@
+{
+ "id": "class-11/ch12-organic-basics",
+ "class": 11,
+ "number": 12,
+ "title": {
+  "as": "জৈৱ ৰসায়ন- কিছুমান মূলনীতি আৰু কৌশল",
+  "en": "Organic Chemistry: Some Basic Principles and Techniques"
+ },
+ "scripts": [
+  "anim.js"
+ ],
+ "goals": [
+  "Explain the shapes of organic molecules from the tetravalence of carbon and [[hybridisation]]",
+  "Write organic molecules as [[complete-formula]]s, [[condensed]]s, [[bond-line]]s and 3-D formulas",
+  "Classify organic compounds, and go from structure to [[iupac]] name and back",
+  "Recognise the different kinds of [[isomerism]]",
+  "Understand bond fission, [[nucleophile]]s and [[electrophile]]s, and the [[inductive]], [[resonance-effect]], [[electromeric]] and [[hyperconjugation]]",
+  "Recognise the main types of organic reactions",
+  "Choose a purification technique ([[crystallisation]], [[distillation]], [[chromatography]] and others)",
+  "Carry out qualitative tests for elements and the calculations of quantitative analysis"
+ ],
+ "glossary": {
+  "catenation": {
+   "as": "কেটেনেছন",
+   "en": "catenation",
+   "def": "The ability of carbon atoms to bond covalently to one another, forming long chains and rings."
+  },
+  "vital-force": {
+   "as": "জীৱনী শক্তি তত্ত্ব",
+   "en": "vital force theory",
+   "def": "Berzelius's idea that organic compounds can form only through a \"vital force\" in living things; disproved after Wöhler made urea."
+  },
+  "hybridisation": {
+   "as": "সংকৰণ",
+   "en": "hybridisation",
+   "def": "The mixing of s and p orbitals of an atom to give new, equivalent hybrid orbitals."
+  },
+  "sigma": {
+   "as": "ছিগমা (σ) বান্ধনি",
+   "en": "sigma (σ) bond",
+   "def": "A bond formed by head-on (axial) overlap of two orbitals; rotation about it is possible."
+  },
+  "pi": {
+   "as": "পাই (π) বান্ধনি",
+   "en": "pi (π) bond",
+   "def": "A bond formed by sideways overlap of two parallel p orbitals; it prevents free rotation."
+  },
+  "complete-formula": {
+   "as": "সম্পূৰ্ণ গঠন সংকেত",
+   "en": "complete structural formula",
+   "def": "A structural formula in which every covalent bond is shown by a dash."
+  },
+  "condensed": {
+   "as": "সংক্ষিপ্ত গঠন সংকেত",
+   "en": "condensed structural formula",
+   "def": "A short formula that omits the bond dashes and gives the number of identical atoms as subscripts, e.g. CH₃CH₂OH."
+  },
+  "bond-line": {
+   "as": "বান্ধনি ৰেখা গঠন সংকেত",
+   "en": "bond-line structural formula",
+   "def": "A zig-zag drawing without C and H symbols; every line end and corner is a carbon atom."
+  },
+  "wedge-dash": {
+   "as": "খিলাচিহ্ন আৰু ভগ্নৰেখা",
+   "en": "wedge and dash",
+   "def": "In 3-D drawings a wedge shows a bond towards the viewer and a dashed line a bond away from the viewer."
+  },
+  "mol-model": {
+   "as": "আণৱিক আৰ্হি",
+   "en": "molecular model",
+   "def": "A physical or computer model of a molecule's 3-D shape: framework, ball-and-stick or space-filling."
+  },
+  "acyclic": {
+   "as": "মুক্ত শৃংখল যৌগ",
+   "en": "acyclic (open-chain) compound",
+   "def": "A compound with straight or branched chains and no ring; also called aliphatic."
+  },
+  "alicyclic": {
+   "as": "এলিচাইক্লিক যৌগ",
+   "en": "alicyclic compound",
+   "def": "A ring compound that is not aromatic, such as cyclohexane."
+  },
+  "aromatic": {
+   "as": "এৰ'মেটিক যৌগ",
+   "en": "aromatic compound",
+   "def": "Benzene and related, specially stable ring compounds; benzenoid or non-benzenoid."
+  },
+  "heterocyclic": {
+   "as": "বিষমচক্ৰীয় যৌগ",
+   "en": "heterocyclic compound",
+   "def": "A ring compound with an atom other than carbon (O, N, S) in the ring, e.g. pyridine."
+  },
+  "functional-group": {
+   "as": "কাৰ্যকৰী মূলক",
+   "en": "functional group",
+   "def": "An atom or group of atoms joined in a specific way that gives a compound its characteristic chemical properties."
+  },
+  "homologous": {
+   "as": "সমগণীয় শ্ৰেণী",
+   "en": "homologous series",
+   "def": "A series of compounds with the same functional group in which neighbouring members differ by –CH₂–."
+  },
+  "iupac": {
+   "as": "IUPAC নামকৰণ",
+   "en": "IUPAC nomenclature",
+   "def": "Systematic naming by the rules of the International Union of Pure and Applied Chemistry; the name gives the structure."
+  },
+  "prefix-suffix": {
+   "as": "পূৰ্বপদ আৰু প্ৰতিবন্ধ",
+   "en": "prefix and suffix",
+   "def": "Parts added before (prefix) and after (suffix) the parent name, e.g. 2-methyl- and -ol."
+  },
+  "alkyl": {
+   "as": "এলকাইল থূপ",
+   "en": "alkyl group",
+   "def": "The group left when one H is removed from an alkane; -ane becomes -yl, e.g. methyl (–CH₃)."
+  },
+  "saturated": {
+   "as": "সংপৃক্ত হাইড্ৰ'কাৰ্বন",
+   "en": "saturated hydrocarbon",
+   "def": "A hydrocarbon with only C–C single bonds (an alkane); with double or triple bonds it is unsaturated."
+  },
+  "isomerism": {
+   "as": "সমযোগিতা",
+   "en": "isomerism",
+   "def": "The existence of two or more compounds with the same molecular formula but different properties."
+  },
+  "structural-iso": {
+   "as": "গঠন সমযোগিতা",
+   "en": "structural isomerism",
+   "def": "Same molecular formula but atoms joined in a different order (chain, position, functional group, metamerism)."
+  },
+  "metamerism": {
+   "as": "মেটামেৰিজম",
+   "en": "metamerism",
+   "def": "Isomerism due to different alkyl groups on either side of the functional group."
+  },
+  "stereo": {
+   "as": "ষ্টেৰিঅ'সমযোগিতা",
+   "en": "stereoisomerism",
+   "def": "Same constitution but a different 3-D arrangement of atoms; geometrical and optical isomerism."
+  },
+  "mechanism": {
+   "as": "বিক্ৰিয়াৰ ক্ৰিয়াবিধি",
+   "en": "reaction mechanism",
+   "def": "A step-by-step account of electron movement, bond breaking and making, and energy changes in a reaction."
+  },
+  "substrate": {
+   "as": "আশ্ৰয়ক",
+   "en": "substrate",
+   "def": "The molecule whose carbon forms the new bond in a reaction."
+  },
+  "reagent": {
+   "as": "বিকাৰক",
+   "en": "reagent",
+   "def": "The molecule or ion that attacks the substrate."
+  },
+  "heterolytic": {
+   "as": "বিষম বিভংগন",
+   "en": "heterolytic cleavage",
+   "def": "Bond breaking in which both electrons go to one fragment, giving ions (carbocation or carbanion)."
+  },
+  "homolytic": {
+   "as": "সম বিভংগন",
+   "en": "homolytic cleavage",
+   "def": "Bond breaking in which each fragment keeps one electron, giving free radicals."
+  },
+  "carbocation": {
+   "as": "কাৰ্বকেটায়ন",
+   "en": "carbocation",
+   "def": "An ion with a positively charged carbon that has only six outer electrons; sp² and planar."
+  },
+  "carbanion": {
+   "as": "কাৰ্বেনায়ন",
+   "en": "carbanion",
+   "def": "An ion with a negatively charged carbon carrying a lone pair; sp³, distorted tetrahedral (pyramidal)."
+  },
+  "free-radical": {
+   "as": "মুক্ত মূলক",
+   "en": "free radical",
+   "def": "A neutral atom or group with an unpaired electron; very reactive."
+  },
+  "nucleophile": {
+   "as": "নিউক্লিঅ'ফাইল",
+   "en": "nucleophile",
+   "def": "An electron-pair donor (Nu:) that attacks the electron-poor part of a substrate."
+  },
+  "electrophile": {
+   "as": "ইলেক্ট্ৰ'ফাইল",
+   "en": "electrophile",
+   "def": "An electron-pair acceptor (E⁺) that attacks the electron-rich part of a substrate."
+  },
+  "curved-arrow": {
+   "as": "বক্ৰ কাঁড় চিন",
+   "en": "curved arrow",
+   "def": "An arrow showing the movement of an electron pair; a half-headed (fish-hook) arrow shows one electron."
+  },
+  "inductive": {
+   "as": "আৱেশী প্ৰভাৱ",
+   "en": "inductive effect",
+   "def": "Permanent polarisation passed along a chain of σ bonds from a polar bond; it fades quickly with distance."
+  },
+  "resonance": {
+   "as": "সংস্পন্দন",
+   "en": "resonance",
+   "def": "When a molecule needs several Lewis structures; the real molecule is their resonance hybrid."
+  },
+  "resonance-energy": {
+   "as": "সংস্পন্দন শক্তি",
+   "en": "resonance energy",
+   "def": "The energy difference between the real molecule (hybrid) and the lowest-energy contributing structure."
+  },
+  "resonance-effect": {
+   "as": "সংস্পন্দন প্ৰভাৱ",
+   "en": "resonance effect",
+   "def": "Polarity produced by interaction of π bonds, or of a π bond with a nearby lone pair (+R or −R)."
+  },
+  "conjugated": {
+   "as": "সংযুগ্মিত তন্ত্ৰ",
+   "en": "conjugated system",
+   "def": "A system of alternating single and double bonds, e.g. buta-1,3-diene."
+  },
+  "electromeric": {
+   "as": "ইলেক্ট্ৰ'মেৰিক প্ৰভাৱ",
+   "en": "electromeric effect",
+   "def": "A temporary, complete shift of π electrons of a multiple bond to one atom when a reagent attacks."
+  },
+  "hyperconjugation": {
+   "as": "অতিসংযুগ্মিতা",
+   "en": "hyperconjugation",
+   "def": "Permanent delocalisation of σ electrons of a neighbouring C–H bond into an empty p orbital or a π bond."
+  },
+  "sublimation": {
+   "as": "উৰ্ধপাতন",
+   "en": "sublimation",
+   "def": "Change of a solid straight into vapour without melting; used to separate volatile solids."
+  },
+  "crystallisation": {
+   "as": "স্ফটিকীকৰণ",
+   "en": "crystallisation",
+   "def": "Purification by dissolving in a hot solvent and cooling, so that the pure compound crystallises out."
+  },
+  "distillation": {
+   "as": "পাতন",
+   "en": "distillation",
+   "def": "Boiling a liquid and condensing its vapour to collect the liquid again."
+  },
+  "fractional": {
+   "as": "আংশিক পাতন",
+   "en": "fractional distillation",
+   "def": "Distillation through a fractionating column to separate liquids with close boiling points."
+  },
+  "reduced-pressure": {
+   "as": "অনুপ্ৰেষ পাতন",
+   "en": "distillation under reduced pressure",
+   "def": "Distillation at lowered pressure so the liquid boils at a lower temperature; for liquids that decompose at their boiling point."
+  },
+  "steam-distillation": {
+   "as": "ভাপ পাতন",
+   "en": "steam distillation",
+   "def": "Distilling a water-immiscible, steam-volatile substance with steam, below 373 K."
+  },
+  "extraction": {
+   "as": "প্ৰভেদী নিষ্কাশন",
+   "en": "differential extraction",
+   "def": "Moving an organic compound from water into an immiscible organic solvent in which it dissolves better."
+  },
+  "chromatography": {
+   "as": "বৰ্ণলেখন",
+   "en": "chromatography",
+   "def": "A technique that separates the parts of a mixture using a stationary and a mobile phase."
+  },
+  "stationary": {
+   "as": "স্থিৰ প্ৰাৱস্থা",
+   "en": "stationary phase",
+   "def": "The fixed solid or liquid in chromatography (e.g. silica gel)."
+  },
+  "mobile": {
+   "as": "সচল প্ৰাৱস্থা",
+   "en": "mobile phase",
+   "def": "The solvent or gas that flows through the stationary phase."
+  },
+  "rf": {
+   "as": "মন্থৰীকৰণ মাত্ৰা",
+   "en": "retardation factor (Rf)",
+   "def": "Distance moved by the substance from the base line ÷ distance moved by the solvent."
+  },
+  "lassaigne": {
+   "as": "লাজাইনৰ অভীক্ষণ",
+   "en": "Lassaigne's test",
+   "def": "Detecting N, S and halogens after fusing the compound with sodium to convert them to ions."
+  },
+  "sodium-fusion": {
+   "as": "ছ'ডিয়াম বিগলন আৰক",
+   "en": "sodium fusion extract",
+   "def": "The solution made by boiling the sodium-fused material with water (Lassaigne's extract)."
+  },
+  "prussian-blue": {
+   "as": "প্ৰুছিয়ান নীলা",
+   "en": "Prussian blue",
+   "def": "Ferric ferrocyanide, Fe₄[Fe(CN)₆]₃·xH₂O; the blue colour of the test for nitrogen."
+  },
+  "dumas": {
+   "as": "ডুমাৰ পদ্ধতি",
+   "en": "Dumas method",
+   "def": "Finding nitrogen from the volume of N₂ obtained by heating the compound with CuO."
+  },
+  "kjeldahl": {
+   "as": "জেলডালৰ পদ্ধতি",
+   "en": "Kjeldahl's method",
+   "def": "Finding nitrogen by converting it to (NH₄)₂SO₄, then NH₃, which is absorbed in standard acid."
+  },
+  "carius": {
+   "as": "কেৰিয়াছ পদ্ধতি",
+   "en": "Carius method",
+   "def": "Heating with fuming HNO₃ in a sealed tube to estimate halogens (as AgX) or sulphur (as BaSO₄)."
+  },
+  "aqueous-tension": {
+   "as": "জলীয় বাষ্পৰ চাপ",
+   "en": "aqueous tension",
+   "def": "The vapour pressure of water in a gas collected over water; it is subtracted from the measured pressure."
+  }
+ },
+ "sections": [
+  {
+   "id": "intro",
+   "title": "12.1 Introduction",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "A special property of carbon is [[catenation]]: carbon atoms form covalent bonds with one another and with hydrogen, oxygen, nitrogen, sulphur, phosphorus and the halogens. The study of these compounds is **organic chemistry**. In this chapter we learn the structure and naming of organic compounds, the basic ideas behind their reactions, and the techniques used to purify and analyse them."
+    },
+    {
+     "type": "p",
+     "text": "Organic compounds are essential to life: DNA, which carries the genetic code, and the proteins of blood, skin and muscle are complex organic compounds. Clothes, fuels, dyes, medicines and plastics are also made of organic compounds."
+    },
+    {
+     "type": "p",
+     "text": "Around 1780 chemists separated organic compounds, obtained from plants and animals, from inorganic compounds obtained from minerals. The Swedish chemist Berzelius proposed that a \"vital force\" was needed to make organic compounds; this is the [[vital-force]]. In 1828 F. Wöhler made the organic compound urea from inorganic ammonium cyanate, and the theory was shown to be wrong."
+    },
+    {
+     "type": "formula",
+     "label": "Wöhler's synthesis",
+     "text": "NH₄CNO  —(heat)→  NH₂CONH₂\nammonium cyanate → urea"
+    },
+    {
+     "type": "p",
+     "text": "Later Kolbe (1845) made acetic acid and Berthelot (1856) made methane in the laboratory. The electronic theory of the covalent bond then laid the foundation of modern organic chemistry."
+    }
+   ]
+  },
+  {
+   "id": "shapes",
+   "title": "12.2 Tetravalence of Carbon: Shapes of Organic Molecules",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Carbon forms four covalent bonds. The shapes of methane (CH₄), ethene (C₂H₄) and ethyne (C₂H₂) are explained by sp³, sp² and sp [[hybridisation]] of carbon, respectively."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Hybridisation",
+      "Example",
+      "Shape",
+      "Bond angle",
+      "s character"
+     ],
+     "rows": [
+      [
+       "sp³",
+       "CH₄",
+       "tetrahedral",
+       "109.5°",
+       "25%"
+      ],
+      [
+       "sp²",
+       "CH₂=CH₂",
+       "trigonal planar",
+       "120°",
+       "33%"
+      ],
+      [
+       "sp",
+       "HC≡CH",
+       "linear",
+       "180°",
+       "50%"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "The more s character a hybrid orbital has, the closer it stays to the nucleus. So sp orbitals form shorter, stronger bonds than sp³ orbitals, with sp² in between. Electronegativity of carbon also rises with s character: sp > sp² > sp³. Hybridisation therefore affects bond length, bond enthalpy and the physical and chemical properties of a compound."
+    },
+    {
+     "type": "anim",
+     "name": "hybrid-shapes",
+     "title": "Hybridisation of carbon and molecular shape",
+     "caption": "Pick methane, ethene or ethyne; watch the rotating shape and read the bond angle, s character and σ/π bond count."
+    },
+    {
+     "type": "p",
+     "text": "**12.2.2 Features of the π bond.** Head-on overlap gives a [[sigma]], while a [[pi]] forms by sideways overlap of two parallel p orbitals. For this, all six atoms of CH₂=CH₂ must lie in one plane, with the p orbitals perpendicular to it. Twisting one CH₂ unit would break the overlap, so there is no free rotation about a double bond. The π electron cloud lies above and below the molecular plane, where reagents reach it easily; that makes the π bond the reactive centre of the molecule."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 12.1",
+     "text": "Counting σ and π bonds: (a) HC≡CCH=CHCH₃ — σ(C–C) 4, σ(C–H) 6, π(C=C) 1, π(C≡C) 2; so 10 σ and 3 π. (b) CH₂=C=CHCH₃ — σ(C–C) 3, σ(C–H) 6, π(C=C) 2."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 12.2",
+     "text": "Hybridisation of each carbon: (a) CH₃Cl — sp³; (b) (CH₃)₂CO — sp³, sp²; (c) CH₃CN — sp³, sp; (d) HCONH₂ — sp²; (e) CH₃CH=CHCN — sp³, sp², sp², sp. Rule: four single bonds → sp³, one double bond → sp², a triple bond or two double bonds → sp."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 12.3",
+     "text": "Shape and hybridisation: (a) H₂C=O — sp² carbon, trigonal planar; (b) CH₃F — sp³ carbon, tetrahedral; (c) HC≡N — sp carbon, linear. (The book prints sp² for (c); a triple-bonded carbon is sp and linear.)"
+    }
+   ]
+  },
+  {
+   "id": "representation",
+   "title": "12.3 Structural Representation of Organic Compounds",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**12.3.1** The structure of an organic compound can be written in several ways. A Lewis structure shows all the bonding electrons. Simplifying it by drawing each two-electron bond as a dash gives the [[complete-formula]]: one dash for a single bond, two for a double bond and three for a triple bond. Lone pairs on O, N, S or halogens are often left out."
+    },
+    {
+     "type": "p",
+     "text": "Dropping the dashes and writing the number of identical atoms as subscripts gives the [[condensed]]: CH₃CH₃ (ethane), CH₂=CH₂ (ethene), HC≡CH (ethyne), CH₃OH (methanol). Repeated units go in brackets: CH₃CH₂CH₂CH₂CH₂CH₂CH₂CH₃ = CH₃(CH₂)₆CH₃."
+    },
+    {
+     "type": "p",
+     "text": "In a [[bond-line]] the symbols for carbon and the hydrogens on it are not written. C–C bonds are drawn as a zig-zag; every line end and every corner is a carbon, and a free end is a methyl (–CH₃) group. Atoms such as O, Cl and N, and functional groups, are written in. Each carbon is assumed to carry enough H to make its valency four. Rings are drawn as polygons: cyclopropane as a triangle, cyclopentane as a pentagon, chlorocyclohexane as a hexagon carrying Cl."
+    },
+    {
+     "type": "anim",
+     "name": "struct-forms",
+     "title": "Complete, condensed and bond-line formulas",
+     "caption": "Pick a compound and switch between the three kinds of formula; count the carbons and hydrogens hidden at each corner."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 12.4",
+     "text": "From condensed to complete formula: (a) CH₃CH₂COCH₂CH₃ — a five-carbon chain with C=O on the middle carbon; draw every C–H bond on the others (10 H in all). (b) CH₃CH=CH(CH₂)₃CH₃ — a seven-carbon chain with a double bond between C2 and C3; draw (CH₂)₃ as three separate CH₂ units."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 12.5",
+     "text": "(a) HOCH₂CH₂CH₂CH(CH₃)CH(CH₃)CH₃ condenses to HO(CH₂)₃CH(CH₃)CH(CH₃)₂; in bond-line form a zig-zag starts at HO with short branches on the fourth and fifth carbons. (b) N≡C–CH(OH)–C≡N condenses to HOCH(CN)₂; in bond-line form the central carbon carries OH upwards and a CN on each side."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 12.6",
+     "text": "From bond-line to all atoms: (a) a hexagon carrying an isopropyl group — isopropylcyclohexane, C₉H₁₈; (b) a zig-zag of seven segments — the eight-carbon octane, CH₃(CH₂)₆CH₃; (c) the line with a triple bond and OH — HC≡C–CH₂–CH(OH)–CH₃; (d) two branched carbons — (CH₃)₂CH–CH(CH₃)₂."
+    },
+    {
+     "type": "p",
+     "text": "**12.3.2 Three-dimensional representation.** To show a 3-D structure on paper we use the [[wedge-dash]] convention. A solid wedge is a bond coming out of the paper towards the viewer, a dashed wedge is a bond going behind the paper, and a plain line is a bond in the plane of the paper. In methane two bonds lie in the plane, one is a wedge and one is a dash."
+    },
+    {
+     "type": "note",
+     "kind": "remember",
+     "label": "Molecular models",
+     "text": "[[mol-model]]s help us see molecules in 3-D. (1) **Framework model** — shows only the bonds, not the atoms. (2) **Ball-and-stick model** — atoms are balls and bonds are sticks; springs are used for double bonds. (3) **Space-filling model** — shows the space each atom occupies, not the bonds."
+    }
+   ]
+  },
+  {
+   "id": "classification",
+   "title": "12.4 Classification of Organic Compounds",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "A huge and ever-growing number of organic compounds is known, so they are classified by structure. There are two main classes: **(I)** [[acyclic]]s and **(II)** cyclic (closed-chain, ring) compounds."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Class",
+      "Feature",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "Open chain (aliphatic)",
+       "straight or branched chains, no ring",
+       "ethane, isobutane, acetaldehyde, acetic acid"
+      ],
+      [
+       "Alicyclic",
+       "ring of carbon atoms (aliphatic + cyclic)",
+       "cyclopropane, cyclohexane, cyclohexene"
+      ],
+      [
+       "Benzenoid aromatic",
+       "contain a benzene ring",
+       "benzene, aniline, naphthalene"
+      ],
+      [
+       "Non-benzenoid aromatic",
+       "aromatic but no benzene ring",
+       "tropolone"
+      ],
+      [
+       "Heterocyclic",
+       "O, N or S in the ring",
+       "tetrahydrofuran (alicyclic); furan, thiophene, pyridine (aromatic)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "[[alicyclic]]s share several properties with aliphatic compounds. [[aromatic]]s form a special class (Chapter 13). When the ring holds an atom other than carbon, the compound is a [[heterocyclic]]; **12.4.1** furan, thiophene and pyridine are heterocyclic aromatic compounds."
+    },
+    {
+     "type": "p",
+     "text": "**12.4.2** A [[functional-group]] is an atom or a group of atoms joined in a particular way that gives the compound its characteristic chemical properties, e.g. hydroxyl (–OH), aldehyde (–CHO) and carboxyl (–COOH). Organic compounds are also grouped by their functional group."
+    },
+    {
+     "type": "p",
+     "text": "A series of compounds with the same functional group, whose members fit one general formula and in which successive members differ by one –CH₂– unit, is a [[homologous]]; its members are **homologues**. Alkanes, alkenes, alkynes, haloalkanes, alkanols, alkanals, alkanones, alkanoic acids and amines are homologous series."
+    },
+    {
+     "type": "note",
+     "kind": "remember",
+     "label": "Remember",
+     "text": "Homologues have similar chemical properties because the functional group is the same; physical properties (boiling point, density) change gradually with molar mass. Neighbouring homologues differ in molar mass by 14 u (CH₂)."
+    }
+   ]
+  },
+  {
+   "id": "naming-alkanes",
+   "title": "12.5 Nomenclature: the IUPAC System and Alkanes",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "To tell millions of compounds apart we need a systematic way of naming; the one devised by the International Union of Pure and Applied Chemistry is [[iupac]]. The structure of a compound can be worked out from its IUPAC name."
+    },
+    {
+     "type": "p",
+     "text": "Earlier, compounds were named after their source or a property: the acid in lemons (citrus fruit) is citric acid; the acid from red ants (Latin formica) is formic acid; the football-shaped C₆₀ is buckminsterfullerene, after the architect R. Buckminster Fuller. Such **common or trivial names** are still used."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Compound",
+      "Common name"
+     ],
+     "rows": [
+      [
+       "CH₄",
+       "methane"
+      ],
+      [
+       "CH₃CH₂CH₂CH₃",
+       "n-butane"
+      ],
+      [
+       "(CH₃)₂CHCH₃",
+       "isobutane"
+      ],
+      [
+       "(CH₃)₄C",
+       "neopentane"
+      ],
+      [
+       "CH₃CH₂CH₂OH",
+       "n-propyl alcohol"
+      ],
+      [
+       "HCHO",
+       "formaldehyde"
+      ],
+      [
+       "(CH₃)₂CO",
+       "acetone"
+      ],
+      [
+       "CHCl₃",
+       "chloroform"
+      ],
+      [
+       "CH₃COOH",
+       "acetic acid"
+      ],
+      [
+       "C₆H₆",
+       "benzene"
+      ],
+      [
+       "C₆H₅OCH₃",
+       "anisole"
+      ],
+      [
+       "C₆H₅NH₂",
+       "aniline"
+      ],
+      [
+       "C₆H₅COCH₃",
+       "acetophenone"
+      ],
+      [
+       "CH₃OCH₂CH₃",
+       "ethyl methyl ether"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**12.5.1 The IUPAC system.** First the parent hydrocarbon chain and the functional groups on it are identified. The name is built by adding a [[prefix-suffix]] to the name of the parent chain. Example: in CH₃–CH(CH₃)–CH₂–CH(Br)–CH(OH)–CH₃ the parent chain has six carbons, –OH is the functional group (suffix), and –Br and –CH₃ are substituents (prefixes)."
+    },
+    {
+     "type": "p",
+     "text": "**12.5.2 Naming alkanes.** A hydrocarbon with only C–C single bonds is a [[saturated]]; its homologous series is the **alkanes** (old name paraffins — \"little affinity\"). With double or triple bonds a hydrocarbon is unsaturated. A straight-chain alkane is named by adding \"-ane\" to the Greek word for its number of carbons; CH₄ to C₄H₁₀ keep their traditional names."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Name",
+      "Formula",
+      "Name",
+      "Formula"
+     ],
+     "rows": [
+      [
+       "methane",
+       "CH₄",
+       "heptane",
+       "C₇H₁₆"
+      ],
+      [
+       "ethane",
+       "C₂H₆",
+       "octane",
+       "C₈H₁₈"
+      ],
+      [
+       "propane",
+       "C₃H₈",
+       "nonane",
+       "C₉H₂₀"
+      ],
+      [
+       "butane",
+       "C₄H₁₀",
+       "decane",
+       "C₁₀H₂₂"
+      ],
+      [
+       "pentane",
+       "C₅H₁₂",
+       "icosane",
+       "C₂₀H₄₂"
+      ],
+      [
+       "hexane",
+       "C₆H₁₄",
+       "triacontane",
+       "C₃₀H₆₂"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Removing one hydrogen from an alkane gives an [[alkyl]]; \"-ane\" becomes \"-yl\": CH₄ → –CH₃ methyl (Me), C₂H₆ → –CH₂CH₃ ethyl (Et), C₃H₈ → –CH₂CH₂CH₃ propyl (Pr), C₄H₁₀ → –CH₂CH₂CH₂CH₃ butyl (Bu), C₁₀H₂₂ → –CH₂(CH₂)₈CH₃ decyl. Common names of branched alkyl groups: isopropyl (CH₃)₂CH–, secondary butyl (sec-butyl) CH₃CH₂CH(CH₃)–, isobutyl (CH₃)₂CHCH₂–, tertiary butyl (tert-butyl) (CH₃)₃C– and neopentyl (CH₃)₃CCH₂–."
+    },
+    {
+     "type": "p",
+     "text": "**Rules for naming branched alkanes:**"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Find the longest carbon chain; this is the **parent chain**. It need not be drawn in a straight line.",
+      "Number the parent chain from the end that gives the branched carbons the **lowest locants** (the smaller number at the first point of difference).",
+      "Write the alkyl groups as prefixes with their locants: a hyphen between number and word, no space before the parent name, and different groups in alphabetical order, e.g. 6-ethyl-2-methylnonane.",
+      "If a group occurs more than once, separate its locants by commas and use di, tri, tetra…; these multipliers are ignored in alphabetical order: 2,4-dimethylpentane, 2,2,4-trimethylpentane, 3-ethyl-4,4-dimethylheptane.",
+      "If two groups get equal locants either way, the group first in alphabetical order gets the lower number: 3-ethyl-6-methyloctane (not 6-ethyl-3-methyloctane).",
+      "If a branch is itself branched, number it from the carbon attached to the parent chain (= 1) and put its name in brackets, e.g. 1,3-dimethylbutyl. Iso- and neo- count in alphabetical order; sec- and tert- do not."
+     ],
+     "ordered": true
+    },
+    {
+     "type": "p",
+     "text": "If two chains are equally long, the one with more branches is the parent. Examples: 5-(2-ethylbutyl)-3,3-dimethyldecane [not 5-(2,2-dimethylbutyl)-3-ethyldecane]; 5-sec-butyl-4-isopropyldecane; 5-(2,2-dimethylpropyl)nonane. **Cyclic compounds:** add \"cyclo\" before the name of the alkane with the same number of carbons: cyclopentane, 1-methyl-3-propylcyclohexane, 3-ethyl-1,1-dimethylcyclohexane."
+    },
+    {
+     "type": "anim",
+     "name": "alkane-namer",
+     "title": "IUPAC names of branched alkanes",
+     "caption": "Choose the parent chain length and the branches; see step by step which end the numbering starts from and how the name is built."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 12.7",
+     "text": "(a) CH₃–CH(CH₃)–CH₂–CH₂–CH(CH₃)–CH(CH₃)–CH₂–CH₃ is 2,5,6-trimethyloctane, not 3,4,7-: at the first point of difference 2 < 3 (the sum, 13 < 14, is also lower). (b) CH₃–CH₂–CH(C₂H₅)–CH₂–CH(CH₃)–CH₂–CH₃ is 3-ethyl-5-methylheptane: from either end the locants are {3,5}, so ethyl, first in the alphabet, gets 3."
+    }
+   ]
+  },
+  {
+   "id": "naming-groups",
+   "title": "Naming Compounds with Functional Groups and Substituted Benzenes",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**12.5.3** The functional group is usually the most reactive part of a molecule. Compounds with the same group react alike: CH₃OH, CH₃CH₂OH and (CH₃)₂CHOH all contain –OH and all give hydrogen with sodium."
+    },
+    {
+     "type": "p",
+     "text": "Steps: first identify the functional group and its suffix. Then number the longest chain containing the group so that the carbon carrying the group gets the lowest number. Finally add the suffix and the prefixes to write the full name."
+    },
+    {
+     "type": "p",
+     "text": "When there are several functional groups (polyfunctional compounds), one is chosen as the **principal functional group** and given as the suffix; the rest are **secondary** groups written as prefixes. The principal group is chosen by this priority order (highest first):"
+    },
+    {
+     "type": "formula",
+     "label": "Priority order",
+     "text": "–COOH > –SO₃H > –COOR > –COCl > –CONH₂ > –CN > –CHO > >C=O > –OH > –NH₂ > >C=C< > –C≡C–"
+    },
+    {
+     "type": "p",
+     "text": "–R, C₆H₅–, halogens (F, Cl, Br, I), –NO₂ and –OR (alkoxy) are always prefixes. Example: in HOCH₂(CH₂)₃CH₂COCH₃ the ketone ranks higher, so the name is 7-hydroxyheptan-2-one (not 2-oxoheptan-7-ol). BrCH₂CH=CH₂ is 3-bromoprop-1-ene (not 1-bromoprop-2-ene). For several identical groups put di, tri before the suffix: CH₂(OH)CH₂(OH) is ethane-1,2-diol. With more than one double bond the \"ne\" of \"-ane\" is dropped: CH₂=CH–CH=CH₂ is buta-1,3-diene."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Class",
+      "Group",
+      "Prefix",
+      "Suffix",
+      "Example"
+     ],
+     "rows": [
+      [
+       "alkanes",
+       "—",
+       "—",
+       "-ane",
+       "butane, CH₃(CH₂)₂CH₃"
+      ],
+      [
+       "alkenes",
+       ">C=C<",
+       "—",
+       "-ene",
+       "but-1-ene, CH₂=CHCH₂CH₃"
+      ],
+      [
+       "alkynes",
+       "–C≡C–",
+       "—",
+       "-yne",
+       "but-1-yne, CH≡CCH₂CH₃"
+      ],
+      [
+       "arenes",
+       "—",
+       "—",
+       "—",
+       "benzene, C₆H₆"
+      ],
+      [
+       "halides",
+       "–X (F, Cl, Br, I)",
+       "halo-",
+       "—",
+       "1-bromobutane, CH₃(CH₂)₂CH₂Br"
+      ],
+      [
+       "alcohols",
+       "–OH",
+       "hydroxy-",
+       "-ol",
+       "butan-2-ol, CH₃CH₂CH(OH)CH₃"
+      ],
+      [
+       "aldehydes",
+       "–CHO",
+       "formyl-, oxo-",
+       "-al",
+       "butanal, CH₃(CH₂)₂CHO"
+      ],
+      [
+       "ketones",
+       ">C=O",
+       "oxo-",
+       "-one",
+       "butan-2-one, CH₃CH₂COCH₃"
+      ],
+      [
+       "nitriles",
+       "–C≡N",
+       "cyano-",
+       "-nitrile",
+       "pentanenitrile, CH₃CH₂CH₂CH₂CN"
+      ],
+      [
+       "ethers",
+       "R–O–R",
+       "alkoxy-",
+       "—",
+       "ethoxyethane, CH₃CH₂OCH₂CH₃"
+      ],
+      [
+       "carboxylic acids",
+       "–COOH",
+       "carboxy-",
+       "-oic acid",
+       "butanoic acid, CH₃(CH₂)₂COOH"
+      ],
+      [
+       "carboxylate ions",
+       "–COO⁻",
+       "—",
+       "-oate",
+       "sodium butanoate, CH₃(CH₂)₂COO⁻Na⁺"
+      ],
+      [
+       "esters",
+       "–COOR",
+       "alkoxycarbonyl-",
+       "-oate",
+       "methyl propanoate, CH₃CH₂COOCH₃"
+      ],
+      [
+       "acyl halides",
+       "–COX",
+       "halocarbonyl-",
+       "-oyl halide",
+       "butanoyl chloride, CH₃(CH₂)₂COCl"
+      ],
+      [
+       "amines",
+       "–NH₂, >NH, >N–",
+       "amino-",
+       "-amine",
+       "butan-2-amine, CH₃CH(NH₂)CH₂CH₃"
+      ],
+      [
+       "amides",
+       "–CONH₂",
+       "carbamoyl-",
+       "-amide",
+       "butanamide, CH₃(CH₂)₂CONH₂"
+      ],
+      [
+       "nitro compounds",
+       "–NO₂",
+       "nitro-",
+       "—",
+       "1-nitrobutane, CH₃(CH₂)₃NO₂"
+      ],
+      [
+       "sulphonic acids",
+       "–SO₃H",
+       "sulpho-",
+       "-sulphonic acid",
+       "methylsulphonic acid, CH₃SO₃H"
+      ]
+     ]
+    },
+    {
+     "type": "anim",
+     "name": "fg-namer",
+     "title": "Naming compounds with a functional group",
+     "caption": "Choose the number of carbons, the functional group and its position; the condensed formula and the IUPAC name update together."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 12.8",
+     "text": "(i) CH₃CH₂CH(OH)CH₂CH₂CH(CH₃)CH₂CH₃: group –OH (-ol), eight-carbon chain, OH on C3 and CH₃ on C6 → 6-methyloctan-3-ol. (ii) CH₃CH₂COCH₂COCH₃: two ketone groups (-dione), six carbons, C2 and C4 → hexane-2,4-dione. (iii) CH₃CO(CH₂)₃COOH: –COOH is principal, the ketone on C5 is the prefix \"oxo\" → 5-oxohexanoic acid. (iv) CH≡C–CH=CH–CH=CH₂: double bonds at C1 and C3, triple bond at C5 → hexa-1,3-dien-5-yne."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 12.9",
+     "text": "Structure from name: (i) 2-chlorohexane — CH₃CH₂CH₂CH₂CH(Cl)CH₃; (ii) pent-4-en-2-ol — CH₂=CHCH₂CH(OH)CH₃; (iii) 3-nitrocyclohexene — a six-carbon ring with the C1=C2 double bond and –NO₂ on C3 (the C=C gets the low numbers because –NO₂ is only a prefix); (iv) cyclohex-2-en-1-ol — –OH on C1, double bond C2=C3; (v) 6-hydroxyheptanal — CH₃CH(OH)CH₂CH₂CH₂CH₂CHO (the –CHO carbon is C1)."
+    },
+    {
+     "type": "p",
+     "text": "**12.5.4 Substituted benzenes.** The substituent is written as a prefix to \"benzene\": methylbenzene (toluene), methoxybenzene (anisole), aminobenzene (aniline), nitrobenzene, bromobenzene; the common names are still used. With two substituents locants are needed and kept low: 1,3-dibromobenzene (not 1,5-). In the older system the 1,2-, 1,3- and 1,4- positions are called ortho (o-), meta (m-) and para (p-)."
+    },
+    {
+     "type": "p",
+     "text": "With more than two substituents, use the lowest locants and list substituents alphabetically: 1-chloro-2,4-dinitrobenzene (not 4-chloro-1,3-dinitrobenzene); 2-chloro-1-methyl-4-nitrobenzene. When a common name is the parent, its substituent is on C1: 2-chloro-4-methylanisole, 4-ethyl-2-methylaniline, 3,4-dimethylphenol. When benzene is attached to a chain carrying a functional group, benzene is the substituent, called **phenyl** (C₆H₅–, Ph)."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 12.10",
+     "text": "Structures: (a) o-ethylanisole — –OCH₃ on C1 and –C₂H₅ on C2 of benzene; (b) p-nitroaniline — –NH₂ on C1 and –NO₂ on C4; (c) 2,3-dibromo-1-phenylpentane — C₆H₅–CH₂–CHBr–CHBr–CH₂–CH₃; (d) 4-ethyl-1-fluoro-2-nitrobenzene — F on C1, NO₂ on C2, C₂H₅ on C4."
+    }
+   ]
+  },
+  {
+   "id": "isomerism",
+   "title": "12.6 Isomerism",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Two or more compounds with the same molecular formula but different properties are **isomers**, and the phenomenon is [[isomerism]]. It has two main kinds: structural isomerism and stereoisomerism."
+    },
+    {
+     "type": "p",
+     "text": "**12.6.1** When the molecular formula is the same but the atoms are joined in a different order we have [[structural-iso]]. Its kinds:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Chain isomerism** — different carbon skeletons. C₅H₁₂: pentane CH₃(CH₂)₃CH₃, isopentane (2-methylbutane) and neopentane (2,2-dimethylpropane).",
+      "**Position isomerism** — the same chain, but the substituent or functional group sits at a different position. C₃H₈O: propan-1-ol and propan-2-ol.",
+      "**Functional group isomerism** — different functional groups. C₃H₆O: propanone (a ketone) and propanal (an aldehyde).",
+      "**Metamerism** — different alkyl groups on the two sides of the functional group ([[metamerism]]). C₄H₁₀O: methoxypropane CH₃OC₃H₇ and ethoxyethane C₂H₅OC₂H₅."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**12.6.2** When the constitution and bond order are the same but the 3-D arrangement of atoms differs, the compounds are stereoisomers and the phenomenon is [[stereo]]. It divides into **geometrical** isomerism (e.g. groups on the same or opposite sides of a C=C — cis and trans but-2-ene) and **optical** isomerism; these are studied in detail later."
+    },
+    {
+     "type": "anim",
+     "name": "isomer-types",
+     "title": "Kinds of isomerism",
+     "caption": "Pick a kind of isomerism; compare the isomers of one molecular formula side by side in bond-line form and spot where they differ."
+    },
+    {
+     "type": "note",
+     "kind": "remember",
+     "label": "Classification of isomerism",
+     "text": "Isomerism → (1) structural: chain, position, functional group, metamerism; (2) stereoisomerism: geometrical, optical."
+    }
+   ]
+  },
+  {
+   "id": "fission",
+   "title": "12.7 Reaction Mechanism: Fission of a Covalent Bond",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "In an organic reaction an organic molecule (the [[substrate]]) reacts with a suitable attacking [[reagent]] and gives the products through one or more intermediates. The molecule whose carbon forms the new bond is the substrate; the other is the reagent."
+    },
+    {
+     "type": "formula",
+     "label": "General form of an organic reaction",
+     "text": "organic molecule (substrate) + attacking reagent → [intermediate] → product + by-product"
+    },
+    {
+     "type": "p",
+     "text": "The step-by-step description of a reaction — electron movement, bonds made and broken, and changes in energy and rate — is its [[mechanism]]. Knowing the mechanism explains reactivity and helps plan syntheses."
+    },
+    {
+     "type": "p",
+     "text": "**12.7.1 Fission of a covalent bond** happens in two ways. In [[heterolytic]] both bonding electrons stay with one fragment: one fragment keeps an electron pair, the other is left with only six outer electrons. Heterolysis of bromomethane gives CH₃⁺ and Br⁻. An ion with a positive carbon having only six electrons is a [[carbocation]] (formerly carbonium ion)."
+    },
+    {
+     "type": "formula",
+     "label": "Heterolytic cleavage",
+     "text": "H₃C–Br → H₃C⁺ + Br⁻"
+    },
+    {
+     "type": "p",
+     "text": "By the number of alkyl groups on the positive carbon, carbocations are primary (CH₃CH₂⁺), secondary ((CH₃)₂CH⁺) or tertiary ((CH₃)₃C⁺). Alkyl groups stabilise the positive charge through the inductive effect and hyperconjugation (12.7.5 and 12.7.9). Stability order: CH₃⁺ < CH₃CH₂⁺ < (CH₃)₂CH⁺ < (CH₃)₃C⁺. The carbocation carbon is sp² hybridised and trigonal planar; the empty, unhybridised 2p orbital is perpendicular to the molecular plane."
+    },
+    {
+     "type": "p",
+     "text": "If in heterolysis both electrons stay on carbon, a [[carbanion]] with a negative carbon forms, e.g. CH₃–Z → H₃C:⁻ + Z⁺. The carbanion carbon is usually sp³ and the shape is a distorted tetrahedron (pyramidal). Carbocations and carbanions are both very reactive and short-lived. Reactions going through heterolysis are called ionic, heteropolar or polar reactions."
+    },
+    {
+     "type": "p",
+     "text": "In [[homolytic]] each atom of the bond takes one electron; the neutral fragment with an unpaired electron is a [[free-radical]]. The movement of one electron is shown by a half-headed \"fish-hook\" arrow. Heat or light usually causes this cleavage. Alkyl free radicals also become more stable from primary to tertiary. Such reactions are free-radical, homopolar or non-polar reactions."
+    },
+    {
+     "type": "formula",
+     "label": "Homolysis and free-radical stability",
+     "text": "R–X —(heat or light)→ R• + X•\n•CH₃ < •CH₂CH₃ < •CH(CH₃)₂ < •C(CH₃)₃"
+    },
+    {
+     "type": "anim",
+     "name": "bond-fission",
+     "title": "Heterolytic and homolytic cleavage",
+     "caption": "Choose the type of cleavage and the alkyl group; watch where the bonding electrons go and compare the stability of the carbocation or radical formed."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 12.11",
+     "text": "Heterolysis with curved arrows: (a) CH₃–SCH₃ → CH₃⁺ + ⁻SCH₃; (b) CH₃–CN → CH₃⁺ + ⁻CN; (c) CH₃–Cu → CH₃⁻ + Cu⁺ (here the electron pair stays on carbon because Cu is less electronegative; the book prints \"CU\")."
+    }
+   ]
+  },
+  {
+   "id": "reagents",
+   "title": "Substrate, Reagents and Electron Movement",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**12.7.2** Organic reactions usually do not produce free ions. The molecule whose carbon forms the new bond is the substrate and the other is the reagent. When a C–C bond forms, the choice is not obvious; the molecule under study is then taken as the substrate."
+    },
+    {
+     "type": "formula",
+     "label": "Examples",
+     "text": "CH₂=CH₂ (substrate) + Br₂ (reagent) → CH₂Br–CH₂Br\nC₆H₆ (substrate) + CH₃Cl (reagent) → C₆H₅CH₃ + HCl"
+    },
+    {
+     "type": "p",
+     "text": "A reagent attacks the reactive site of the substrate. The reactive site may be electron-poor (an atom with an incomplete shell, or the positive end of a polar molecule) or electron-rich (such as the π electrons of a double bond)."
+    },
+    {
+     "type": "p",
+     "text": "A reagent that donates an electron pair is a [[nucleophile]] or \"nucleus-loving\" reagent (Nu:); it attacks the electron-poor part of the substrate, and such a reaction is nucleophilic. Examples: anions HO⁻, NC⁻, carbanions R₃C⁻; neutral molecules with lone pairs such as H₂Ö:, R₃N:, R₂NH."
+    },
+    {
+     "type": "p",
+     "text": "A reagent that accepts an electron pair is an [[electrophile]] or \"electron-loving\" reagent (E⁺); it attacks the electron-rich part of the substrate, and the reaction is electrophilic. Examples: carbocations (CH₃⁺) and polar molecules such as carbonyl (>C=O) compounds and alkyl halides. Because the C–X bond is polar, its carbon is partly positive and accepts electrons from a nucleophile."
+    },
+    {
+     "type": "anim",
+     "name": "nu-el-sorter",
+     "title": "Nucleophile or electrophile?",
+     "caption": "Sort each species as a nucleophile or an electrophile; read the reason and your score after each answer."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 12.12",
+     "text": "Nucleophiles: HS⁻, C₂H₅O⁻, (CH₃)₃N:, H₂N⁻ — each has a lone pair it can share with an electrophile. Electrophiles: BF₃, Cl⁺, CH₃–C⁺=O, NO₂⁺ — the central atom has only six electrons and can accept an electron pair from a nucleophile."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 12.13",
+     "text": "Electrophilic centres: the carbonyl carbon of CH₃CHO, the nitrile carbon of H₃C–C≡N and the carbon of H₃C–I. Bond polarity leaves these carbons partly positive (δ+)."
+    },
+    {
+     "type": "p",
+     "text": "**12.7.3 Electron movement.** The movement of an electron pair is shown with a [[curved-arrow]], drawn from where the electrons are to where they go. Three kinds of shift: from a π bond to an adjacent bond, from a π bond to an adjacent atom, and from an atom's lone pair to an adjacent bond. Movement of a single electron uses a half-headed arrow."
+    },
+    {
+     "type": "formula",
+     "label": "Examples",
+     "text": "HO⁻ + CH₃–Br → CH₃OH + Br⁻   (movement of an electron pair)\nCH₃–Cl → •CH₃ + •Cl   (half arrows: one electron each)"
+    }
+   ]
+  },
+  {
+   "id": "inductive",
+   "title": "Electron Displacement Effects: the Inductive Effect",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**12.7.4** Electrons in an organic molecule can be displaced by a substituent atom or group, or when an attacking reagent is present. Displacement caused by a substituent gives **permanent** polarity — the [[inductive]] and the [[resonance-effect]]. A **temporary** displacement in the presence of a reagent is the [[electromeric]] (polarisability effect)."
+    },
+    {
+     "type": "p",
+     "text": "**12.7.5** In a covalent bond between atoms of different electronegativity the electron density lies towards the more electronegative atom, so the bond is polar. In chloroethane C1 of the C–Cl bond is partly positive (δ+) and Cl partly negative (δ−). The δ+ C1 pulls the electrons of the C1–C2 bond towards itself, so C2 becomes slightly positive (δδ+). Polarity passed on in this way along σ bonds is the [[inductive]]. It weakens rapidly as the number of bonds grows and is negligible after three bonds."
+    },
+    {
+     "type": "formula",
+     "label": "Inductive effect in chloroethane",
+     "text": "δδ+          δ+         δ−\nCH₃ ——→ CH₂ ——→ Cl\n  2             1"
+    },
+    {
+     "type": "p",
+     "text": "Compared with hydrogen, substituents fall into two groups. **Electron-withdrawing (−I)**: halogens, nitro (–NO₂), cyano (–CN), carboxy (–COOH), ester (–COOR), aryloxy (–OAr, e.g. –OC₆H₅). **Electron-donating (+I)**: alkyl groups such as methyl (–CH₃) and ethyl (–CH₂CH₃)."
+    },
+    {
+     "type": "anim",
+     "name": "inductive-acid",
+     "title": "Inductive effect and acid strength",
+     "caption": "Choose a series: number of chlorines, distance of the chlorine, or alkyl groups. The pKa bars show −I groups strengthening the acid and +I groups weakening it."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 12.14",
+     "text": "More polar bond: (a) of H₃C–H and H₃C–Br, C–Br, because Br is more electronegative than H; (b) of H₃C–NH₂ and H₃C–OH, C–O; (c) of H₃C–OH and H₃C–SH, C–O."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 12.15",
+     "text": "In CH₃CH₂CH₂Br, which C–C bond feels the inductive effect least? The effect fades with the number of bonds, so the C2–C3 bond, farthest from Br. (The book also numbers this example 12.14.)"
+    },
+    {
+     "type": "note",
+     "kind": "exam",
+     "label": "Exam tip",
+     "text": "Exercise 12.17: (a) Cl₃CCOOH > Cl₂CHCOOH > ClCH₂COOH — the −I effect of each Cl spreads the negative charge of the carboxylate ion and stabilises it. (b) CH₃CH₂COOH > (CH₃)₂CHCOOH > (CH₃)₃C·COOH — the +I effect of alkyl groups concentrates the charge and makes the ion less stable."
+    }
+   ]
+  },
+  {
+   "id": "resonance",
+   "title": "Resonance Structures and the Resonance Effect",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**12.7.6** The properties of many compounds cannot be explained by a single Lewis structure. Benzene's ring is drawn with alternating C–C and C=C bonds, which would mean two bond lengths. Experiments show that all six C–C bonds of benzene have the same length, 139 pm — between a C–C single bond (154 pm) and a C=C double bond (134 pm)."
+    },
+    {
+     "type": "p",
+     "text": "By [[resonance]] theory (Chapter 4) the real structure of benzene is neither of the two equal-energy structures I and II; it is their **resonance hybrid**. **The contributing structures are entirely hypothetical; none of them exists on its own.** The more stable a structure, the more the real molecule resembles it. Nitromethane (CH₃NO₂) also has two structures; both its N–O bonds are found to be equally long — between an N–O single bond and an N=O double bond."
+    },
+    {
+     "type": "p",
+     "text": "The real molecule (the hybrid) has lower energy than any contributing structure. The difference between the energy of the lowest-energy structure and that of the real molecule is the resonance stabilisation energy or [[resonance-energy]]. The more contributing structures, the larger the resonance energy; resonance matters most when the structures have equal energy."
+    },
+    {
+     "type": "p",
+     "text": "Rules for writing resonance structures:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Nuclei stay in the same positions and the number of unpaired electrons stays the same in all structures.",
+      "A structure with more covalent bonds is more stable.",
+      "A structure in which every atom (except hydrogen) has an octet is more stable.",
+      "A structure with less separation of positive and negative charge is more stable.",
+      "Positive charge on the less electronegative atom and negative charge on the more electronegative atom gives a more stable structure.",
+      "Spreading out charge increases stability."
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 12.16",
+     "text": "The two resonance structures of CH₃COO⁻: CH₃–C(=O)–O⁻ ↔ CH₃–C(–O⁻)=O. Curved arrows go from a lone pair of the negative oxygen to the C–O bond and from the C=O π electrons onto oxygen. The two structures have equal energy, so both C–O bonds are equally long."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 12.17",
+     "text": "Three structures of CH₂=CH–CHO: I — CH₂=CH–CH=O (no charges); II — ⁺CH₂–CH=CH–O⁻ (positive on carbon, negative on oxygen); III — ⁻CH₂–CH=CH–O⁺ (negative on carbon, positive on oxygen). Stability I > II > III: I has more covalent bonds, full octets and no charge separation; III puts the charges on the wrong atoms, so its energy is very high."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 12.18",
+     "text": "For CH₃COOCH₃, structures I (positive carbon, negative oxygen) and II (positive methoxy oxygen) contribute little to the real structure, because both separate charges and in I the carbon lacks an octet."
+    },
+    {
+     "type": "p",
+     "text": "**12.7.7** Polarity produced in a molecule by the interaction of two π bonds, or of a π bond with a lone pair on a nearby atom, is the [[resonance-effect]] (R or mesomeric, M effect). It is transmitted along the whole chain and has two kinds."
+    },
+    {
+     "type": "p",
+     "text": "**(i) +R effect:** when electrons are pushed into a [[conjugated]], electron density rises at certain positions. In aniline the NH₂ lone pair moves into the ring and negative charge appears at the ortho and para carbons. +R groups: halogens, –OH, –OR, –OCOR, –NH₂, –NHR, –NR₂, –NHCOR. **(ii) −R effect:** the substituent pulls π electrons towards itself. In nitrobenzene positive charge appears at the ortho and para carbons. −R groups: –COOH, –CHO, >C=O, –CN, –NO₂."
+    },
+    {
+     "type": "p",
+     "text": "Compounds with alternating single and double bonds, such as buta-1,3-diene, aniline and nitrobenzene, are conjugated. In them the shift of π electrons makes the molecule polar."
+    },
+    {
+     "type": "anim",
+     "name": "resonance-stepper",
+     "title": "Stepping through resonance structures",
+     "caption": "Pick a molecule and press Next to move from one structure to the next; bonds and charges that change are highlighted."
+    }
+   ]
+  },
+  {
+   "id": "electromeric",
+   "title": "Electromeric Effect, Hyperconjugation and Types of Reactions",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**12.7.8** The [[electromeric]] (E effect) is temporary. It is seen only in compounds with a double or triple bond, and only when an attacking reagent is present: the π electron pair of the multiple bond moves completely onto one atom. When the reagent is removed the electrons return."
+    },
+    {
+     "type": "list",
+     "items": [
+      "**+E effect:** the π electrons move to the atom the reagent attacks, e.g. when H⁺ adds to >C=C<: >C=C< + H⁺ → >C⁺–C(H)<.",
+      "**−E effect:** the π electrons move away from the attacked atom to the other one, e.g. on attack by ⁻CN: >C=C< + ⁻CN → >C(CN)–C⁻<."
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "remember",
+     "label": "Remember",
+     "text": "When the inductive and electromeric effects act in opposite directions, the electromeric effect wins."
+    },
+    {
+     "type": "p",
+     "text": "**12.7.9** [[hyperconjugation]] is a general stabilising interaction. The σ electrons of a C–H bond on the carbon next to a π bond, or next to the empty p orbital of a carbocation, spread into that π bond or empty p orbital. It is a permanent effect."
+    },
+    {
+     "type": "p",
+     "text": "In the ethyl cation (CH₃CH₂⁺) the positive carbon has an empty p orbital. When one of the three C–H bonds of the methyl group lines up with it, its σ electrons can partly flow into the empty orbital. This spreads the positive charge and stabilises the cation. The more alkyl groups on the positive carbon, the more hyperconjugation and the greater the stability."
+    },
+    {
+     "type": "formula",
+     "label": "Carbocation stability",
+     "text": "(CH₃)₃C⁺ > (CH₃)₂CH⁺ > CH₃CH₂⁺ > CH₃⁺"
+    },
+    {
+     "type": "p",
+     "text": "Hyperconjugation is also seen in alkenes and alkylarenes; in propene the C–H electrons of CH₃ spread into the C=C. It can be described as resonance among structures in which a C–H bond is partly ionised; in those structures there is no bond between C and H, so it is also called **no-bond resonance**."
+    },
+    {
+     "type": "anim",
+     "name": "hyperconj",
+     "title": "Hyperconjugation and carbocation stability",
+     "caption": "Pick a carbocation; the α C–H bonds that can overlap with the empty p orbital light up, and their number gives the stability order."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 12.19",
+     "text": "(CH₃)₃C⁺ is more stable than CH₃CH₂⁺ because it has 9 C–H bonds available for hyperconjugation, against only 3 in CH₃CH₂⁺. In CH₃⁺ the empty 2p orbital is perpendicular to the plane of the C–H bonds, so they cannot overlap; CH₃⁺ has no hyperconjugation and is the least stable."
+    },
+    {
+     "type": "p",
+     "text": "**12.7.10 Types of organic reactions.** Organic reactions fall into four classes (details in Chapter 13 and Class 12):"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Type",
+      "What happens",
+      "Example (Exercise 12.14)"
+     ],
+     "rows": [
+      [
+       "Substitution",
+       "one atom or group replaces another",
+       "CH₃CH₂Br + HS⁻ → CH₃CH₂SH + Br⁻"
+      ],
+      [
+       "Addition",
+       "a reagent adds across a multiple bond",
+       "(CH₃)₂C=CH₂ + HCl → (CH₃)₂CCl–CH₃"
+      ],
+      [
+       "Elimination",
+       "groups leave two neighbouring carbons, forming a multiple bond",
+       "CH₃CH₂Br + HO⁻ → CH₂=CH₂ + H₂O + Br⁻"
+      ],
+      [
+       "Rearrangement",
+       "the carbon skeleton rearranges",
+       "(CH₃)₃C–CH₂OH + HBr → (CH₃)₂CBr–CH₂CH₃ + H₂O"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "kind": "warn",
+     "label": "Careful",
+     "text": "The book prints the product of Exercise 12.14(d) as (CH₃)₃CBrCH₂CH₂CH₃; the correct five-carbon product is (CH₃)₂CBr–CH₂CH₃ (2-bromo-2-methylbutane). A methyl shift turns the primary carbocation into a tertiary one."
+    }
+   ]
+  },
+  {
+   "id": "purification",
+   "title": "12.8 Methods of Purification of Organic Compounds",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Organic compounds taken from nature or made in the laboratory are not completely pure. The method is chosen by the properties of the compound and the impurity: (i) [[sublimation]], (ii) [[crystallisation]], (iii) [[distillation]], (iv) [[extraction]] and (v) [[chromatography]]. A pure compound has a sharp, definite melting and boiling point; today purity is checked by chromatography and spectroscopy."
+    },
+    {
+     "type": "p",
+     "text": "**12.8.1 Sublimation.** Some solids turn straight into vapour on heating, without melting. A sublimable compound is separated in this way from impurities that do not sublime."
+    },
+    {
+     "type": "p",
+     "text": "**12.8.2 Crystallisation** is the most common way to purify a solid organic compound. A solvent is chosen in which the compound is sparingly soluble at room temperature but quite soluble when hot. A hot saturated solution of the impure compound is cooled slowly, the pure compound crystallises, and the crystals are filtered off; impurities stay in solution. Coloured impurities are adsorbed on activated charcoal. If compound and impurity have similar solubilities, repeated crystallisation is needed."
+    },
+    {
+     "type": "p",
+     "text": "**12.8.3 Distillation** separates liquids whose boiling points differ enough, or frees a volatile liquid from non-volatile impurities. On heating, the lower-boiling liquid boils first; its vapour is condensed in a condenser and collected separately. Example: chloroform (b.p. 334 K) and aniline (b.p. 457 K)."
+    },
+    {
+     "type": "p",
+     "text": "**Fractional distillation:** if the boiling points are close, both vapours come over together. Then [[fractional]] is used: the vapour passes through a fractionating column before the condenser. In the column, rising vapour and falling liquid exchange heat again and again, and the vapour reaching the top is almost pure more-volatile liquid. Each condensation–vaporisation stage is one theoretical plate; commercial columns with 100 plates are available. In petroleum refining, fractional distillation separates the components of crude oil."
+    },
+    {
+     "type": "p",
+     "text": "**Distillation under reduced pressure:** used for liquids with very high boiling points or that decompose below their boiling point — [[reduced-pressure]]. A liquid boils when its vapour pressure equals the pressure on its surface; lowering that pressure with a vacuum pump or water pump lowers the boiling point. In the soap industry glycerol is recovered from spent lye this way."
+    },
+    {
+     "type": "p",
+     "text": "**Steam distillation:** for substances that are steam-volatile and immiscible with water — [[steam-distillation]]. Steam from a separate flask is passed through the mixture, and water and the substance distil together. The mixture boils when the vapour pressure of the liquid (p₁) plus that of water (p₂) equals atmospheric pressure. Because of p₁, p₂ need only be less than atmospheric pressure, so the mixture boils below 373 K. The liquid is separated from the water in the distillate with a separating funnel; aniline is obtained from an aniline–water mixture in this way."
+    },
+    {
+     "type": "formula",
+     "label": "Condition for steam distillation",
+     "text": "p = p₁ + p₂ = atmospheric pressure"
+    },
+    {
+     "type": "p",
+     "text": "**12.8.4 Differential extraction.** If an organic compound is in water, an organic solvent that does not mix with water and dissolves the compound better is added and shaken in a separating funnel. Two layers form and the compound passes into the organic layer; the layers are separated and the solvent is distilled or evaporated to recover the compound. If the compound is poorly soluble, **continuous extraction** is used, reusing the same solvent again and again."
+    },
+    {
+     "type": "anim",
+     "name": "purify-picker",
+     "title": "Which purification method?",
+     "caption": "Pick a mixture to see the right method; in Steam mode change the temperature to see when p₁ + p₂ for aniline–water reaches 760 mm Hg."
+    },
+    {
+     "type": "note",
+     "kind": "try",
+     "label": "Try it yourself",
+     "text": "Exercise 12.27: calcium sulphate and camphor — camphor sublimes and CaSO₄ does not, so use sublimation. Exercise 12.19: two solids with different solubilities in the same solvent — fractional (repeated) crystallisation."
+    }
+   ]
+  },
+  {
+   "id": "chromatography",
+   "title": "12.8.5 Chromatography",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "[[chromatography]] is a very important technique for separating mixtures, purifying compounds and checking purity. The name comes from the Greek \"chroma\" (colour), since it was first used to separate coloured plant pigments. The mixture is applied to a [[stationary]] (solid or liquid), and a solvent, a mixture of solvents or a gas — the [[mobile]] — flows through it. The components move at different rates and separate."
+    },
+    {
+     "type": "p",
+     "text": "By principle there are two classes: (a) **adsorption chromatography** and (b) **partition chromatography**. Adsorption chromatography relies on different compounds being adsorbed to different extents on an adsorbent (silica gel or alumina). As the mobile phase flows, the components move different distances through the stationary phase. It has two forms: column chromatography and thin-layer chromatography."
+    },
+    {
+     "type": "p",
+     "text": "**Column chromatography:** a column of adsorbent is packed in a glass tube fitted with a stopcock. The mixture is put on top and a suitable eluent is allowed to flow slowly. The less strongly adsorbed component moves down first; the more strongly adsorbed one lags behind."
+    },
+    {
+     "type": "p",
+     "text": "**Thin-layer chromatography (TLC):** a glass plate is coated with a thin layer (about 0.2 mm) of silica gel or alumina — the chromaplate. A spot of the mixture is placed about 2 cm above the lower edge, and the plate stands in the eluent inside a closed jar. As the eluent rises, components travel different distances according to how strongly they are adsorbed. Their movement is expressed by the [[rf]] value."
+    },
+    {
+     "type": "formula",
+     "label": "Retardation factor",
+     "text": "R_{f} = distance moved by the substance from the base line (x) ÷ distance moved by the solvent from the base line (y)"
+    },
+    {
+     "type": "p",
+     "text": "Coloured compounds are seen directly. Colourless but fluorescent ones show up under ultraviolet light. If the plate is kept in a closed jar with iodine crystals, colourless components absorb iodine and appear as brown spots. Sometimes a reagent is sprayed, e.g. ninhydrin for amino acids."
+    },
+    {
+     "type": "p",
+     "text": "**(b) Partition chromatography:** the components are continuously distributed (partitioned) between the stationary and mobile phases. **Paper chromatography** is an example: water trapped in the pores of special chromatography paper acts as the stationary phase. A spot of the mixture is put near the bottom and the paper hangs in the solvent; as the solvent rises by capillary action the components travel different distances. The developed paper is a chromatogram."
+    },
+    {
+     "type": "anim",
+     "name": "tlc-rf",
+     "title": "Thin-layer chromatography and Rf",
+     "caption": "Press Run and watch the solvent rise; Rf is worked out from each spot's distance x and the solvent distance y. Change the eluent and see how Rf changes."
+    },
+    {
+     "type": "note",
+     "kind": "remember",
+     "label": "Remember",
+     "text": "A more strongly adsorbed component travels less, so its Rf is smaller. Rf is always between 0 and 1 and has no unit."
+    }
+   ]
+  },
+  {
+   "id": "qualitative",
+   "title": "12.9 Qualitative Analysis of Organic Compounds",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "The main elements of organic compounds are carbon and hydrogen; oxygen, nitrogen, sulphur, halogens and phosphorus may also be present. Tests confirm which elements are there."
+    },
+    {
+     "type": "p",
+     "text": "**12.9.1 Carbon and hydrogen.** Heating the compound with copper(II) oxide turns carbon into CO₂ and hydrogen into water. CO₂ turns lime water milky, and water turns white anhydrous copper sulphate blue."
+    },
+    {
+     "type": "formula",
+     "label": "Test for C and H",
+     "text": "C + 2CuO → 2Cu + CO₂\n2H + CuO → Cu + H₂O\nCO₂ + Ca(OH)₂ → CaCO₃↓ + H₂O\n5H₂O + CuSO₄ (white) → CuSO₄·5H₂O (blue)"
+    },
+    {
+     "type": "p",
+     "text": "**12.9.2 Other elements.** Nitrogen, sulphur, halogens and phosphorus are detected by [[lassaigne]]. Fusing the compound with sodium metal converts the covalently bound elements into ionic compounds. The fused mass boiled with water gives Lassaigne's extract, the [[sodium-fusion]]."
+    },
+    {
+     "type": "formula",
+     "label": "Sodium fusion",
+     "text": "Na + C + N → NaCN\n2Na + S → Na₂S\nNa + X → NaX   (X = Cl, Br or I)"
+    },
+    {
+     "type": "p",
+     "text": "**(A) Nitrogen:** boiling the extract with ferrous sulphate and acidifying with concentrated sulphuric acid gives a [[prussian-blue]] colour. NaCN forms sodium hexacyanoferrate(II) with FeSO₄; on boiling some Fe²⁺ is oxidised to Fe³⁺, which reacts with the hexacyanoferrate(II) to give blue iron(III) hexacyanoferrate(II)."
+    },
+    {
+     "type": "formula",
+     "label": "Test for nitrogen",
+     "text": "6CN⁻ + Fe²⁺ → [Fe(CN)₆]⁴⁻\n3[Fe(CN)₆]⁴⁻ + 4Fe³⁺ → Fe₄[Fe(CN)₆]₃·xH₂O (Prussian blue)"
+    },
+    {
+     "type": "p",
+     "text": "**(B) Sulphur:** (a) acidifying the extract with acetic acid and adding lead acetate gives a black precipitate of lead sulphide (PbS). (b) Adding sodium nitroprusside gives a violet colour. If both nitrogen and sulphur are present, sodium thiocyanate (NaSCN) forms; the nitrogen test then gives a blood-red colour instead of blue, because there is no free cyanide ion. With excess sodium the thiocyanate breaks down into cyanide and sulphide, and the usual tests work."
+    },
+    {
+     "type": "formula",
+     "label": "Test for sulphur",
+     "text": "S²⁻ + Pb²⁺ → PbS (black)\nS²⁻ + [Fe(CN)₅NO]²⁻ → [Fe(CN)₅NOS]⁴⁻ (violet)\nNa + C + N + S → NaSCN;  Fe³⁺ + SCN⁻ → [Fe(SCN)]²⁺ (blood red)\nNaSCN + 2Na → NaCN + Na₂S"
+    },
+    {
+     "type": "p",
+     "text": "**(C) Halogens:** the extract is acidified with nitric acid and silver nitrate is added. A white precipitate soluble in ammonium hydroxide shows chlorine; a pale yellow precipitate sparingly soluble in ammonia shows bromine; a yellow precipitate insoluble in ammonia shows iodine (X⁻ + Ag⁺ → AgX). If nitrogen or sulphur is also present, the extract is first boiled with concentrated nitric acid to destroy cyanide and sulphide, which would otherwise interfere with the silver nitrate test."
+    },
+    {
+     "type": "p",
+     "text": "**(D) Phosphorus:** heating the compound with an oxidising agent (such as sodium peroxide) oxidises phosphorus to phosphate. Boiling the solution with nitric acid and adding ammonium molybdate gives a yellow colour or precipitate (ammonium phosphomolybdate)."
+    },
+    {
+     "type": "formula",
+     "label": "Test for phosphorus",
+     "text": "Na₃PO₄ + 3HNO₃ → H₃PO₄ + 3NaNO₃\nH₃PO₄ + 12(NH₄)₂MoO₄ + 21HNO₃ → (NH₄)₃PO₄·12MoO₃ + 21NH₄NO₃ + 12H₂O"
+    },
+    {
+     "type": "anim",
+     "name": "lassaigne",
+     "title": "Lassaigne's test",
+     "caption": "Choose the element to detect and press Add reagent to add the reagents step by step; see the final colour and the equation."
+    },
+    {
+     "type": "note",
+     "kind": "exam",
+     "label": "Exam tip",
+     "text": "12.25: nitric acid destroys CN⁻ and S²⁻, which would otherwise precipitate AgCN or Ag₂S and mislead. 12.26: fusing with sodium turns covalently bound N, S and X into ions, and only then can ionic tests work. 12.29: in CCl₄ the chlorine is covalently bound and there is no Cl⁻ ion, so AgNO₃ gives no AgCl. 12.31: with H₂SO₄ the lead acetate would give white PbSO₄ and spoil the test, so acetic acid is used."
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "12.10 Quantitative Analysis",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Quantitative analysis finds the percentage by mass of each element in an organic compound. As we learnt in Chapter 1, these percentages give the empirical and molecular formulas."
+    },
+    {
+     "type": "p",
+     "text": "**12.10.1 Carbon and hydrogen.** A known mass of the compound is burnt completely in excess oxygen with copper(II) oxide. The water formed is absorbed in a U-tube of anhydrous calcium chloride and the CO₂ in a U-tube of concentrated potassium hydroxide; the gain in mass of the tubes gives the masses of water and CO₂."
+    },
+    {
+     "type": "formula",
+     "label": "Combustion and calculation",
+     "text": "CₓHᵧ + (x + y/4) O₂ → x CO₂ + (y/2) H₂O\nC % = 12 × m₂ × 100 ÷ (44 × m)\nH % = 2 × m₁ × 100 ÷ (18 × m)\n(m = mass of compound, m₁ = mass of water, m₂ = mass of CO₂)"
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 12.20",
+     "text": "Complete combustion of 0.246 g of an organic compound gave 0.198 g of CO₂ and 0.1014 g of water. C % = 12 × 0.198 × 100 ÷ (44 × 0.246) = 21.95 %; H % = 2 × 0.1014 × 100 ÷ (18 × 0.246) = 4.58 % (the book gives 4.57 %)."
+    },
+    {
+     "type": "p",
+     "text": "**12.10.2 Nitrogen: (i) the [[dumas]].** Heating a nitrogen compound with copper oxide in an atmosphere of CO₂ gives nitrogen gas besides CO₂ and water. Any nitrogen oxides formed are reduced to N₂ over a heated copper gauze. The gases are collected over potassium hydroxide solution (in a nitrometer), which absorbs CO₂, and the volume of N₂ is measured."
+    },
+    {
+     "type": "formula",
+     "label": "Dumas method",
+     "text": "CₓHᵧN_z + (2x + y/2) CuO → x CO₂ + y/2 H₂O + z/2 N₂ + (2x + y/2) Cu\nVolume at STP V = p₁ × V₁ × 273 ÷ (760 × T₁);  p₁ = atmospheric pressure − aqueous tension\nN % = 28 × V × 100 ÷ (22400 × m)"
+    },
+    {
+     "type": "p",
+     "text": "Here p₁ is the true pressure of nitrogen: the [[aqueous-tension]] must be subtracted from the pressure of the gas collected over water. At STP, 22400 mL of N₂ has a mass of 28 g."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 12.21",
+     "text": "In a Dumas determination 0.3 g of compound gave 50 mL of N₂ at 300 K and 715 mm (aqueous tension at 300 K = 15 mm). True pressure = 715 − 15 = 700 mm. Volume at STP = 273 × 700 × 50 ÷ (300 × 760) = 41.9 mL. N % = 28 × 41.9 × 100 ÷ (22400 × 0.3) = 17.46 %."
+    },
+    {
+     "type": "p",
+     "text": "**(ii) [[kjeldahl]].** Heating the compound with concentrated sulphuric acid (with a little CuSO₄) turns its nitrogen into ammonium sulphate. Heating the mixture with NaOH releases NH₃, which is absorbed in a known volume of standard H₂SO₄. The acid left over is titrated with standard alkali to find how much acid reacted with NH₃. 1000 mL of 1 M NH₃ contains 17 g NH₃, i.e. 14 g N."
+    },
+    {
+     "type": "formula",
+     "label": "Kjeldahl's method",
+     "text": "organic compound + H₂SO₄ → (NH₄)₂SO₄ —(2NaOH)→ Na₂SO₄ + 2NH₃ + 2H₂O\n2NH₃ + H₂SO₄ → (NH₄)₂SO₄\nN % = 1.4 × M × 2(V − V₁/2) ÷ m\n(V = volume of M molar H₂SO₄, V₁ = volume of M molar NaOH that neutralises the leftover acid, in mL)"
+    },
+    {
+     "type": "note",
+     "kind": "warn",
+     "label": "Careful",
+     "text": "Kjeldahl's method does not work for compounds with nitro or azo (–N=N–) groups or with nitrogen in a ring (such as pyridine), because that nitrogen is not converted to ammonium sulphate."
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 12.22",
+     "text": "In Kjeldahl's method the NH₃ from 0.5 g of a compound neutralises 10 mL of 1 M H₂SO₄. 10 mL of 1 M H₂SO₄ ≡ 20 mL of 1 M NH₃. Mass of nitrogen = 14 × 20 ÷ 1000 g. N % = 14 × 20 × 100 ÷ (1000 × 0.5) = 56.0 %."
+    },
+    {
+     "type": "p",
+     "text": "**12.10.3 Halogens: the [[carius]].** A known mass of the compound is heated in a furnace with fuming nitric acid and silver nitrate in a sealed hard-glass tube, the Carius tube. Carbon and hydrogen become CO₂ and water; the halogen forms silver halide (AgX), which is filtered, washed, dried and weighed."
+    },
+    {
+     "type": "formula",
+     "label": "Carius method: halogen",
+     "text": "X % = atomic mass of X × m₁ × 100 ÷ (molar mass of AgX × m)\n(m₁ = mass of AgX)"
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 12.23",
+     "text": "In a Carius determination 0.15 g of compound gave 0.12 g of AgBr. Molar mass of AgBr = 108 + 80 = 188 g mol⁻¹. Br % = 80 × 0.12 × 100 ÷ (188 × 0.15) = 34.04 %. (The book misprints this example as 12.33.)"
+    },
+    {
+     "type": "p",
+     "text": "**12.10.4 Sulphur.** Heating the compound in a Carius tube with sodium peroxide or fuming nitric acid turns sulphur into sulphuric acid. Barium chloride then precipitates barium sulphate, which is filtered, washed, dried and weighed. 1 mol BaSO₄ = 233 g contains 32 g of sulphur."
+    },
+    {
+     "type": "formula",
+     "label": "Sulphur",
+     "text": "S % = 32 × m₁ × 100 ÷ (233 × m)   (m₁ = mass of BaSO₄)"
+    },
+    {
+     "type": "note",
+     "kind": "example",
+     "label": "Example 12.24",
+     "text": "0.157 g of compound gave 0.4813 g of BaSO₄. Molar mass of BaSO₄ = 137 + 32 + 64 = 233 g mol⁻¹. S % = 32 × 0.4813 × 100 ÷ (233 × 0.157) = 42.10 %."
+    },
+    {
+     "type": "p",
+     "text": "**12.10.5 Phosphorus.** Heating the compound with fuming nitric acid turns phosphorus into phosphoric acid. With ammonia and ammonium molybdate it is precipitated as ammonium phosphomolybdate, (NH₄)₃PO₄·12MoO₃ (1 mol = 1877 g); or with magnesia mixture it gives MgNH₄PO₄, which on ignition is weighed as Mg₂P₂O₇ (222 g mol⁻¹)."
+    },
+    {
+     "type": "formula",
+     "label": "Phosphorus",
+     "text": "P % = 31 × m₁ × 100 ÷ (1877 × m)   [(NH₄)₃PO₄·12MoO₃]\nP % = 62 × m₁ × 100 ÷ (222 × m)   [Mg₂P₂O₇]"
+    },
+    {
+     "type": "p",
+     "text": "**12.10.6 Oxygen.** Usually the percentage of oxygen is found by subtracting the sum of the other percentages from 100. To measure it directly, the compound is decomposed by heating in nitrogen; the gases are passed over red-hot coke at 1373 K, which turns all oxygen into CO. The gas then passes over warm iodine pentoxide (I₂O₅), which oxidises CO to CO₂. Combining the two equations, each mole of O₂ gives 2 mol CO₂, i.e. 32 g O₂ gives 88 g CO₂."
+    },
+    {
+     "type": "formula",
+     "label": "Oxygen",
+     "text": "2C + O₂ → 2CO (1373 K) ] × 5\nI₂O₅ + 5CO → I₂ + 5CO₂ ] × 2\nO % = 32 × m₁ × 100 ÷ (88 × m)   (m₁ = mass of CO₂)"
+    },
+    {
+     "type": "p",
+     "text": "Today carbon, hydrogen and nitrogen are measured quickly from a very small amount (1–3 mg) of compound with an automatic **CHN elemental analyser**."
+    },
+    {
+     "type": "anim",
+     "name": "quant-calc",
+     "title": "Quantitative analysis calculator",
+     "caption": "Choose a method and change the masses or volumes; Book example loads the book's worked values and every step of the calculation is shown."
+    },
+    {
+     "type": "note",
+     "kind": "try",
+     "label": "Try it yourself",
+     "text": "12.32: burning 0.20 g of a compound with 69 % C and 4.8 % H gives CO₂ = 0.69 × 0.20 × 44 ÷ 12 = 0.506 g and H₂O = 0.048 × 0.20 × 18 ÷ 2 = 0.0864 g. 12.33: 1.4 × 0.5 × 2 × (50 − 60/2) ÷ 0.50 = 56.0 % N. 12.34: Cl % = 35.5 × 0.5740 × 100 ÷ (143.5 × 0.3780) = 37.57 %. 12.35: S % = 32 × 0.668 × 100 ÷ (233 × 0.468) = 19.60 %. Check them in the calculator."
+    }
+   ]
+  }
+ ],
+ "summary": [
+  "Organic compounds are held together by covalent bonds. Carbon shows sp³, sp² and sp hybridisation, giving tetrahedral methane, planar ethene and linear ethyne. More s character means shorter, stronger bonds.",
+  "Sideways overlap of parallel p orbitals gives the π bond; it blocks free rotation and is a reactive centre.",
+  "Structures are written as complete, condensed or bond-line formulas; wedges and dashes show 3-D shape.",
+  "Organic compounds are classified by structure or functional group; compounds with the same functional group form a homologous series whose members differ by –CH₂–.",
+  "An IUPAC name has a parent chain, prefixes and a suffix; follow the rules of lowest locants, alphabetical order and functional-group priority.",
+  "Isomerism is structural (chain, position, functional group, metamerism) or stereo (geometrical, optical).",
+  "Heterolysis gives carbocations or carbanions, homolysis gives free radicals; for both cations and radicals stability is 3° > 2° > 1° > methyl.",
+  "Reagents are nucleophiles (electron-pair donors) or electrophiles (electron-pair acceptors); the inductive, resonance, electromeric and hyperconjugation effects shift electron density and control reactivity.",
+  "Organic reactions are of four kinds: substitution, addition, elimination and rearrangement.",
+  "Purification: sublimation, crystallisation, distillation (simple, fractional, reduced pressure, steam), differential extraction and chromatography (adsorption and partition; Rf = x ÷ y).",
+  "C and H are detected by heating with CuO; N, S and halogens by Lassaigne's test.",
+  "Quantitative analysis: C, H — combustion (Liebig); N — Dumas or Kjeldahl; halogens and S — Carius; P — phosphomolybdate or Mg₂P₂O₇; O — by difference."
+ ]
+}

@@ -1,0 +1,246 @@
+{
+ "questions": [
+  {
+   "q": "Hydrogen's electronic configuration matches the outer configuration of which group?",
+   "options": [
+    "Alkali metals (ns¹)",
+    "Halogens (ns²np⁵)",
+    "Noble gases (ns²np⁶)",
+    "Alkaline earth metals (ns²)"
+   ],
+   "answer": 0,
+   "explain": "Hydrogen is 1s¹: one outer electron, like ns¹ of the alkali metals. Its likeness to the halogens is being one electron short of a noble-gas configuration."
+  },
+  {
+   "q": "The H⁺ ion does not exist free because",
+   "options": [
+    "it is extremely small (about 1.5 × 10⁻³ pm)",
+    "it is radioactive",
+    "its ionisation enthalpy is low",
+    "it has two electrons"
+   ],
+   "answer": 0,
+   "explain": "H⁺ is a bare proton, far smaller than ordinary atoms (50–200 pm), so it is always attached to another molecule (e.g. H₃O⁺)."
+  },
+  {
+   "q": "What is the ionisation enthalpy of hydrogen?",
+   "options": [
+    "520 kJ mol⁻¹",
+    "1312 kJ mol⁻¹",
+    "1680 kJ mol⁻¹",
+    "435.88 kJ mol⁻¹"
+   ],
+   "answer": 1,
+   "explain": "H: 1312 kJ mol⁻¹, far above Li (520) and close to F (1680). 435.88 kJ mol⁻¹ is the H–H bond dissociation enthalpy."
+  },
+  {
+   "q": "Which isotope of hydrogen is radioactive?",
+   "options": [
+    "Protium",
+    "Deuterium",
+    "Tritium",
+    "All three"
+   ],
+   "answer": 2,
+   "explain": "Only tritium (³H) is radioactive: it emits low-energy β⁻ particles with a half-life of 12.33 years."
+  },
+  {
+   "q": "What is a mixture of CO and H₂ called?",
+   "options": [
+    "Producer gas",
+    "Water gas or syngas",
+    "Natural gas",
+    "Coal gas"
+   ],
+   "answer": 1,
+   "explain": "CO + H₂ is water gas; because it is used to synthesise methanol and hydrocarbons it is also called synthesis gas or syngas."
+  },
+  {
+   "q": "Which is the water-gas shift reaction?",
+   "options": [
+    "C + H₂O → CO + H₂",
+    "CO + H₂O → CO₂ + H₂",
+    "CH₄ + H₂O → CO + 3H₂",
+    "CO + 2H₂ → CH₃OH"
+   ],
+   "answer": 1,
+   "explain": "At 673 K over an iron chromate catalyst CO reacts with steam to give extra H₂; the CO₂ is removed with sodium arsenite."
+  },
+  {
+   "q": "Where does most industrial dihydrogen (about 77%) come from today?",
+   "options": [
+    "Petrochemicals",
+    "Coal",
+    "Electrolysis of aqueous solutions",
+    "Zn and acid"
+   ],
+   "answer": 0,
+   "explain": "About 77% from petrochemicals, 18% from coal, 4% from electrolysis and 1% from other sources."
+  },
+  {
+   "q": "Dihydrogen is fairly unreactive at ordinary temperatures because",
+   "options": [
+    "the H–H bond dissociation enthalpy is very high",
+    "it is insoluble in water",
+    "its density is very low",
+    "it has no electrons"
+   ],
+   "answer": 0,
+   "explain": "The H–H bond (435.88 kJ mol⁻¹) is the strongest single bond between two atoms of an element; even at 2000 K only 0.081% dissociates."
+  },
+  {
+   "q": "Which of these is an electron-deficient hydride?",
+   "options": [
+    "CH₄",
+    "B₂H₆",
+    "NH₃",
+    "NaH"
+   ],
+   "answer": 1,
+   "explain": "B₂H₆, the hydride of group 13 boron, has too few electrons for a normal Lewis structure; it is a Lewis acid. CH₄ is electron-precise, NH₃ electron-rich, NaH ionic."
+  },
+  {
+   "q": "In the electrolysis of molten NaH, where is H₂ set free?",
+   "options": [
+    "At the anode",
+    "At the cathode",
+    "At both electrodes",
+    "No H₂ is formed"
+   ],
+   "answer": 0,
+   "explain": "In NaH hydrogen is present as H⁻; the anion moves to the anode: 2H⁻ → H₂ + 2e⁻. This proves the H⁻ ion exists."
+  },
+  {
+   "q": "Hydrides such as LaH₂.₈₇ and PdH₀.₆–₀.₈ are called",
+   "options": [
+    "ionic hydrides",
+    "electron-rich hydrides",
+    "non-stoichiometric (metallic) hydrides",
+    "covalent hydrides"
+   ],
+   "answer": 2,
+   "explain": "In the metallic hydrides of d- and f-block metals the H : metal ratio is not a whole number; the law of constant composition does not hold."
+  },
+  {
+   "q": "What is the H–O–H bond angle of water in the gas phase?",
+   "options": [
+    "109.5°",
+    "104.5°",
+    "94.8°",
+    "120°"
+   ],
+   "answer": 1,
+   "explain": "The water molecule is bent: 104.5°, O–H 95.7 pm. 94.8° is the O–O–H angle of gaseous H₂O₂."
+  },
+  {
+   "q": "Ice floats on water because",
+   "options": [
+    "hydrogen bonding gives an open structure with large holes, so ice is less dense",
+    "the molecules are packed more closely in ice",
+    "ice contains trapped air",
+    "ice is made of D₂O"
+   ],
+   "answer": 0,
+   "explain": "In ice each O is surrounded tetrahedrally by four O atoms 276 pm away; this open structure makes ice less dense than water."
+  },
+  {
+   "q": "In H₂O + NH₃ ⇌ OH⁻ + NH₄⁺, water acts as",
+   "options": [
+    "an acid",
+    "a base",
+    "an oxidant",
+    "a reductant"
+   ],
+   "answer": 0,
+   "explain": "Water gives a proton to NH₃, so it is an acid. Towards H₂S it is a base: this is the amphoteric nature of water."
+  },
+  {
+   "q": "Boiling removes hardness caused by which salt?",
+   "options": [
+    "CaCl₂",
+    "MgSO₄",
+    "Ca(HCO₃)₂",
+    "CaSO₄"
+   ],
+   "answer": 2,
+   "explain": "Bicarbonates cause temporary hardness: Ca(HCO₃)₂ → CaCO₃↓ + H₂O + CO₂. Chloride and sulphate hardness is permanent."
+  },
+  {
+   "q": "On boiling hard water, what precipitates from Mg(HCO₃)₂?",
+   "options": [
+    "MgCO₃",
+    "Mg(OH)₂",
+    "MgO",
+    "MgSO₄"
+   ],
+   "answer": 1,
+   "explain": "Mg(OH)₂ has a lower solubility product than MgCO₃, so Mg(OH)₂ precipitates: Mg(HCO₃)₂ → Mg(OH)₂↓ + 2CO₂."
+  },
+  {
+   "q": "What is Calgon chemically?",
+   "options": [
+    "Sodium hexametaphosphate, Na₆P₆O₁₈",
+    "Sodium aluminium silicate",
+    "Sodium carbonate",
+    "Calcium hydroxide"
+   ],
+   "answer": 0,
+   "explain": "Calgon holds Ca²⁺/Mg²⁺ in solution as the complex ion [Na₂MP₆O₁₈]²⁻. Sodium aluminium silicate is zeolite."
+  },
+  {
+   "q": "What is the strength of '10 volume' H₂O₂?",
+   "options": [
+    "3.04 g L⁻¹",
+    "30.36 g L⁻¹",
+    "68 g L⁻¹",
+    "303.6 g L⁻¹"
+   ],
+   "answer": 1,
+   "explain": "68 g H₂O₂ → 22.4 L O₂ (STP); 10 L of O₂ needs 68 × 10 / 22.4 = 30.36 g. So 30.36 g L⁻¹ (about 3%)."
+  },
+  {
+   "q": "What is the dihedral angle of H₂O₂ in the gas phase?",
+   "options": [
+    "90.2°",
+    "104.5°",
+    "111.5°",
+    "180°"
+   ],
+   "answer": 2,
+   "explain": "111.5° in the gas and 90.2° in the solid (110 K); the molecule is a non-planar open book."
+  },
+  {
+   "q": "In 2MnO₄⁻ + 6H⁺ + 5H₂O₂ → 2Mn²⁺ + 8H₂O + 5O₂, H₂O₂ acts as",
+   "options": [
+    "an oxidising agent",
+    "a reducing agent",
+    "an acid",
+    "a catalyst"
+   ],
+   "answer": 1,
+   "explain": "The O of H₂O₂ is oxidised from −1 to 0 in O₂ while Mn is reduced from +7 to +2, so H₂O₂ is the reducing agent."
+  },
+  {
+   "q": "What is used as a moderator in nuclear reactors?",
+   "options": [
+    "H₂O₂",
+    "D₂O",
+    "Hard water",
+    "LiH"
+   ],
+   "answer": 1,
+   "explain": "Heavy water (D₂O) slows down neutrons; it is made by exhaustive electrolysis of water."
+  },
+  {
+   "q": "Which fuel releases the most energy per gram on burning?",
+   "options": [
+    "Dihydrogen (143 kJ g⁻¹)",
+    "LPG (53 kJ g⁻¹)",
+    "Methane (53 kJ g⁻¹)",
+    "Octane (47 kJ g⁻¹)"
+   ],
+   "answer": 0,
+   "explain": "Per gram H₂ gives about three times as much as octane; but per litre gaseous H₂ gives only 12 kJ, so storage is the main problem."
+  }
+ ]
+}

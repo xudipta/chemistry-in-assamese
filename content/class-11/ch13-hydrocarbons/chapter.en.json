@@ -1,0 +1,1719 @@
+{
+  "id": "class-11/ch13-hydrocarbons",
+  "class": 11,
+  "number": 13,
+  "title": {
+    "as": "হাইড্ৰ'কাৰ্বন",
+    "en": "Hydrocarbons"
+  },
+  "scripts": [
+    "anim.js"
+  ],
+  "goals": [
+    "Classify hydrocarbons and name them by the IUPAC system",
+    "Recognise structural isomers of alkanes, alkenes, alkynes and aromatic hydrocarbons and write their structures",
+    "Know how alkanes, alkenes, alkynes and benzene are prepared and how their physical and chemical properties differ",
+    "Understand the conformations of ethane and the geometrical isomerism of alkenes",
+    "Explain the mechanisms of free-radical substitution, electrophilic addition (Markovnikov and the peroxide effect) and electrophilic substitution",
+    "Learn the structure of benzene, aromaticity (Hückel's rule), the directive influence of substituents and the carcinogenic nature of some hydrocarbons"
+  ],
+  "glossary": {
+    "hydrocarbon": {
+      "as": "হাইড্ৰ'কাৰ্বন",
+      "en": "hydrocarbon",
+      "def": "A compound made of carbon and hydrogen only."
+    },
+    "saturated": {
+      "as": "সংপৃক্ত হাইড্ৰ'কাৰ্বন",
+      "en": "saturated hydrocarbon",
+      "def": "A hydrocarbon with only carbon–carbon single bonds (alkanes, cycloalkanes)."
+    },
+    "unsaturated": {
+      "as": "অসংপৃক্ত হাইড্ৰ'কাৰ্বন",
+      "en": "unsaturated hydrocarbon",
+      "def": "A hydrocarbon with at least one C=C or C≡C bond."
+    },
+    "aromatic": {
+      "as": "এৰ'মেটিক হাইড্ৰ'কাৰ্বন",
+      "en": "aromatic hydrocarbon",
+      "def": "A cyclic unsaturated hydrocarbon with the special stability of the benzene ring."
+    },
+    "alkane": {
+      "as": "এলকেন",
+      "en": "alkane",
+      "def": "An open-chain saturated hydrocarbon; general formula CₙH₂ₙ₊₂."
+    },
+    "cycloalkane": {
+      "as": "চাইক্ল'এলকেন",
+      "en": "cycloalkane",
+      "def": "A saturated hydrocarbon whose carbon atoms form a ring of single bonds."
+    },
+    "alkene": {
+      "as": "এলকিন",
+      "en": "alkene",
+      "def": "A hydrocarbon with at least one C=C double bond; general formula CₙH₂ₙ."
+    },
+    "alkyne": {
+      "as": "এলকাইন",
+      "en": "alkyne",
+      "def": "A hydrocarbon with at least one C≡C triple bond; general formula CₙH₂ₙ₋₂."
+    },
+    "homologous": {
+      "as": "সমগনীয় শ্ৰেণী",
+      "en": "homologous series",
+      "def": "A series of compounds with one general formula in which successive members differ by CH₂."
+    },
+    "paraffin": {
+      "as": "পেৰাফিন",
+      "en": "paraffin",
+      "def": "Old name for alkanes (Latin parum = little, affinis = affinity): they are not very reactive."
+    },
+    "chain-isomer": {
+      "as": "শৃংখল সমযোগী",
+      "en": "chain isomers",
+      "def": "Same molecular formula, but a different carbon skeleton (straight or branched)."
+    },
+    "position-isomer": {
+      "as": "অৱস্থান সমযোগী",
+      "en": "position isomers",
+      "def": "Same carbon chain, but the multiple bond or substituent is in a different position."
+    },
+    "alkyl": {
+      "as": "এলকাইল মূলক",
+      "en": "alkyl group",
+      "def": "The group left when one H atom is removed from an alkane (CₙH₂ₙ₊₁–), e.g. –CH₃, –C₂H₅."
+    },
+    "hydrogenation": {
+      "as": "হাইড্ৰ'জেন যোগকৰণ",
+      "en": "hydrogenation",
+      "def": "Adding H₂ to an unsaturated compound in the presence of a Pt, Pd or Ni catalyst."
+    },
+    "wurtz": {
+      "as": "উৰ্টজ বিক্ৰিয়া",
+      "en": "Wurtz reaction",
+      "def": "Reaction of an alkyl halide with sodium in dry ether, giving an alkane with twice the number of carbons."
+    },
+    "decarboxylation": {
+      "as": "কাৰ্বক্সিল অপসাৰণ",
+      "en": "decarboxylation",
+      "def": "Removing CO₂ from the sodium salt of a carboxylic acid to get an alkane with one carbon fewer."
+    },
+    "kolbe": {
+      "as": "ক'ল্বেৰ বিদ্যুৎবিশ্লেষণ",
+      "en": "Kolbe's electrolysis",
+      "def": "Electrolysis of an aqueous Na or K salt of a carboxylic acid; an alkane forms at the anode."
+    },
+    "substitution": {
+      "as": "প্ৰতিস্থাপন বিক্ৰিয়া",
+      "en": "substitution reaction",
+      "def": "A reaction in which one atom or group of a molecule is replaced by another."
+    },
+    "halogenation": {
+      "as": "হেল'জেন যোগকৰণ",
+      "en": "halogenation",
+      "def": "Replacement of H atoms of an alkane by halogen atoms."
+    },
+    "free-radical": {
+      "as": "মুক্ত মূলক",
+      "en": "free radical",
+      "def": "An atom or group with an unpaired electron (e.g. Cl•, •CH₃); very reactive."
+    },
+    "combustion": {
+      "as": "দহন",
+      "en": "combustion",
+      "def": "Burning in air or O₂ to give CO₂ and H₂O with the release of much heat."
+    },
+    "isomerisation": {
+      "as": "সমযোগীকৰণ",
+      "en": "isomerisation",
+      "def": "Conversion of an n-alkane into branched isomers (anhydrous AlCl₃ and HCl)."
+    },
+    "aromatization": {
+      "as": "এৰ'মেটীকৰণ",
+      "en": "aromatization",
+      "def": "Making benzene and its homologues from n-alkanes with six or more carbons (reforming)."
+    },
+    "pyrolysis": {
+      "as": "তাপভঞ্জন (পাইৰ'লাইছিছ)",
+      "en": "pyrolysis (cracking)",
+      "def": "Breaking large alkane molecules into smaller alkanes and alkenes by strong heating."
+    },
+    "conformation": {
+      "as": "অনুৰূপী",
+      "en": "conformation",
+      "def": "The different spatial arrangements produced by rotation about a C–C single bond (rotamers)."
+    },
+    "eclipsed": {
+      "as": "গ্ৰস্ত অনুৰূপী",
+      "en": "eclipsed conformation",
+      "def": "The arrangement in which the H atoms of the two carbons are closest; least stable."
+    },
+    "staggered": {
+      "as": "অনাগ্ৰস্ত অনুৰূপী",
+      "en": "staggered conformation",
+      "def": "The arrangement in which the H atoms are farthest apart; most stable."
+    },
+    "torsional": {
+      "as": "ব্যৱৰ্তিত বিকৃতি",
+      "en": "torsional strain",
+      "def": "The resistance to C–C rotation caused by repulsion between bond electrons on neighbouring carbons."
+    },
+    "sawhorse": {
+      "as": "চ'হৰ্চ অভিক্ষেপ",
+      "en": "sawhorse projection",
+      "def": "A drawing showing the C–C bond as a long slanted line with the bonds of both carbons."
+    },
+    "newman": {
+      "as": "নিউমেন অভিক্ষেপণ",
+      "en": "Newman projection",
+      "def": "A view along the C–C axis: the front carbon is a point, the back carbon a circle."
+    },
+    "dihedral": {
+      "as": "সমতলী কোণ",
+      "en": "dihedral angle",
+      "def": "The angle between a bond on the front carbon and a bond on the back carbon in a Newman projection."
+    },
+    "olefin": {
+      "as": "অলিফিন",
+      "en": "olefin",
+      "def": "Old name for alkenes (oil-forming): ethylene gives an oily liquid with chlorine."
+    },
+    "electrophile": {
+      "as": "ইলেকট্ৰনপ্ৰেমী বিকাৰক",
+      "en": "electrophile",
+      "def": "An electron-seeking (electron-poor) reagent, e.g. H⁺, Br⁺, NO₂⁺."
+    },
+    "geometrical": {
+      "as": "জ্যামিতিক সমযোগিতা",
+      "en": "geometrical isomerism",
+      "def": "Isomerism caused by different spatial arrangements of groups, because rotation about C=C is restricted."
+    },
+    "cis": {
+      "as": "ছিছ সমযোগী",
+      "en": "cis isomer",
+      "def": "The isomer with the two like groups on the same side of the double bond."
+    },
+    "trans": {
+      "as": "ট্ৰেন্স সমযোগী",
+      "en": "trans isomer",
+      "def": "The isomer with the two like groups on opposite sides of the double bond."
+    },
+    "lindlar": {
+      "as": "লিণ্ডলাৰৰ অনুঘটক",
+      "en": "Lindlar's catalyst",
+      "def": "Palladium on charcoal partly deactivated with sulphur compounds or quinoline; reduces alkynes to cis-alkenes."
+    },
+    "dehydrohalogenation": {
+      "as": "ডিহাইড্ৰ'হেল'জেনেছন",
+      "en": "dehydrohalogenation",
+      "def": "Removal of HX from an alkyl halide by heating with alcoholic KOH, giving an alkene."
+    },
+    "beta-elim": {
+      "as": "β-অপসাৰণ বিক্ৰিয়া",
+      "en": "β-elimination reaction",
+      "def": "An elimination in which the H atom leaves from the carbon next to (β to) the carbon carrying the halogen."
+    },
+    "dehalogenation": {
+      "as": "হেল'জেন অপসাৰণ",
+      "en": "dehalogenation",
+      "def": "Removal of the two halogen atoms of a vicinal dihalide by zinc, giving an alkene."
+    },
+    "dehydration": {
+      "as": "এলকহলৰ আম্লিক নিৰুদন",
+      "en": "acidic dehydration of alcohols",
+      "def": "Removal of a water molecule from an alcohol by heating with concentrated H₂SO₄, giving an alkene."
+    },
+    "markovnikov": {
+      "as": "মাৰ্কভনিকভৰ নীতি",
+      "en": "Markovnikov rule",
+      "def": "In addition to an unsymmetrical alkene, the negative part of the reagent goes to the carbon with fewer H atoms."
+    },
+    "carbocation": {
+      "as": "কাৰ্বকেটায়ন",
+      "en": "carbocation",
+      "def": "An ion with a positively charged carbon; stability 3° > 2° > 1°."
+    },
+    "peroxide-effect": {
+      "as": "পেৰক্সাইড প্ৰভাৱ (খাৰাছ প্ৰভাৱ)",
+      "en": "peroxide effect (Kharash effect)",
+      "def": "Anti-Markovnikov addition of HBr to an unsymmetrical alkene in the presence of a peroxide."
+    },
+    "baeyer": {
+      "as": "বেয়াৰৰ বিকাৰক",
+      "en": "Baeyer's reagent",
+      "def": "Cold, dilute, alkaline KMnO₄ solution; its purple colour disappears in the test for unsaturation."
+    },
+    "ozonolysis": {
+      "as": "অ'জন'লাইছিছ",
+      "en": "ozonolysis",
+      "def": "Adding O₃ to an alkene and then breaking the ozonide with Zn + H₂O to give carbonyl compounds."
+    },
+    "polymerisation": {
+      "as": "বহুযোগীকৰণ",
+      "en": "polymerisation",
+      "def": "A reaction in which many small molecules (monomers) join to form a giant molecule (polymer)."
+    },
+    "monomer": {
+      "as": "একযোগী",
+      "en": "monomer",
+      "def": "The simple unit from which a polymer is built (e.g. ethene)."
+    },
+    "arene": {
+      "as": "এৰিন",
+      "en": "arene",
+      "def": "Another name for an aromatic hydrocarbon."
+    },
+    "benzenoid": {
+      "as": "বেনজিনয়ড",
+      "en": "benzenoid",
+      "def": "An aromatic compound containing a benzene ring; those without one are non-benzenoid."
+    },
+    "omp": {
+      "as": "অৰ্থ', মেটা, পেৰা",
+      "en": "ortho, meta, para",
+      "def": "The 1,2 (o-), 1,3 (m-) and 1,4 (p-) positions in a disubstituted benzene."
+    },
+    "resonance": {
+      "as": "সংস্পন্দন",
+      "en": "resonance",
+      "def": "Describing a molecule as lying between several structures; the real structure is the resonance hybrid."
+    },
+    "delocalisation": {
+      "as": "অস্থানীভৱন",
+      "en": "delocalisation",
+      "def": "π electrons spreading over the whole ring instead of being held between two atoms."
+    },
+    "huckel": {
+      "as": "হুকেলৰ নীতি",
+      "en": "Hückel rule",
+      "def": "A planar ring with complete delocalisation is aromatic if it has (4n + 2) π electrons."
+    },
+    "eas": {
+      "as": "ইলেকট্ৰনপ্ৰেমী প্ৰতিস্থাপন",
+      "en": "electrophilic substitution",
+      "def": "A reaction in which an electrophile replaces an H atom of an aromatic ring."
+    },
+    "friedel": {
+      "as": "ফ্ৰিডেল ক্ৰাফটছ বিক্ৰিয়া",
+      "en": "Friedel–Crafts reaction",
+      "def": "Attaching an alkyl or acyl group to benzene in the presence of anhydrous AlCl₃."
+    },
+    "arenium": {
+      "as": "এৰিনিয়াম আয়ন (σ-জটিল)",
+      "en": "arenium ion (σ-complex)",
+      "def": "The carbocation intermediate formed when the electrophile attaches and one carbon becomes sp³."
+    },
+    "directive": {
+      "as": "দিশনিৰ্দেশী প্ৰভাৱ",
+      "en": "directive influence",
+      "def": "The way a substituent already on the ring decides where a new substituent enters."
+    },
+    "activating": {
+      "as": "সক্ৰিয়কাৰী মূলক",
+      "en": "activating group",
+      "def": "A group that raises the electron density of the ring and speeds up electrophilic substitution (e.g. –OH, –CH₃)."
+    },
+    "deactivating": {
+      "as": "নিষ্ক্ৰিয়কাৰী মূলক",
+      "en": "deactivating group",
+      "def": "A group that lowers the electron density of the ring and slows down electrophilic substitution (e.g. –NO₂)."
+    },
+    "polynuclear": {
+      "as": "বহুচক্ৰীয় হাইড্ৰ'কাৰ্বন",
+      "en": "polynuclear hydrocarbons",
+      "def": "Hydrocarbons with more than two benzene rings fused together."
+    },
+    "carcinogen": {
+      "as": "কাৰ্চিন'জেনিক",
+      "en": "carcinogenic",
+      "def": "Able to cause cancer."
+    }
+  },
+  "sections": [
+    {
+      "id": "classification",
+      "title": "Classification of hydrocarbons",
+      "blocks": [
+        {
+          "type": "note",
+          "kind": "key",
+          "label": "Key idea",
+          "text": "Hydrocarbons contain only C and H; by their carbon–carbon bonds they are saturated, unsaturated or aromatic."
+        },
+        {
+          "type": "p",
+          "text": "Compounds made of carbon and hydrogen only are called [[hydrocarbon]]s. They play a very important part in daily life. LPG (liquefied petroleum gas), used for cooking, and CNG (compressed natural gas), used as a vehicle fuel, are both mixtures of hydrocarbons. LNG (liquefied natural gas) is obtained by liquefying natural gas. Petrol, diesel and kerosene come from the fractional distillation of petroleum; coal gas comes from the destructive distillation of coal."
+        },
+        {
+          "type": "p",
+          "text": "Hydrocarbons are the main source of energy. They are also used to make plastics such as polythene, polypropene and polystyrene; higher hydrocarbons are used as solvents and in paints, and as starting materials for drugs and dyes."
+        },
+        {
+          "type": "p",
+          "text": "By the nature of their carbon–carbon bonds, hydrocarbons are of three kinds: (i) [[saturated]], (ii) [[unsaturated]] and (iii) [[aromatic]]. Open-chain saturated hydrocarbons are [[alkane]]s; if the carbon atoms form a ring of single bonds the compound is a [[cycloalkane]]. Unsaturated hydrocarbons contain at least one double bond ([[alkene]]) or triple bond ([[alkyne]]). Aromatic hydrocarbons are a special class of cyclic compounds."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Class",
+            "Carbon–carbon bonds",
+            "General formula",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Alkane",
+              "only C–C single bonds",
+              "CₙH₂ₙ₊₂",
+              "CH₄ (methane)"
+            ],
+            [
+              "Cycloalkane",
+              "a ring of single bonds",
+              "CₙH₂ₙ",
+              "C₆H₁₂ (cyclohexane)"
+            ],
+            [
+              "Alkene",
+              "at least one C=C",
+              "CₙH₂ₙ",
+              "C₂H₄ (ethene)"
+            ],
+            [
+              "Alkyne",
+              "at least one C≡C",
+              "CₙH₂ₙ₋₂",
+              "C₂H₂ (ethyne)"
+            ],
+            [
+              "Aromatic",
+              "benzene ring",
+              "—",
+              "C₆H₆ (benzene)"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "kind": "remember",
+          "label": "Remember",
+          "text": "When you build models remember: carbon has a valency of 4, so every C forms four bonds in all; hydrogen has a valency of 1 (one bond only)."
+        }
+      ]
+    },
+    {
+      "id": "alkanes",
+      "title": "Alkanes: structure, nomenclature and isomerism",
+      "blocks": [
+        {
+          "type": "note",
+          "kind": "key",
+          "label": "Key idea",
+          "text": "Alkanes form the saturated series CₙH₂ₙ₊₂; from four carbons on, one formula has several isomers."
+        },
+        {
+          "type": "p",
+          "text": "Alkanes are open-chain saturated hydrocarbons with carbon–carbon single bonds. The first member is methane (CH₄); replacing one H by CH₃ gives ethane (C₂H₆), and in the same way propane (C₃H₈) and butane (C₄H₁₀). Under ordinary conditions alkanes do not react with acids, bases or oxidising agents, so they were earlier called [[paraffin]]s."
+        },
+        {
+          "type": "p",
+          "text": "These compounds form a [[homologous]]: the general formula is CₙH₂ₙ₊₂, and each member has one CH₂ (14 u) more than the one before."
+        },
+        {
+          "type": "formula",
+          "label": "General formula",
+          "text": "CₙH₂ₙ₊₂ (n = number of carbons)\nn = 1: CH₄,  n = 2: C₂H₆,  n = 3: C₃H₈,  n = 4: C₄H₁₀"
+        },
+        {
+          "type": "p",
+          "text": "By VSEPR theory methane is tetrahedral: carbon at the centre and the four H atoms at the corners of a tetrahedron, with H–C–H angles of 109.5°. Every carbon in an alkane is sp³ hybridised. Head-on overlap of sp³ orbitals of two carbons gives the C–C σ bond (154 pm), and overlap of sp³ with the 1s orbital of H gives the C–H σ bond (112 pm)."
+        },
+        {
+          "type": "p",
+          "text": "**Isomerism.** Methane, ethane and propane have only one possible structure. C₄H₁₀ has two structures and C₅H₁₂ has three. They share a molecular formula but differ in the carbon skeleton, so they are [[chain-isomer]]. The isomers have different properties — the boiling point, for example."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Molecular formula",
+            "Structure",
+            "IUPAC name (common name)",
+            "Boiling point"
+          ],
+          "rows": [
+            [
+              "C₄H₁₀",
+              "CH₃–CH₂–CH₂–CH₃",
+              "butane (n-butane)",
+              "273 K"
+            ],
+            [
+              "C₄H₁₀",
+              "CH₃–CH(CH₃)–CH₃",
+              "2-methylpropane (isobutane)",
+              "261 K"
+            ],
+            [
+              "C₅H₁₂",
+              "CH₃–(CH₂)₃–CH₃",
+              "pentane (n-pentane)",
+              "309 K"
+            ],
+            [
+              "C₅H₁₂",
+              "CH₃–CH(CH₃)–CH₂–CH₃",
+              "2-methylbutane (isopentane)",
+              "301 K"
+            ],
+            [
+              "C₅H₁₂",
+              "C(CH₃)₄",
+              "2,2-dimethylpropane (neopentane)",
+              "282.5 K"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The number of isomers grows rapidly with the number of carbons: C₆H₁₄ has 5 structural isomers, C₇H₁₆ has 9 and C₁₀H₂₂ has 75."
+        },
+        {
+          "type": "note",
+          "kind": "example",
+          "label": "Example 13.1",
+          "text": "Write the chain isomers of C₆H₁₄.\nSolution: (i) CH₃(CH₂)₄CH₃ — n-hexane; (ii) CH₃–CH(CH₃)–CH₂–CH₂–CH₃ — 2-methylpentane; (iii) CH₃–CH₂–CH(CH₃)–CH₂–CH₃ — 3-methylpentane; (iv) CH₃–CH(CH₃)–CH(CH₃)–CH₃ — 2,3-dimethylbutane; (v) CH₃–C(CH₃)₂–CH₂–CH₃ — 2,2-dimethylbutane."
+        },
+        {
+          "type": "p",
+          "text": "**Classes of carbon atoms.** A carbon atom is called primary (1°), secondary (2°), tertiary (3°) or quaternary (4°) by the number of other carbons it is joined to. A carbon bonded to none or one carbon is 1°, to two is 2°, to three is 3° and to four is 4° (neo). Carbons at the ends of a chain are always primary."
+        },
+        {
+          "type": "anim",
+          "name": "carbon-degree",
+          "title": "Spot the 1°, 2°, 3° and 4° carbons",
+          "caption": "Pick an alkane; the class of each carbon is shown by colour. Count the carbons of each class and the H atoms they carry (Exercise 13.14)."
+        },
+        {
+          "type": "p",
+          "text": "Removing one H atom from an alkane gives an [[alkyl]] (general formula CₙH₂ₙ₊₁): –CH₃ methyl, –C₂H₅ ethyl, –C₃H₇ propyl. These groups can be attached as substituents to the carbon chains of other compounds."
+        },
+        {
+          "type": "note",
+          "kind": "example",
+          "label": "Example 13.2",
+          "text": "Attach –OH to each isomeric C₅H₁₁ alkyl group. Which alcohols are obtained?\nSolution: 8 — pentan-1-ol, pentan-2-ol, pentan-3-ol, 3-methylbutan-1-ol, 2-methylbutan-1-ol, 2-methylbutan-2-ol, 2,2-dimethylpropan-1-ol and 3-methylbutan-2-ol."
+        },
+        {
+          "type": "p",
+          "text": "**IUPAC naming.** (1) Choose the longest carbon chain — this is the parent alkane. (2) Number the chain so that the locants of the substituents add up to the lowest total. (3) List the substituents in alphabetical order; for repeated substituents use di-, tri-, tetra- (these prefixes are ignored in the alphabetical order). sec- and tert- are also ignored, but 'isopropyl' counts as one word."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Structure",
+            "IUPAC name",
+            "Remark"
+          ],
+          "rows": [
+            [
+              "CH₃–CH(CH₃)–CH₂–CH(C₂H₅)–CH₂–CH₃",
+              "4-ethyl-2-methylhexane",
+              "lowest sum and alphabetical order"
+            ],
+            [
+              "CH₃–CH₂–CH(C₂H₅)–CH₂–CH(CH₃)–CH₂–CH₃",
+              "3-ethyl-5-methylheptane",
+              "3,5 from either end; the group first in the alphabet (ethyl) gets the lower number"
+            ],
+            [
+              "(CH₃)₃C–CH₂–C(CH₃)₃",
+              "2,2,4,4-tetramethylpentane",
+              "Example 13.3 (i)"
+            ],
+            [
+              "(CH₃)₂C(C₂H₅)₂",
+              "3,3-dimethylpentane",
+              "Example 13.3 (ii)"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "kind": "example",
+          "label": "Example 13.5",
+          "text": "Are these names correct? (i) 2-ethylpentane, (ii) 5-ethyl-3-methylheptane.\nSolution: (i) In CH₃–CH(C₂H₅)–CH₂–CH₂–CH₃ the longest chain has six carbons, not five; the correct name is 3-methylhexane. (ii) The locants are 3 and 5 from either end; ethyl comes first in the alphabet and must get the lower number — the correct name is 3-ethyl-5-methylheptane."
+        },
+        {
+          "type": "note",
+          "kind": "try",
+          "label": "Try it yourself",
+          "text": "Example 13.4: write the structures of (i) 2,4,4,5-tetramethylheptane and (ii) 2,5-dimethylhexane. Hint: draw the parent chain, number it, attach the substituents, and finally add H atoms so that every C has a valency of 4."
+        }
+      ]
+    },
+    {
+      "id": "alkane-prep",
+      "title": "Preparation of alkanes",
+      "blocks": [
+        {
+          "type": "note",
+          "kind": "key",
+          "label": "Key idea",
+          "text": "The preparations are easy to remember if you track how the number of carbons changes in each."
+        },
+        {
+          "type": "p",
+          "text": "The main natural sources of alkanes are natural gas and petroleum. In the laboratory they can be made by the following methods."
+        },
+        {
+          "type": "p",
+          "text": "**1. From unsaturated hydrocarbons.** In the presence of finely divided platinum, palladium or nickel, H₂ adds to an alkene or alkyne to give an alkane — this is [[hydrogenation]]. H₂ is adsorbed on the metal surface, which weakens the H–H bond. Pt and Pd work at room temperature; Ni needs a higher temperature and pressure."
+        },
+        {
+          "type": "formula",
+          "label": "Hydrogenation (Pt/Pd/Ni)",
+          "text": "CH₂=CH₂ + H₂ → CH₃–CH₃\nCH₃–CH=CH₂ + H₂ → CH₃–CH₂–CH₃\nCH₃–C≡CH + 2H₂ → CH₃–CH₂–CH₃"
+        },
+        {
+          "type": "p",
+          "text": "**2. From alkyl halides.** (i) Reducing an alkyl halide (except fluorides) with zinc and dilute HCl gives an alkane. (ii) Treating an alkyl halide with sodium in dry ether joins two alkyl groups, giving an alkane with twice as many carbons — the [[wurtz]]. It is used to make symmetrical alkanes with an even number of carbons."
+        },
+        {
+          "type": "formula",
+          "label": "From alkyl halides",
+          "text": "CH₃–Cl + H₂ —(Zn, H⁺)→ CH₄ + HCl\nC₂H₅–Cl + H₂ —(Zn, H⁺)→ C₂H₆ + HCl\nCH₃Br + 2Na + BrCH₃ —(dry ether)→ CH₃–CH₃ + 2NaBr\nC₂H₅Br + 2Na + BrC₂H₅ —(dry ether)→ C₄H₁₀ + 2NaBr"
+        },
+        {
+          "type": "note",
+          "kind": "warn",
+          "label": "Careful",
+          "text": "A Wurtz reaction with two different alkyl halides (e.g. CH₃Br and C₂H₅Br) gives a mixture of ethane, propane and butane that is hard to separate. Methane cannot be made by the Wurtz reaction, since the product has at least two carbons."
+        },
+        {
+          "type": "p",
+          "text": "**3. From carboxylic acids.** (i) Heating the sodium salt of a carboxylic acid with soda lime (a mixture of NaOH and CaO) removes CO₂ and gives an alkane with one carbon fewer — [[decarboxylation]]. (ii) Electrolysing an aqueous solution of the sodium or potassium salt of a carboxylic acid gives an alkane with an even number of carbons at the anode — [[kolbe]]."
+        },
+        {
+          "type": "formula",
+          "label": "Decarboxylation and Kolbe's electrolysis",
+          "text": "CH₃COONa + NaOH —(CaO, Δ)→ CH₄ + Na₂CO₃\n2CH₃COONa + 2H₂O —(electrolysis)→ CH₃–CH₃ + 2CO₂ + H₂ + 2NaOH\nAnode: 2CH₃COO⁻ → 2CH₃COO• + 2e⁻ → 2•CH₃ + 2CO₂;  2•CH₃ → CH₃–CH₃\nCathode: 2H₂O + 2e⁻ → 2OH⁻ + H₂"
+        },
+        {
+          "type": "note",
+          "kind": "example",
+          "label": "Example 13.6",
+          "text": "Which carboxylic acid's sodium salt is needed to make propane? Write the equation.\nSolution: butanoic acid. CH₃CH₂CH₂COO⁻Na⁺ + NaOH —(CaO, Δ)→ CH₃CH₂CH₃ + Na₂CO₃. Decarboxylation removes one carbon, so the three-carbon propane needs a four-carbon acid."
+        },
+        {
+          "type": "note",
+          "kind": "exam",
+          "label": "Exam tip",
+          "text": "Methane cannot be made by Kolbe's method: two alkyl radicals join, so the product always has an even number (at least two) of carbons. To get methane, reduce CH₃Cl or decarboxylate CH₃COONa."
+        },
+        {
+          "type": "anim",
+          "name": "alkane-prep",
+          "title": "Alkane preparation picker",
+          "caption": "Pick a method and a starting compound; see how the carbon chain changes (same, doubled or one shorter) and which alkane forms."
+        }
+      ]
+    },
+    {
+      "id": "alkane-props",
+      "title": "Properties of alkanes",
+      "blocks": [
+        {
+          "type": "note",
+          "kind": "key",
+          "label": "Key idea",
+          "text": "Alkanes are not very reactive; their reactions usually need high temperature, light or a catalyst."
+        },
+        {
+          "type": "p",
+          "text": "**Physical properties.** Alkanes are almost non-polar, because C and H differ very little in electronegativity. Only weak van der Waals forces act between the molecules. So at 298 K the first four (C₁–C₄) are gases, C₅ to C₁₇ are liquids and alkanes with 18 or more carbons are solids. They are colourless and odourless, insoluble in water but soluble in non-polar solvents — 'like dissolves like'. This is why petrol (a mixture of hydrocarbons) removes grease stains in dry cleaning."
+        },
+        {
+          "type": "p",
+          "text": "As the molecular mass increases, the size and surface area of the molecule grow, the van der Waals forces get stronger and the boiling point rises steadily. Among isomers of the same mass, more branching makes the molecule more spherical, lowers the area of contact and lowers the boiling point: pentane 309.1 K, 2-methylbutane 300.9 K, 2,2-dimethylpropane 282.5 K."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Formula",
+            "Name",
+            "Molar mass (u)",
+            "b.p. (K)",
+            "m.p. (K)"
+          ],
+          "rows": [
+            [
+              "CH₄",
+              "methane",
+              "16",
+              "111.0",
+              "90.5"
+            ],
+            [
+              "C₂H₆",
+              "ethane",
+              "30",
+              "184.4",
+              "101.0"
+            ],
+            [
+              "C₃H₈",
+              "propane",
+              "44",
+              "230.4",
+              "85.3"
+            ],
+            [
+              "C₄H₁₀",
+              "butane",
+              "58",
+              "272.4",
+              "134.6"
+            ],
+            [
+              "C₄H₁₀",
+              "2-methylpropane",
+              "58",
+              "261.0",
+              "114.7"
+            ],
+            [
+              "C₅H₁₂",
+              "pentane",
+              "72",
+              "309.1",
+              "143.3"
+            ],
+            [
+              "C₅H₁₂",
+              "2-methylbutane",
+              "72",
+              "300.9",
+              "113.1"
+            ],
+            [
+              "C₅H₁₂",
+              "2,2-dimethylpropane",
+              "72",
+              "282.5",
+              "256.4"
+            ],
+            [
+              "C₆H₁₄",
+              "hexane",
+              "86",
+              "341.9",
+              "178.5"
+            ],
+            [
+              "C₇H₁₆",
+              "heptane",
+              "100",
+              "371.4",
+              "182.5"
+            ],
+            [
+              "C₈H₁₈",
+              "octane",
+              "114",
+              "398.7",
+              "216.2"
+            ],
+            [
+              "C₉H₂₀",
+              "nonane",
+              "128",
+              "423.8",
+              "222.0"
+            ],
+            [
+              "C₁₀H₂₂",
+              "decane",
+              "142",
+              "447.1",
+              "243.3"
+            ]
+          ]
+        },
+        {
+          "type": "anim",
+          "name": "alkane-series",
+          "title": "Homologous series explorer",
+          "caption": "Change n to see the boiling and melting points of the straight-chain alkanes (values of Table 13.2); choose the C₄H₁₀ or C₅H₁₂ isomers to compare the effect of branching."
+        },
+        {
+          "type": "p",
+          "text": "**Chemical properties.** Alkanes are generally unreactive towards acids, bases, oxidising and reducing agents; under special conditions, however, they undergo the following reactions."
+        },
+        {
+          "type": "p",
+          "text": "**1. Substitution.** One or more H atoms of an alkane can be replaced by halogen, nitro or sulphonic acid groups ([[substitution]]). At high temperature (573–773 K) or in sunlight or UV light, the H atoms are replaced by halogen — this is [[halogenation]]."
+        },
+        {
+          "type": "formula",
+          "label": "Chlorination of methane",
+          "text": "CH₄ + Cl₂ —hν→ CH₃Cl + HCl  (chloromethane)\nCH₃Cl + Cl₂ —hν→ CH₂Cl₂ + HCl  (dichloromethane)\nCH₂Cl₂ + Cl₂ —hν→ CHCl₃ + HCl  (trichloromethane)\nCHCl₃ + Cl₂ —hν→ CCl₄ + HCl  (tetrachloromethane)\nCH₃–CH₃ + Cl₂ —hν→ CH₃–CH₂Cl + HCl"
+        },
+        {
+          "type": "p",
+          "text": "The rate of reaction falls in the order F₂ > Cl₂ > Br₂ > I₂; the ease of removing an H atom is 3° > 2° > 1°. Fluorination is too violent to control; iodination is very slow and reversible, so it is carried out with an oxidising agent such as HIO₃ or HNO₃, which oxidises away the HI formed."
+        },
+        {
+          "type": "formula",
+          "label": "Iodination",
+          "text": "CH₄ + I₂ ⇌ CH₃I + HI\nHIO₃ + 5HI → 3I₂ + 3H₂O"
+        },
+        {
+          "type": "p",
+          "text": "Halogenation follows a [[free-radical]] chain mechanism in three stages: (i) **initiation** — light or heat breaks the Cl–Cl bond homolytically to give Cl• (Cl–Cl is weaker than C–C and C–H); (ii) **propagation** — Cl• pulls H off CH₄, giving •CH₃ and HCl, and •CH₃ then reacts with Cl₂ to give CH₃Cl and a new Cl•; these two steps repeat again and again, forming a chain; (iii) **termination** — two free radicals combine and the chain stops. The step •CH₃ + •CH₃ → C₂H₆ explains why a little ethane is also found when methane is chlorinated."
+        },
+        {
+          "type": "anim",
+          "name": "halogenation-mech",
+          "title": "Free-radical chlorination, step by step",
+          "caption": "Press Next step to follow initiation, propagation and termination; orange circles are free radicals. The ΔH values are estimates from bond enthalpies."
+        },
+        {
+          "type": "p",
+          "text": "**2. Combustion.** With excess air or O₂, alkanes are completely oxidised to CO₂ and water with the release of much heat ([[combustion]]) — which is why they are used as fuels. With too little air, incomplete combustion gives carbon (carbon black), used in making ink, printer ink and black pigments."
+        },
+        {
+          "type": "formula",
+          "label": "Combustion",
+          "text": "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l);  Δ_cH° = −890 kJ mol⁻¹\nC₄H₁₀(g) + 13/2 O₂(g) → 4CO₂(g) + 5H₂O(l);  Δ_cH° = −2875.84 kJ mol⁻¹\nCₙH₂ₙ₊₂ + (3n + 1)/2 O₂ → nCO₂ + (n + 1)H₂O\nCH₄(g) + O₂(g) → C(s) + 2H₂O(l)  (incomplete)"
+        },
+        {
+          "type": "p",
+          "text": "**3. Controlled oxidation.** Heating alkanes at high pressure with a controlled supply of air or O₂ and a suitable catalyst gives various oxidation products."
+        },
+        {
+          "type": "formula",
+          "label": "Controlled oxidation",
+          "text": "2CH₄ + O₂ —(Cu, 523 K, 100 atm)→ 2CH₃OH  (methanol)\nCH₄ + O₂ —(Mo₂O₃, Δ)→ HCHO + H₂O  (methanal)\n2CH₃CH₃ + 3O₂ —((CH₃COO)₂Mn, Δ)→ 2CH₃COOH + 2H₂O  (ethanoic acid)\n(CH₃)₃CH —(KMnO₄, oxidation)→ (CH₃)₃COH  (2-methylpropan-2-ol)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**4. [[isomerisation]]:** heated with anhydrous AlCl₃ and HCl, n-hexane changes into 2-methylpentane and 3-methylpentane.",
+            "**5. [[aromatization]]:** passing an n-alkane with six or more carbons over V₂O₅, Mo₂O₃ or Cr₂O₃ at 773 K and 10–20 atm removes hydrogen and closes a ring: n-hexane gives benzene, n-heptane gives toluene (reforming).",
+            "**6. Reaction with steam:** at 1273 K over a nickel catalyst methane and steam give CO and H₂: CH₄ + H₂O → CO + 3H₂. Hydrogen is made industrially this way.",
+            "**7. [[pyrolysis]]:** strongly heating higher alkanes gives smaller alkanes and alkenes (a free-radical process). Hexane at 773 K gives C₆H₁₂ + H₂, C₄H₈ + C₂H₆ and C₃H₆ + C₂H₄ + CH₄; dodecane (C₁₂H₂₆) at 973 K with Pt/Pd/Ni gives heptane and pentene. Oil gas is made from kerosene or petrol on this principle."
+          ]
+        },
+        {
+          "type": "note",
+          "kind": "exam",
+          "label": "Exam tip",
+          "text": "Toluene (C₇H₈) is the methyl derivative of benzene. Aromatization does not change the number of carbons, so making toluene needs the seven-carbon n-heptane."
+        }
+      ]
+    },
+    {
+      "id": "conformations",
+      "title": "Conformations of alkanes",
+      "blocks": [
+        {
+          "type": "note",
+          "kind": "key",
+          "label": "Key idea",
+          "text": "Rotation about a C–C single bond gives conformations; the staggered one is the most stable."
+        },
+        {
+          "type": "p",
+          "text": "The electron distribution of a C–C σ bond is symmetrical about the bond axis, so rotation about the C–C axis does not break the bond. The different spatial arrangements of the atoms produced by this rotation are called [[conformation]]s or rotamers, and the phenomenon is called conformation. Rotation is not completely free: weak repulsion between the bond electrons on neighbouring carbons gives a small barrier of 1–20 kJ mol⁻¹ — the [[torsional]]."
+        },
+        {
+          "type": "p",
+          "text": "**Conformations of ethane.** Keeping one carbon of ethane fixed and turning the other gives an infinite number of conformations. Two are extreme: the [[eclipsed]], in which the H atoms of the two carbons are as close as possible, and the [[staggered]], in which they are as far apart as possible. Any arrangement in between is a skew conformation."
+        },
+        {
+          "type": "list",
+          "items": [
+            "[[sawhorse]]: the C–C bond is drawn as a long slanted line; the lower-left carbon is in front and the upper-right one behind. The three H atoms on each carbon are shown by three lines 120° apart.",
+            "[[newman]]: the molecule is viewed along the C–C axis. The front carbon is a point (its three bonds meet at the centre); the back carbon is a circle (its three bonds start from the rim)."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Relative stability of conformations.** In the staggered form the C–H bond electron clouds are farthest apart and repulsion is least, so it is the most stable. In the eclipsed form the repulsion is greatest. The angle between the two bonds is the [[dihedral]]; for ethane it is 0° in the eclipsed form and 60° in the staggered form. The two extreme conformations differ in energy by only 12.5 kJ mol⁻¹, which is very small. At ordinary temperature molecular collisions easily supply this energy, so the conformers of ethane cannot be separated."
+        },
+        {
+          "type": "anim",
+          "name": "ethane-conformation",
+          "title": "Ethane: Newman projection and energy",
+          "caption": "Change the dihedral angle θ or press Play; θ is the angle between the two red H atoms. On the right the energy runs between 0 (staggered) and 12.5 kJ mol⁻¹ (eclipsed)."
+        },
+        {
+          "type": "note",
+          "kind": "remember",
+          "label": "Remember",
+          "text": "Conformations are not isomers: they change into one another simply by rotation about a single bond, without breaking any bond. To turn one isomer into another, bonds must be broken."
+        }
+      ]
+    },
+    {
+      "id": "alkenes",
+      "title": "Alkenes: structure, nomenclature and isomerism",
+      "blocks": [
+        {
+          "type": "note",
+          "kind": "key",
+          "label": "Key idea",
+          "text": "C=C is one σ plus one π bond; the π bond makes alkenes reactive and stops rotation."
+        },
+        {
+          "type": "p",
+          "text": "Alkenes are unsaturated hydrocarbons with at least one carbon–carbon double bond. Because of the double bond they have two H atoms fewer than alkanes, so the general formula is CₙH₂ₙ. The first stable member is ethene (C₂H₄), commonly called ethylene. Ethylene gives an oily liquid with chlorine, so alkenes are also called [[olefin]]s (oil-forming)."
+        },
+        {
+          "type": "p",
+          "text": "**Structure of the double bond.** A C=C double bond consists of one strong σ bond (about 397 kJ mol⁻¹; head-on overlap of two sp² orbitals) and one weaker π bond (about 284 kJ mol⁻¹; sideways overlap of two unhybridised 2p orbitals). C=C (134 pm) is shorter than C–C (154 pm), and the C=C bond enthalpy (681 kJ mol⁻¹) is larger than that of C–C (348 kJ mol⁻¹). The π electrons are loosely held and easily available, so an electron-seeking [[electrophile]] attacks alkenes readily — alkenes are far more reactive than alkanes."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Quantity in ethene",
+            "Value"
+          ],
+          "rows": [
+            [
+              "C=C bond length",
+              "134 pm"
+            ],
+            [
+              "C–H bond length",
+              "110 pm"
+            ],
+            [
+              "H–C=C bond angle",
+              "121.7°"
+            ],
+            [
+              "H–C–H bond angle",
+              "116.6°"
+            ],
+            [
+              "Carbon hybridisation; shape",
+              "sp²; planar"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Nomenclature.** The longest carbon chain containing the double bond is the parent chain, numbered from the end nearer the double bond. The '-ane' of the corresponding alkane is replaced by '-ene', and the number of the first carbon of the double bond is given."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Structure",
+            "IUPAC name"
+          ],
+          "rows": [
+            [
+              "CH₃–CH=CH₂",
+              "propene"
+            ],
+            [
+              "CH₃–CH₂–CH=CH₂",
+              "but-1-ene"
+            ],
+            [
+              "CH₃–CH=CH–CH₃",
+              "but-2-ene"
+            ],
+            [
+              "CH₂=CH–CH=CH₂",
+              "buta-1,3-diene"
+            ],
+            [
+              "CH₂=C(CH₃)–CH₃",
+              "2-methylprop-1-ene"
+            ],
+            [
+              "CH₂=CH–CH(CH₃)–CH₃",
+              "3-methylbut-1-ene"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "kind": "example",
+          "label": "Examples 13.7 and 13.8",
+          "text": "IUPAC names of the compounds in Example 13.7: (i) 2,8-dimethyldeca-3,6-diene; (ii) octa-1,3,5,7-tetraene; (iii) 2-n-propylpent-1-ene; (iv) 4-ethyl-2,6-dimethyldec-4-ene.\nExample 13.8: the numbers of σ and π bonds in these compounds are (i) 33, 2; (ii) 17, 4; (iii) 23, 1; (iv) 41, 1. For instance, octa-1,3,5,7-tetraene (C₈H₁₀) has 7 C–C σ + 10 C–H σ = 17 σ bonds, and 4 π bonds in its four double bonds."
+        },
+        {
+          "type": "p",
+          "text": "**Structural isomerism.** Ethene and propene have only one structure each, but C₄H₈ has three alkenes: but-1-ene (CH₂=CH–CH₂–CH₃), but-2-ene (CH₃–CH=CH–CH₃) and 2-methylprop-1-ene (CH₂=C(CH₃)–CH₃). But-1-ene and 2-methylpropene are [[chain-isomer]]; but-1-ene and but-2-ene are [[position-isomer]], because the double bond is in a different place."
+        },
+        {
+          "type": "note",
+          "kind": "example",
+          "label": "Example 13.9",
+          "text": "Write the structures and IUPAC names of the alkenes C₅H₁₀.\nSolution: CH₂=CH–CH₂–CH₂–CH₃ pent-1-ene; CH₃–CH=CH–CH₂–CH₃ pent-2-ene; (CH₃)₂C=CH–CH₃ 2-methylbut-2-ene; CH₂=CH–CH(CH₃)–CH₃ 3-methylbut-1-ene; CH₂=C(CH₃)–CH₂–CH₃ 2-methylbut-1-ene."
+        },
+        {
+          "type": "p",
+          "text": "**[[geometrical]].** When each carbon of the double bond carries two different groups (YXC=CXY), free rotation about C=C is not possible, so the groups can have two different spatial arrangements. With the like groups on the same side we get the [[cis]], on opposite sides the [[trans]]. The two have the same structural formula and differ only in the spatial arrangement of the groups — they are stereoisomers. Turning one into the other would need the π bond to break, which does not happen at ordinary temperature."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Property",
+            "cis-but-2-ene",
+            "trans-but-2-ene"
+          ],
+          "rows": [
+            [
+              "Boiling point",
+              "277 K",
+              "274 K"
+            ],
+            [
+              "Dipole moment",
+              "0.33 D",
+              "0"
+            ],
+            [
+              "Polarity",
+              "polar",
+              "non-polar"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The cis isomer is usually the more polar. In trans-but-2-ene the two methyl groups are on opposite sides, so the two C–CH₃ bond dipoles cancel and the molecule is non-polar. On the other hand, trans isomers pack better in the solid, so their melting points are higher than those of the cis isomers. Alkenes of the type XYC=CXZ and XYC=CZW also show geometrical isomerism, but an alkene with two identical groups on one carbon (e.g. CH₂=CH–R) does not."
+        },
+        {
+          "type": "anim",
+          "name": "cis-trans",
+          "title": "cis and trans isomers",
+          "caption": "Choose an alkene and compare cis with trans — b.p., m.p. and dipole moment. Try rotating about C=C: at 90° the π overlap falls to zero, i.e. the π bond breaks."
+        },
+        {
+          "type": "note",
+          "kind": "example",
+          "label": "Examples 13.10 and 13.11",
+          "text": "CHCl=CHCl exists as cis- and trans-1,2-dichloroethene, and C₂H₅–C(CH₃)=C(CH₃)–C₂H₅ as cis- and trans-3,4-dimethylhex-3-ene. (CH₃)₂C=CH–C₂H₅ and CH₂=CBr₂ do not show cis–trans isomerism (one carbon carries two identical groups); C₆H₅CH=CH–CH₃ and CH₃CH=CClCH₃ do."
+        }
+      ]
+    },
+    {
+      "id": "alkene-prep",
+      "title": "Preparation of alkenes",
+      "blocks": [
+        {
+          "type": "note",
+          "kind": "key",
+          "label": "Key idea",
+          "text": "To make an alkene, remove atoms from two neighbouring carbons, or add one H₂ to an alkyne."
+        },
+        {
+          "type": "p",
+          "text": "**1. From alkynes.** Partial reduction of an alkyne with a calculated amount of H₂ over [[lindlar]] (palladium on charcoal partly deactivated with sulphur compounds or quinoline) gives a cis-alkene. Reduction with sodium in liquid ammonia gives a trans-alkene instead."
+        },
+        {
+          "type": "formula",
+          "label": "Partial reduction of alkynes",
+          "text": "RC≡CR′ + H₂ —(Pd/C, Lindlar)→ cis-RCH=CHR′\nRC≡CR′ —(Na/liquid NH₃)→ trans-RCH=CHR′\nHC≡CH + H₂ —(Pd/C)→ CH₂=CH₂\nCH₃–C≡CH + H₂ —(Pd/C)→ CH₃–CH=CH₂"
+        },
+        {
+          "type": "note",
+          "kind": "try",
+          "label": "Think about it",
+          "text": "Will the propene made from propyne show geometrical isomerism? No: C1 of CH₃–CH=CH₂ carries two identical groups (H, H)."
+        },
+        {
+          "type": "p",
+          "text": "**2. From alkyl halides.** Heating an alkyl halide (R–X) with alcoholic KOH removes a molecule of HX to give an alkene — [[dehydrohalogenation]]. Because the H leaves from the β-carbon next to the carbon carrying the halogen (α), it is a [[beta-elim]]. The rate depends on the halogen, I > Br > Cl, and on the alkyl group, tertiary > secondary > primary."
+        },
+        {
+          "type": "p",
+          "text": "**3. From vicinal dihalides.** A compound with halogens on two neighbouring carbons is a vicinal dihalide. Heating it with zinc dust removes the halogens as ZnX₂ and gives an alkene — [[dehalogenation]]."
+        },
+        {
+          "type": "p",
+          "text": "**4. From alcohols.** Heating an alcohol with concentrated H₂SO₄ removes a water molecule and gives an alkene — [[dehydration]]. The OH group and an H from the β-carbon leave together; this is another elimination reaction."
+        },
+        {
+          "type": "formula",
+          "label": "Alkenes by elimination",
+          "text": "CH₃–CH₂–X + KOH (alc.) —Δ→ CH₂=CH₂ + KX + H₂O  (X = Cl, Br, I)\nCH₂Br–CH₂Br + Zn → CH₂=CH₂ + ZnBr₂\nCH₃CHBr–CH₂Br + Zn → CH₃CH=CH₂ + ZnBr₂\nCH₃–CH₂–OH —(conc. H₂SO₄, Δ)→ CH₂=CH₂ + H₂O"
+        }
+      ]
+    },
+    {
+      "id": "alkene-props",
+      "title": "Properties of alkenes",
+      "blocks": [
+        {
+          "type": "note",
+          "kind": "key",
+          "label": "Key idea",
+          "text": "The main reaction of alkenes is addition of electrophiles to the electron-rich π bond."
+        },
+        {
+          "type": "p",
+          "text": "**Physical properties.** Apart from isomerism and polarity, alkenes resemble alkanes in physical properties. The first three are gases, the next fourteen are liquids and those from C₁₈ upwards are solids. Ethene is a colourless gas with a faint sweet smell; the other alkenes are colourless and odourless. Alkenes are insoluble in water but soluble in non-polar solvents such as benzene and petroleum ether. Each additional –CH₂– raises the boiling point by about 20–30 K; straight-chain alkenes boil higher than their branched isomers."
+        },
+        {
+          "type": "p",
+          "text": "**Chemical properties.** Alkenes are a source of loosely held π electrons, so electrophiles add across the carbon–carbon double bond to give addition products — electrophilic addition is the main reaction of alkenes. Some reagents also add by a free-radical mechanism. Alkenes also undergo oxidation, ozonolysis and polymerisation."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Addition of dihydrogen:** with finely divided Ni, Pd or Pt, H₂ adds to give an alkane (see the preparation of alkanes).",
+            "**Addition of halogens:** bromine or chlorine adds to give a vicinal dihalide; iodine does not react under ordinary conditions. The red-brown colour of bromine in CCl₄ disappears when an alkene is added — this is the test for unsaturation. The reaction is an electrophilic addition.",
+            "**Addition of hydrogen halides:** HCl, HBr and HI add to give alkyl halides. The order of reactivity is HI > HBr > HCl."
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Addition of halogens and HBr",
+          "text": "CH₂=CH₂ + Br₂ —(CCl₄)→ CH₂Br–CH₂Br  (1,2-dibromoethane)\nCH₃–CH=CH₂ + Cl₂ → CH₃–CHCl–CH₂Cl  (1,2-dichloropropane)\nCH₂=CH₂ + HBr → CH₃–CH₂Br\nCH₃–CH=CH–CH₃ + HBr → CH₃–CH₂–CHBr–CH₃"
+        },
+        {
+          "type": "p",
+          "text": "**Addition of HBr to unsymmetrical alkenes.** HBr can add to propene to give two products: 2-bromopropane and 1-bromopropane. The Russian chemist Markovnikov gave a general rule in 1869 — the [[markovnikov]]: the negative part of the reagent attaches to the carbon of the double bond that carries fewer H atoms. So the main product is 2-bromopropane."
+        },
+        {
+          "type": "p",
+          "text": "**Mechanism.** The electrophile H⁺ from HBr adds to the double bond first. If H⁺ adds to the end CH₂ a secondary (2°) [[carbocation]] forms; if it adds to the middle carbon a primary (1°) one forms. The 2° carbocation is more stable, so it forms faster; Br⁻ then attacks it to give 2-bromopropane."
+        },
+        {
+          "type": "formula",
+          "label": "Mechanism of Markovnikov addition",
+          "text": "H–Br → H⁺ + Br⁻\nCH₃–CH=CH₂ + H⁺ → CH₃–C⁺H–CH₃ (2°, more stable)  [CH₃–CH₂–C⁺H₂ (1°) less stable]\nCH₃–C⁺H–CH₃ + Br⁻ → CH₃–CHBr–CH₃  (2-bromopropane, main product)"
+        },
+        {
+          "type": "p",
+          "text": "**Anti-Markovnikov addition, the [[peroxide-effect]].** In the presence of a peroxide such as benzoyl peroxide, HBr adds to propene against Markovnikov's rule, giving 1-bromopropane. M. S. Kharash and F. R. Mayo of the University of Chicago first studied this reaction in 1933. The peroxide gives free radicals, which produce Br• from HBr. Br• adds to the end CH₂ to give the more stable 2° free radical, which takes H from HBr to give 1-bromopropane."
+        },
+        {
+          "type": "formula",
+          "label": "Mechanism of the peroxide effect",
+          "text": "(C₆H₅CO)₂O₂ —(homolysis)→ 2C₆H₅COO• → 2C₆H₅• + 2CO₂\nC₆H₅• + H–Br → C₆H₆ + Br•\nCH₃–CH=CH₂ + Br• → CH₃–ĊH–CH₂Br  (2° free radical, more stable)\nCH₃–ĊH–CH₂Br + H–Br → CH₃–CH₂–CH₂Br + Br•"
+        },
+        {
+          "type": "p",
+          "text": "The peroxide effect is not seen with HCl and HI. The H–Cl bond (430.5 kJ mol⁻¹) is much stronger than H–Br (363.7 kJ mol⁻¹) and cannot be broken by the free radicals. The H–I bond (296.8 kJ mol⁻¹) is weak, but the iodine radicals formed combine with each other to give I₂ molecules instead of adding to the double bond."
+        },
+        {
+          "type": "anim",
+          "name": "hbr-addition",
+          "title": "Markovnikov versus anti-Markovnikov addition",
+          "caption": "Choose an alkene, a reagent and the conditions, then press Next step: compare the two possible carbocations or free radicals and see the main product come from the more stable one."
+        },
+        {
+          "type": "note",
+          "kind": "example",
+          "label": "Example 13.12",
+          "text": "Give the IUPAC names of the products when HBr adds to hex-1-ene: (i) without peroxide, (ii) with peroxide.\nSolution: (i) CH₃–CHBr–CH₂–CH₂–CH₂–CH₃ — 2-bromohexane (Markovnikov); (ii) BrCH₂–CH₂–CH₂–CH₂–CH₂–CH₃ — 1-bromohexane (anti-Markovnikov)."
+        },
+        {
+          "type": "p",
+          "text": "**Addition of sulphuric acid, and hydration.** Cold concentrated H₂SO₄ adds to alkenes by Markovnikov's rule to give alkyl hydrogen sulphates. With a few drops of concentrated H₂SO₄, water adds to alkenes by Markovnikov's rule to give alcohols."
+        },
+        {
+          "type": "formula",
+          "label": "Addition of H₂SO₄ and water",
+          "text": "CH₂=CH₂ + H–OSO₂–OH → CH₃–CH₂–OSO₂OH  (ethyl hydrogen sulphate)\nCH₃–CH=CH₂ + HOSO₂OH → CH₃–CH(OSO₂OH)–CH₃  (propyl hydrogen sulphate)\n(CH₃)₂C=CH₂ + H₂O —(H⁺)→ (CH₃)₃C–OH  (2-methylpropan-2-ol)"
+        },
+        {
+          "type": "p",
+          "text": "**Oxidation.** (a) Cold, dilute, alkaline KMnO₄ ([[baeyer]]) oxidises alkenes to vicinal glycols and loses its purple colour — this too is used as a test for unsaturation. (b) Acidic KMnO₄ or acidic K₂Cr₂O₇ cleaves the double bond, giving ketones or acids of lower molecular mass; which products form depends on the alkene and the conditions."
+        },
+        {
+          "type": "formula",
+          "label": "Oxidation of alkenes",
+          "text": "CH₂=CH₂ + H₂O + [O] —(dil. KMnO₄, 273 K)→ HO–CH₂–CH₂–OH  (ethane-1,2-diol)\nCH₃–CH=CH₂ + H₂O + [O] —(dil. KMnO₄, 273 K)→ CH₃CH(OH)CH₂OH  (propane-1,2-diol)\n(CH₃)₂C=CH₂ —(KMnO₄/H⁺)→ (CH₃)₂C=O + CO₂ + H₂O  (propan-2-one)\nCH₃–CH=CH–CH₃ —(KMnO₄/H⁺)→ 2CH₃COOH  (ethanoic acid)"
+        },
+        {
+          "type": "p",
+          "text": "**[[ozonolysis]].** Ozone adds across the C=C of an alkene to give an ozonide. Breaking the ozonide with zinc dust and water gives two carbonyl compounds (aldehydes or ketones). Identifying the products tells us where the double bond was in the alkene."
+        },
+        {
+          "type": "formula",
+          "label": "Ozonolysis",
+          "text": "CH₃CH=CH₂ + O₃ → ozonide —(Zn + H₂O)→ CH₃CHO + HCHO  (ethanal + methanal)\n(CH₃)₂C=CH₂ + O₃ → ozonide —(Zn + H₂O)→ (CH₃)₂C=O + HCHO  (propan-2-one + methanal)"
+        },
+        {
+          "type": "anim",
+          "name": "ozonolysis",
+          "title": "Ozonolysis product predictor",
+          "caption": "Pick an alkene and press Next step: alkene → ozonide → two carbonyl compounds. You can also check your answers to Exercises 13.5 and 13.7 here."
+        },
+        {
+          "type": "p",
+          "text": "**[[polymerisation]].** At high temperature and pressure and with a catalyst, many ethene molecules join to form the giant molecule polythene. Such a giant molecule is a polymer, and the simple starting compound is a [[monomer]]. Propene gives polypropene in the same way."
+        },
+        {
+          "type": "formula",
+          "label": "Polymerisation",
+          "text": "n(CH₂=CH₂) —(high T/P, catalyst)→ –(CH₂–CH₂)ₙ–  (polythene)\nn(CH₃–CH=CH₂) —(high T/P, catalyst)→ –(CH(CH₃)–CH₂)ₙ–  (polypropene)"
+        },
+        {
+          "type": "note",
+          "kind": "warn",
+          "label": "Something to think about",
+          "text": "Polythene and polypropene are made into plastic bags, bottles, pipes, toys and water buckets. But they do not break down easily; overusing them pollutes the environment."
+        }
+      ]
+    },
+    {
+      "id": "alkynes",
+      "title": "Alkynes: structure, nomenclature and preparation",
+      "blocks": [
+        {
+          "type": "note",
+          "kind": "key",
+          "label": "Key idea",
+          "text": "Triple-bonded carbons are sp hybridised, so the molecule is linear around C≡C."
+        },
+        {
+          "type": "p",
+          "text": "Alkynes contain at least one carbon–carbon triple bond. They have fewer H atoms than the corresponding alkanes and alkenes; the general formula is CₙH₂ₙ₋₂. The first member is ethyne, commonly called acetylene. The oxyacetylene flame, from burning a mixture of oxygen and acetylene, is used for welding metals; alkynes are starting materials for many organic compounds."
+        },
+        {
+          "type": "p",
+          "text": "**Nomenclature and isomerism.** In the IUPAC system the '-ane' of the corresponding alkane is replaced by '-yne', and the position of the first triple-bonded carbon is given. Ethyne and propyne have one structure each, but butyne has two: but-1-yne and but-2-yne — position isomers. C₅H₈ has three alkynes: pent-1-yne, pent-2-yne and 3-methylbut-1-yne."
+        },
+        {
+          "type": "table",
+          "head": [
+            "n",
+            "Formula",
+            "Structure",
+            "Common name",
+            "IUPAC name"
+          ],
+          "rows": [
+            [
+              "2",
+              "C₂H₂",
+              "H–C≡C–H",
+              "acetylene",
+              "ethyne"
+            ],
+            [
+              "3",
+              "C₃H₄",
+              "CH₃–C≡CH",
+              "methylacetylene",
+              "propyne"
+            ],
+            [
+              "4",
+              "C₄H₆",
+              "CH₃CH₂–C≡CH",
+              "ethylacetylene",
+              "but-1-yne"
+            ],
+            [
+              "4",
+              "C₄H₆",
+              "CH₃–C≡C–CH₃",
+              "dimethylacetylene",
+              "but-2-yne"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "kind": "example",
+          "label": "Example 13.13",
+          "text": "Write the structures and IUPAC names of the isomers of the fifth member of the alkyne series (C₆H₁₀).\nSolution: HC≡C–CH₂CH₂CH₂CH₃ hex-1-yne; CH₃–C≡C–CH₂CH₂CH₃ hex-2-yne; CH₃CH₂–C≡C–CH₂CH₃ hex-3-yne; HC≡C–CH(CH₃)–CH₂CH₃ 3-methylpent-1-yne; HC≡C–CH₂–CH(CH₃)₂ 4-methylpent-1-yne; CH₃–C≡C–CH(CH₃)₂ 4-methylpent-2-yne; HC≡C–C(CH₃)₃ 3,3-dimethylbut-1-yne. The first three are position isomers; the straight and branched ones are chain isomers."
+        },
+        {
+          "type": "p",
+          "text": "**Structure of the triple bond.** Both carbons of ethyne are sp hybridised. Head-on overlap of an sp orbital from each carbon gives the C–C σ bond, and the other sp orbitals overlap with H 1s orbitals to give C–H σ bonds; the H–C–C angle is 180°, so the molecule is linear. Each carbon has two unhybridised 2p orbitals at right angles; their sideways overlap gives two π bonds. So C≡C = one σ + two π. The two π clouds merge into a cylindrically symmetrical cloud around the C–C axis."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Bond",
+            "Hybridisation; bond angle",
+            "Length",
+            "Bond enthalpy"
+          ],
+          "rows": [
+            [
+              "C–C",
+              "sp³; 109.5°",
+              "154 pm",
+              "348 kJ mol⁻¹"
+            ],
+            [
+              "C=C",
+              "sp²; 120°",
+              "134 pm",
+              "681 kJ mol⁻¹"
+            ],
+            [
+              "C≡C",
+              "sp; 180°",
+              "120 pm",
+              "823 kJ mol⁻¹"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Preparation.** (1) **From calcium carbide:** industrially, ethyne is made by the reaction of calcium carbide with water. Calcium carbide is obtained by heating quicklime (from heating limestone) with coke. (2) **From vicinal dihalides:** alcoholic KOH removes one HX from a vicinal dihalide to give an alkenyl halide (haloalkene); sodamide (NaNH₂) then removes the second HX to give the alkyne."
+        },
+        {
+          "type": "formula",
+          "label": "Preparation of ethyne",
+          "text": "CaCO₃ —Δ→ CaO + CO₂\nCaO + 3C → CaC₂ + CO  (calcium carbide)\nCaC₂ + 2H₂O → Ca(OH)₂ + C₂H₂\nCH₂Br–CH₂Br + KOH (alc.) → CH₂=CHBr + KBr + H₂O\nCH₂=CHBr + NaNH₂ → CH≡CH + NaBr + NH₃"
+        },
+        {
+          "type": "anim",
+          "name": "carbide-acetylene",
+          "title": "Ethyne from calcium carbide",
+          "caption": "Press Next step to follow limestone → lime → calcium carbide → ethyne; change the mass of CaC₂ to calculate how much ethyne forms (mass, and volume at 273 K and 1 bar) and how much raw material is needed."
+        },
+        {
+          "type": "note",
+          "kind": "remember",
+          "label": "Remember",
+          "text": "Each CaC₂ reacts with two water molecules: CaC₂ + 2H₂O → Ca(OH)₂ + C₂H₂. 64 g of CaC₂ gives 26 g (1 mol) of ethyne."
+        }
+      ]
+    },
+    {
+      "id": "alkyne-props",
+      "title": "Properties of alkynes",
+      "blocks": [
+        {
+          "type": "note",
+          "kind": "key",
+          "label": "Key idea",
+          "text": "Alkynes can add twice, and the hydrogen of ≡C–H is weakly acidic."
+        },
+        {
+          "type": "p",
+          "text": "**Physical properties.** The physical properties of alkynes change in the same way as those of alkanes and alkenes. The first three are gases, the next eight are liquids and the higher ones are solids. Alkynes are weakly polar, lighter than water and insoluble in it, but soluble in organic solvents such as ether, carbon tetrachloride and benzene. Melting point, boiling point and density increase with molecular mass."
+        },
+        {
+          "type": "p",
+          "text": "**Acidic character.** Sodamide (NaNH₂) and sodium metal are strong bases; they react with ethyne to form sodium ethynide and H₂ is set free. Ethane and ethene do not react this way. The sp hybrid orbital of carbon in ethyne has 50% s-character (33% in the sp² orbital of ethene, 25% in the sp³ orbital of ethane). Higher s-character makes carbon more electronegative, so it pulls the C–H bond electrons more strongly towards itself and the H of ethyne leaves easily as a proton (H⁺). Remember: only H attached to a triple-bonded carbon is acidic."
+        },
+        {
+          "type": "formula",
+          "label": "Acidic character of alkynes",
+          "text": "HC≡CH + Na → HC≡C⁻Na⁺ + ½H₂  (monosodium ethynide)\nHC≡C⁻Na⁺ + Na → Na⁺C⁻≡C⁻Na⁺ + ½H₂  (disodium ethynide)\nCH₃–C≡C–H + Na⁺NH₂⁻ → CH₃–C≡C⁻Na⁺ + NH₃  (sodium propynide)\nAcidity: HC≡CH > H₂C=CH₂ > CH₃–CH₃;  HC≡CH > CH₃–C≡CH ≫ CH₃–C≡C–CH₃"
+        },
+        {
+          "type": "anim",
+          "name": "alkyne-acidity",
+          "title": "Acidity of terminal alkynes",
+          "caption": "Choose a compound and press Add sodium: H₂ bubbles appear only for compounds with ≡C–H. The bars on the left show the s-character of sp³, sp² and sp carbon."
+        },
+        {
+          "type": "note",
+          "kind": "exam",
+          "label": "Exam tip",
+          "text": "Na or NaNH₂ tells but-1-yne from but-2-yne: but-1-yne (which has ≡C–H) reacts, giving H₂ or NH₃; but-2-yne does not. The same reaction distinguishes terminal alkynes from alkanes and alkenes."
+        },
+        {
+          "type": "p",
+          "text": "**Addition reactions.** Because of the triple bond, an alkyne can add two molecules of H₂, halogen or hydrogen halide. The first addition gives an alkene and the second a saturated compound. The nature of the product depends on the stability of the vinylic cation; addition to unsymmetrical alkynes follows Markovnikov's rule. Most of these are electrophilic additions."
+        },
+        {
+          "type": "formula",
+          "label": "Addition reactions of alkynes",
+          "text": "HC≡CH + H₂ —(Pt/Pd/Ni)→ [H₂C=CH₂] —H₂→ CH₃–CH₃\nCH₃–C≡CH + 2Br₂ → CH₃–CBr₂–CHBr₂  (1,1,2,2-tetrabromopropane)\nHC≡CH + 2HBr → [CH₂=CHBr] → CH₃–CHBr₂  (1,1-dibromoethane)\nCH₃–C≡CH + 2HBr → [CH₃–CBr=CH₂] → CH₃–CBr₂–CH₃  (2,2-dibromopropane)"
+        },
+        {
+          "type": "p",
+          "text": "Alkynes also discharge the red-brown colour of bromine in CCl₄ — a test for unsaturation. Two molecules of hydrogen halide give a gem dihalide, in which both halogens are on the same carbon. **Hydration:** like alkanes and alkenes, alkynes do not normally react with water; but heated with mercuric sulphate and dilute sulphuric acid at 333 K, they add one water molecule to give a carbonyl compound — ethanal from ethyne, propanone from propyne. The enol (–C=C–OH) formed first changes into the carbonyl compound by tautomerisation."
+        },
+        {
+          "type": "formula",
+          "label": "Hydration of alkynes",
+          "text": "HC≡CH + H₂O —(Hg²⁺/H⁺, 333 K)→ [CH₂=CH–OH] —(tautomerisation)→ CH₃CHO  (ethanal)\nCH₃–C≡CH + H₂O —(Hg²⁺/H⁺, 333 K)→ [CH₃–C(OH)=CH₂] → CH₃COCH₃  (propanone)"
+        },
+        {
+          "type": "p",
+          "text": "**Polymerisation.** (a) **Linear:** under suitable conditions ethyne polymerises linearly to polyacetylene (polyethyne), a chain of repeating –CH=CH–CH=CH– units. Under special conditions this polymer conducts electricity; thin films of it are used as battery electrodes. (b) **Cyclic:** passing ethyne through a red-hot iron tube at 873 K joins three molecules into a ring, giving benzene. This is a good way of turning an aliphatic compound into an aromatic one."
+        },
+        {
+          "type": "formula",
+          "label": "Cyclic polymerisation of ethyne",
+          "text": "3 HC≡CH —(red-hot iron tube, 873 K)→ C₆H₆ (benzene)"
+        },
+        {
+          "type": "note",
+          "kind": "example",
+          "label": "Example 13.14",
+          "text": "How will you convert ethanoic acid into benzene?\nSolution: CH₃COOH —NaOH→ CH₃COONa —(soda lime, Δ)→ CH₄ —(Cl₂, hν)→ CH₃Cl —(Na/dry ether, Wurtz)→ C₂H₆ —(Cl₂, hν)→ C₂H₅Cl —(alc. KOH)→ CH₂=CH₂ —Br₂→ CH₂Br–CH₂Br —(alc. KOH)→ CH₂=CHBr —NaNH₂→ HC≡CH —(red-hot iron tube, 873 K)→ benzene."
+        }
+      ]
+    },
+    {
+      "id": "aromatic",
+      "title": "Aromatic hydrocarbons: structure of benzene and aromaticity",
+      "blocks": [
+        {
+          "type": "note",
+          "kind": "key",
+          "label": "Key idea",
+          "text": "(4n + 2) delocalised π electrons in a planar ring give aromatic stability."
+        },
+        {
+          "type": "p",
+          "text": "Aromatic hydrocarbons are also called [[arene]]s. Many of them have a pleasant smell (Greek aroma = sweet smell), hence the name. Most aromatic compounds contain a benzene ring. The ring is highly unsaturated, yet in most reactions its unsaturation is retained. Aromatic compounds with a benzene ring are [[benzenoid]]; those without one are non-benzenoid. Examples: benzene, toluene, naphthalene, biphenyl."
+        },
+        {
+          "type": "p",
+          "text": "**Nomenclature and isomerism.** The six H atoms of benzene are equivalent, so a monosubstituted benzene has only one structure. With two substituents there are three position isomers — 1,2 or 1,6 ([[omp]]: ortho, o-), 1,3 or 1,5 (meta, m-) and 1,4 (para, p-)."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Structure",
+            "IUPAC name",
+            "Common name"
+          ],
+          "rows": [
+            [
+              "C₆H₅–CH₃",
+              "methylbenzene",
+              "toluene"
+            ],
+            [
+              "1,2-C₆H₄(CH₃)₂",
+              "1,2-dimethylbenzene",
+              "o-xylene"
+            ],
+            [
+              "1,3-C₆H₄(CH₃)₂",
+              "1,3-dimethylbenzene",
+              "m-xylene"
+            ],
+            [
+              "1,4-C₆H₄(CH₃)₂",
+              "1,4-dimethylbenzene",
+              "p-xylene"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Structure of benzene.** Michael Faraday discovered benzene in 1825. Its formula C₆H₆ suggests a highly unsaturated compound, yet it does not readily undergo addition like alkenes and alkynes. Benzene forms a triozonide with ozone, pointing to three double bonds; and it gives only one monosubstituted product, so its six carbons and six H atoms are all alike. On this basis August Kekulé proposed in 1865 that benzene is a ring of six carbons with alternate double and single bonds, and one H on each carbon."
+        },
+        {
+          "type": "p",
+          "text": "Kekulé's structure predicts two isomers of 1,2-dibromobenzene (with a single or a double bond between the two bromine-bearing carbons), but only one is known. Kekulé explained this by saying the double bonds are not fixed but oscillate between two structures. Even so, his structure cannot explain the special stability of benzene or its preference for substitution over addition."
+        },
+        {
+          "type": "note",
+          "kind": "remember",
+          "label": "Kekulé's dream",
+          "text": "The German chemist Friedrich August Kekulé (1829–1896) put forward the idea that carbon atoms form chains in 1858. He later said that, dozing by the fire, he saw atoms dancing like snakes and one snake seizing its own tail to form a ring — the idea of benzene's cyclic structure came from that dream (in a speech in 1890)."
+        },
+        {
+          "type": "p",
+          "text": "**[[resonance]] and stability.** Benzene is described as a resonance hybrid of the two Kekulé structures (A and B); the hybrid is drawn as a hexagon with a circle (C) standing for six π electrons. In orbital terms: every carbon is sp² hybridised; overlap of sp² orbitals gives the C–C and C–H σ bonds of a planar hexagon. Each carbon keeps one unhybridised p orbital perpendicular to the plane. Each p orbital overlaps equally with its neighbours on both sides, so the π electrons are not held between any two nuclei — this is [[delocalisation]]. The delocalised π electrons form two ring-shaped clouds above and below the plane, which make benzene especially stable."
+        },
+        {
+          "type": "p",
+          "text": "X-ray diffraction shows that benzene is planar and that all six C–C bonds are equal in length — 139 pm, between a C–C single bond (154 pm) and a C=C double bond (133 pm). Because there are no pure double bonds, benzene does not undergo addition reactions under ordinary conditions."
+        },
+        {
+          "type": "anim",
+          "name": "benzene-resonance",
+          "title": "Benzene: Kekulé structures, resonance hybrid and π cloud",
+          "caption": "Compare the four views and press Play to see A ↔ B; the bond-length bars show that the real 139 pm lies between C–C and C=C."
+        },
+        {
+          "type": "p",
+          "text": "**Aromaticity.** Aromatic character is not limited to benzene. Any cyclic compound with the following features is aromatic:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "The molecule must be planar.",
+            "There must be complete delocalisation of the π electrons round the ring (a p orbital on every ring atom).",
+            "The ring must contain (4n + 2) π electrons, where n = 0, 1, 2, … — the [[huckel]]."
+          ],
+          "ordered": true
+        },
+        {
+          "type": "table",
+          "head": [
+            "Compound or ion",
+            "π electrons",
+            "n"
+          ],
+          "rows": [
+            [
+              "benzene; cyclopentadienyl anion; cycloheptatrienyl cation",
+              "6",
+              "1"
+            ],
+            [
+              "naphthalene",
+              "10",
+              "2"
+            ],
+            [
+              "anthracene; phenanthrene",
+              "14",
+              "3"
+            ]
+          ]
+        },
+        {
+          "type": "anim",
+          "name": "huckel-check",
+          "title": "Hückel (4n + 2) checker",
+          "caption": "Choose a compound or ion: the four conditions — cyclic, planar, fully conjugated and 4n + 2 — are checked to decide whether it is aromatic (Exercise 13.12)."
+        }
+      ]
+    },
+    {
+      "id": "benzene-reactions",
+      "title": "Preparation and properties of benzene",
+      "blocks": [
+        {
+          "type": "note",
+          "kind": "key",
+          "label": "Key idea",
+          "text": "Benzene prefers substitution to addition, so that the aromatic ring survives."
+        },
+        {
+          "type": "p",
+          "text": "Benzene is obtained commercially from coal tar. In the laboratory it can be made as follows."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Cyclic polymerisation of ethyne (red-hot iron tube, 873 K).",
+            "Decarboxylation of an aromatic acid: heating sodium benzoate with soda lime.",
+            "Reduction of phenol: passing phenol vapour over heated zinc dust."
+          ],
+          "ordered": true
+        },
+        {
+          "type": "formula",
+          "label": "Preparation of benzene",
+          "text": "C₆H₅COONa + NaOH —(CaO, Δ)→ C₆H₆ + Na₂CO₃\nC₆H₅OH + Zn —Δ→ C₆H₆ + ZnO"
+        },
+        {
+          "type": "p",
+          "text": "**Physical properties.** Aromatic hydrocarbons are non-polar, usually colourless liquids or solids with a characteristic smell — naphthalene balls are kept among clothes to keep insects away. They are insoluble in water but soluble in organic solvents. They burn with a sooty flame."
+        },
+        {
+          "type": "p",
+          "text": "**Chemical properties.** The main reaction of arenes is [[eas]]; only under special conditions do they undergo addition and oxidation. Nitration, halogenation, sulphonation and [[friedel]] alkylation and acylation all have an electrophile (E⁺) as the attacking reagent."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Reaction",
+            "Reagent and conditions",
+            "Electrophile",
+            "Product"
+          ],
+          "rows": [
+            [
+              "Nitration",
+              "conc. HNO₃ + conc. H₂SO₄ (nitrating mixture), 323–333 K",
+              "NO₂⁺",
+              "nitrobenzene"
+            ],
+            [
+              "Halogenation",
+              "Cl₂ with anhydrous FeCl₃, FeBr₃ or AlCl₃",
+              "Cl⁺",
+              "chlorobenzene"
+            ],
+            [
+              "Sulphonation",
+              "fuming H₂SO₄ (oleum), Δ",
+              "SO₃",
+              "benzenesulphonic acid"
+            ],
+            [
+              "Friedel–Crafts alkylation",
+              "CH₃Cl or C₂H₅Cl, anhydrous AlCl₃",
+              "R⁺",
+              "toluene / ethylbenzene"
+            ],
+            [
+              "Friedel–Crafts acylation",
+              "CH₃COCl or (CH₃CO)₂O, anhydrous AlCl₃",
+              "RC⁺=O",
+              "acetophenone"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Equations of electrophilic substitution",
+          "text": "C₆H₆ + HNO₃ —(conc. H₂SO₄, 323–333 K)→ C₆H₅NO₂ + H₂O\nC₆H₆ + Cl₂ —(anhydrous AlCl₃)→ C₆H₅Cl + HCl\nC₆H₆ + H₂SO₄(SO₃) —Δ→ C₆H₅SO₃H + H₂O\nC₆H₆ + CH₃Cl —(anhydrous AlCl₃)→ C₆H₅CH₃ + HCl\nC₆H₆ + CH₃COCl —(anhydrous AlCl₃, Δ)→ C₆H₅COCH₃ + HCl\nC₆H₆ + (CH₃CO)₂O —(anhydrous AlCl₃)→ C₆H₅COCH₃ + CH₃COOH"
+        },
+        {
+          "type": "note",
+          "kind": "remember",
+          "label": "Remember",
+          "text": "With excess electrophile more than one H can be replaced. With anhydrous AlCl₃ and excess chlorine in the dark and cold, benzene gives hexachlorobenzene (C₆Cl₆): C₆H₆ + 6Cl₂ → C₆Cl₆ + 6HCl."
+        },
+        {
+          "type": "p",
+          "text": "**Mechanism.** Electrophilic substitution is written S_{E} (S = substitution, E = electrophilic). It takes place in three steps: (a) **generation of the electrophile** — e.g. Cl⁺, CH₃⁺ or CH₃C⁺=O from Cl₂, CH₃Cl or CH₃COCl with anhydrous AlCl₃; in nitration H₂SO₄ protonates HNO₃, which loses water to give the nitronium ion (NO₂⁺) — here H₂SO₄ acts as an acid and HNO₃ as a base. (b) **formation of the carbocation ([[arenium]])** — E⁺ forms a σ bond with one ring carbon; that carbon becomes sp³ and the positive charge is spread over the other five carbons by resonance. In this state the ring has lost its aromatic character. (c) **loss of a proton** — [AlCl₄]⁻ or HSO₄⁻ removes H⁺ from the sp³ carbon and the aromatic ring is restored."
+        },
+        {
+          "type": "formula",
+          "label": "Formation of the nitronium ion",
+          "text": "Step I: HO₃SO–H + H–O–NO₂ ⇌ H₂O⁺–NO₂ + HSO₄⁻\nStep II: H₂O⁺–NO₂ ⇌ H₂O + NO₂⁺"
+        },
+        {
+          "type": "anim",
+          "name": "eas-mechanism",
+          "title": "The three steps of electrophilic substitution",
+          "caption": "Pick a reaction and follow it step by step: making the electrophile, the σ-complex (arenium ion, sp³ carbon) and, after loss of H⁺, the aromatic product."
+        },
+        {
+          "type": "p",
+          "text": "**Addition reactions.** At high temperature or pressure with a nickel catalyst, hydrogen adds to benzene to give cyclohexane. In UV light at 500 K, three Cl₂ molecules add to give benzene hexachloride (C₆H₆Cl₆, BHC), also called gammaxene. **Combustion:** in air benzene burns with a sooty flame to CO₂ and water."
+        },
+        {
+          "type": "formula",
+          "label": "Addition and combustion",
+          "text": "C₆H₆ + 3H₂ —(Ni, Δ)→ C₆H₁₂  (cyclohexane)\nC₆H₆ + 3Cl₂ —(UV, 500 K)→ C₆H₆Cl₆  (BHC)\nC₆H₆ + 15/2 O₂ → 6CO₂ + 3H₂O\nCₓHᵧ + (x + y/4) O₂ → xCO₂ + (y/2) H₂O"
+        },
+        {
+          "type": "note",
+          "kind": "exam",
+          "label": "Exam tip",
+          "text": "Benzene readily undergoes electrophilic substitution but not nucleophilic reactions: the delocalised π cloud above and below the ring attracts electrophiles but repels electron-rich nucleophiles."
+        }
+      ]
+    },
+    {
+      "id": "directive",
+      "title": "Directive influence of a substituent in monosubstituted benzene",
+      "blocks": [
+        {
+          "type": "note",
+          "kind": "key",
+          "label": "Key idea",
+          "text": "The group already on the ring decides where the new one goes and how fast."
+        },
+        {
+          "type": "p",
+          "text": "When a second substituent enters a monosubstituted benzene, three disubstituted products (o-, m- and p-) are possible, but they are not formed in equal amounts. Some compounds give mainly o- and p- products, others mainly the m- product. This behaviour depends not on the incoming group but on the substituent already on the ring — the [[directive]] of the substituent."
+        },
+        {
+          "type": "p",
+          "text": "**Ortho- and para-directing groups.** Substituents that send the new group to the o- and p- positions are ortho and para directors. Example –OH: the resonance structures of phenol show the lone pair on O moving into the ring and raising the electron density at the o- and p- positions. The –I effect of –OH lowers the ring's electron density a little, but the resonance effect is larger, so –OH makes the ring more reactive towards electrophiles — an [[activating]]. Other activating groups: –NH₂, –NHR, –NHCOCH₃, –OCH₃, –CH₃, –C₂H₅."
+        },
+        {
+          "type": "p",
+          "text": "In aryl halides the halogen is somewhat [[deactivating]]: its strong –I effect lowers the electron density of the ring, so substitution is harder than in benzene. Still, resonance keeps more electron density at o- and p- than at m-, so the halogens are o- and p- directors."
+        },
+        {
+          "type": "p",
+          "text": "**Meta-directing groups.** Substituents that send the new group to the m- position: –NO₂, –CN, –CHO, –COR, –COOH, –COOR, –SO₃H and so on. The nitro group, for example, lowers the electron density of the ring by its strong –I effect and by resonance, most of all at the o- and p- positions (which carry positive charge). These groups are therefore deactivating, and the electrophile attaches at the m- position, which has relatively more electrons."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Group",
+            "Directs to",
+            "Effect on reactivity"
+          ],
+          "rows": [
+            [
+              "–OH, –NH₂, –NHR, –OCH₃",
+              "o-, p-",
+              "strongly activating"
+            ],
+            [
+              "–NHCOCH₃, –CH₃, –C₂H₅",
+              "o-, p-",
+              "activating"
+            ],
+            [
+              "–F, –Cl, –Br, –I",
+              "o-, p-",
+              "weakly deactivating"
+            ],
+            [
+              "–NO₂, –CN, –CHO, –COR, –COOH, –COOR, –SO₃H",
+              "m-",
+              "deactivating"
+            ]
+          ]
+        },
+        {
+          "type": "anim",
+          "name": "directive-influence",
+          "title": "Directive influence",
+          "caption": "Pick a substituent: green circles show where a new electrophile enters; δ⁻ or δ⁺ marks the electron density at the o- and p- positions."
+        },
+        {
+          "type": "note",
+          "kind": "exam",
+          "label": "Exam tip",
+          "text": "Ease of nitration: toluene > benzene > m-dinitrobenzene. –CH₃ is activating; two –NO₂ groups are strongly deactivating. In the same way, reactivity towards electrophiles: chlorobenzene > p-nitrochlorobenzene > 2,4-dinitrochlorobenzene."
+        }
+      ]
+    },
+    {
+      "id": "carcinogenicity",
+      "title": "Carcinogenicity and toxicity",
+      "blocks": [
+        {
+          "type": "note",
+          "kind": "key",
+          "label": "Key idea",
+          "text": "Benzene and polynuclear hydrocarbons are toxic; some of them cause cancer."
+        },
+        {
+          "type": "p",
+          "text": "Benzene and the [[polynuclear]] — those with more than two benzene rings fused together — are toxic, and some of them are [[carcinogen]] (cause cancer). They are formed by the incomplete combustion of organic matter such as coal, petrol and tobacco. Once inside the human body they damage DNA through a series of biochemical reactions and can cause cancer."
+        },
+        {
+          "type": "p",
+          "text": "Some carcinogenic polynuclear hydrocarbons:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "1,2-benzanthracene",
+            "3-methylcholanthrene",
+            "1,2-benzpyrene",
+            "1,2,5,6-dibenzanthracene",
+            "9,10-dimethyl-1,2-benzanthracene"
+          ]
+        },
+        {
+          "type": "note",
+          "kind": "warn",
+          "label": "Careful",
+          "text": "Such compounds form in tobacco smoke, vehicle exhaust and when cooking oil is badly overheated. When using benzene in the laboratory, work in a well-ventilated place or a fume cupboard and do not breathe the vapour."
+        }
+      ]
+    }
+  ],
+  "summary": [
+    "Hydrocarbons contain only C and H; coal and petroleum are their main sources. LPG and CNG are used as fuels.",
+    "Open-chain hydrocarbons are saturated (alkanes, CₙH₂ₙ₊₂) or unsaturated (alkenes CₙH₂ₙ, alkynes CₙH₂ₙ₋₂); cyclic ones are cycloalkanes and aromatic hydrocarbons.",
+    "The boiling points of alkanes rise with molecular mass and fall with branching. Alkanes undergo free-radical substitution (initiation, propagation, termination), combustion, controlled oxidation, isomerisation, aromatization and pyrolysis.",
+    "Rotation about C–C gives the conformations of ethane; the staggered form is 12.5 kJ mol⁻¹ more stable than the eclipsed.",
+    "Rotation about C=C is restricted, so suitable alkenes show cis–trans (geometrical) isomerism.",
+    "Electrophilic addition is the main reaction of alkenes and alkynes; Markovnikov's rule applies to unsymmetrical alkenes, but with a peroxide HBr adds anti-Markovnikov. Ozonolysis reveals the position of the double bond.",
+    "H on a triple-bonded carbon is acidic (50% s-character of sp carbon); ethyne gives ethynides with Na or NaNH₂.",
+    "Benzene is planar with all C–C bonds 139 pm; its six delocalised π electrons make it stable. A planar, fully delocalised ring with (4n + 2) π electrons is aromatic (Hückel's rule).",
+    "Benzene undergoes nitration, halogenation, sulphonation and Friedel–Crafts reactions (electrophilic substitution, via the arenium ion). The first substituent decides where the second goes (o/p or m) and how fast.",
+    "Benzene and some polynuclear hydrocarbons are toxic and carcinogenic."
+  ]
+}

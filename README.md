@@ -23,7 +23,6 @@ English term in brackets. Installable as a web app and works offline.
 | 11 | 12 · জৈৱ ৰসায়ন- কিছুমান মূলনীতি আৰু কৌশল (Organic Chemistry: Some Basic Principles and Techniques) | ✅ 16 sections, 14 animations, 22-question quiz; Assamese + English (Part II) |
 | 11 | 13 · হাইড্ৰ'কাৰ্বন (Hydrocarbons) | ✅ 14 sections, 14 animations, 22-question quiz; Assamese + English (Part II) |
 | 11 | 14 · পৰিৱেশ ৰসায়ন (Environmental Chemistry) | ✅ 14 sections, 12 animations, 20-question quiz; Assamese + English (Part II) |
-| 11 | 8–14 (Part II) | listed as "Coming soon". Chapter list now checked against the Assamese book (Part I = chapters 1–6, Part II = chapters 8–14; the book has no chapter 7 and no States of Matter) |
 | 12 | 1 · দ্ৰৱ (Solutions) | ✅ 7 sections, 9 animations, 12-question quiz; terminology checked against the Assamese textbook; **also available in English** |
 | 12 | 2 · বিদ্যুৎৰসায়নবিজ্ঞান (Electrochemistry) | ✅ 8 sections, 10 animations, 14-question quiz; **also available in English** |
 | 12 | 3 · ৰাসায়নিক গতিবিজ্ঞান (Chemical Kinetics) | ✅ 5 sections, 10 animations, 14-question quiz; **also available in English** |

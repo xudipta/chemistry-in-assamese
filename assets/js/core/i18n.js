@@ -24,6 +24,7 @@
   /* Interface labels (not chapter content): English text -> Assamese. Used by ui(), by the animation controls and by
      elements marked data-ui in the page. Anything not listed stays as written. First draft; needs teacher review. */
   var UI = {
+    "Try it": "নিজে কৰি চাওক",
     "Physical chemistry": "ভৌতিক ৰসায়ন",
     "Inorganic chemistry": "অজৈৱ ৰসায়ন",
     "Organic chemistry": "জৈৱ ৰসায়ন",

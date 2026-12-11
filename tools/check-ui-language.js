@@ -29,11 +29,11 @@ const server = http.createServer((req, res) => {
 
 /* runs in the page: returns [{kind, text}] for English-looking interface text */
 function scan(strictOptions) {
-  const ALLOW = new Set(['cis', 'trans', 'fac', 'mer', 'mol', 'log', 'bar', 'khz', 'kj', 'hz', 'nm', 'pka', 'pkb', 'pkw', 'dna', 'rna', 'ahsec', 'scert', 'assam', 'ph', 'min', 'atm', 'ppm', 'mmhg', 'exp', 'sec', 'cos', 'sin', 'tan', 'amu', 'dft']);
+  const ALLOW = new Set(['ksp', 'ppb', 'cis', 'trans', 'fac', 'mer', 'mol', 'log', 'bar', 'khz', 'kj', 'hz', 'nm', 'pka', 'pkb', 'pkw', 'dna', 'rna', 'ahsec', 'scert', 'assam', 'ph', 'min', 'atm', 'ppm', 'mmhg', 'exp', 'sec', 'cos', 'sin', 'tan', 'amu', 'dft']);
   const WORD = /[A-Za-z]{3,}/g;
   const out = [];
   const keep = (e) => { const k = e.closest('[data-keep], [lang="en"]'); return !!k && k !== document.documentElement; };   /* <html lang="en"> is the page default, not a marker */
-  const EL = new Set('H He Li Be B C N O F Ne Na Mg Al Si P S Cl Ar K Ca Sc Ti V Cr Mn Fe Co Ni Cu Zn Ga Ge As Se Br Kr Rb Sr Y Zr Nb Mo Tc Ru Rh Pd Ag Cd In Sn Sb Te I Xe Cs Ba La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu Hf Ta W Re Os Ir Pt Au Hg Tl Pb Bi Po At Rn Fr Ra Ac Th Pa U'.split(' '));
+  const EL = new Set('H He Li Be B C N O F Ne Na Mg Al Si P S Cl Ar K Ca Sc Ti V Cr Mn Fe Co Ni Cu Zn Ga Ge As Se Br Kr Rb Sr Y Zr Nb Mo Tc Ru Rh Pd Ag Cd In Sn Sb Te I Xe Cs Ba La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu Hf Ta W Re Os Ir Pt Au Hg Tl Pb Bi Po At Rn Fr Ra Ac Th Pa U Me Et Ph'.split(' '));   /* Me, Et, Ph: organic abbreviations */
   /* a chemical formula such as NaOH, LiAlH, CHCl or an orbital label such as dsp is not English */
   const formula = (w) => {
     w = w.replace(/^\d+/, '');

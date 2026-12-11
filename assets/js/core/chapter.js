@@ -131,16 +131,27 @@
       return n;
     },
     anim: function (b) {
+      /* a collapsed "Try it" card: the animation is mounted the first time it is opened */
+      var openAll = /[?&]open=all\b/.test(location.search), mounted = false;
       var fig = el('figure', 'anim');
-      fig.appendChild(el('div', 'anim-title', inline(b.title || '')));
-      var host = el('div');
-      fig.appendChild(host);
-      if (b.caption) fig.appendChild(el('figcaption', '', inline(b.caption)));
-      /* mount once the scripts have loaded */
-      scriptsReady.then(function () { window.ChemAnim.mount(b.name, host); });
+      var btn = el('button', 'anim-title anim-toggle'); btn.type = 'button';
+      btn.innerHTML = '<span class="anim-kicker">' + C.esc(I.ui('Try it')) + '</span><span class="anim-name">' + inline(b.title || '') + '</span><span class="sec-chev"></span>';
+      var body = el('div', 'anim-card'); body.id = 'anim-' + (++animCount);
+      btn.setAttribute('aria-controls', body.id);
+      if (b.caption) body.appendChild(el('p', 'anim-cap', inline(b.caption)));
+      var host = el('div', 'anim-host');
+      body.appendChild(host);
+      fig.appendChild(btn); fig.appendChild(body);
+      function set(open) {
+        btn.setAttribute('aria-expanded', String(open)); body.hidden = !open; fig.classList.toggle('collapsed', !open);
+        if (open && !mounted) { mounted = true; scriptsReady.then(function () { window.ChemAnim.mount(b.name, host); }); }
+      }
+      btn.addEventListener('click', function () { set(body.hidden); });
+      set(openAll);
       return fig;
     }
   };
+  var animCount = 0;
 
   /* scripts are loaded once per page, however many times the chapter is re-rendered */
   var loaded = {};

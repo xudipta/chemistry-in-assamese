@@ -7,7 +7,7 @@
   function safeGet(key) { try { return global.localStorage.getItem(key); } catch (e) { return null; } }
   function safeSet(key, val) { try { global.localStorage.setItem(key, val); } catch (e) { /* private mode etc. */ } }
 
-  /* ---- progress: { chapters: { "<id>": { done: bool, quiz: {score, total}, seen: ts } } } ---- */
+  /* ---- progress (kept in this browser only): { chapters: { "<id>": { done: bool, quiz: {score, total} (best), seen: ts, read: {"<section id>": 1}, total: number of sections } } } ---- */
   function readProgress() {
     try { var p = JSON.parse(safeGet(PROGRESS_KEY) || '{}'); if (!p.chapters) p.chapters = {}; return p; }
     catch (e) { return { chapters: {} }; }
@@ -20,6 +20,7 @@
       safeSet(PROGRESS_KEY, JSON.stringify(p));
       return p.chapters[id];
     },
+    reset: function () { safeSet(PROGRESS_KEY, JSON.stringify({ chapters: {} })); },
     exportJSON: function () { return JSON.stringify(readProgress(), null, 2); },
     importJSON: function (text) {
       var p = JSON.parse(text);

@@ -24,6 +24,11 @@
   /* Interface labels (not chapter content): English text -> Assamese. Used by ui(), by the animation controls and by
      elements marked data-ui in the page. Anything not listed stays as written. First draft; needs teacher review. */
   var UI = {
+    "Read": "পঢ়া হ'ল",
+    "Best score": "শ্ৰেষ্ঠ নম্বৰ",
+    "Reset my progress": "মোৰ অগ্ৰগতি মচক",
+    "Progress is saved only in this browser.": "অগ্ৰগতি কেৱল এই ব্ৰাউজাৰতে সংৰক্ষিত হয়।",
+    "Delete the saved progress (sections read, completed chapters and quiz scores) from this browser?": "এই ব্ৰাউজাৰত সংৰক্ষিত অগ্ৰগতি (পঢ়া অংশ, সম্পূৰ্ণ অধ্যায় আৰু কুইজৰ নম্বৰ) মচিবনে?",
     "Try it": "নিজে কৰি চাওক",
     "Physical chemistry": "ভৌতিক ৰসায়ন",
     "Inorganic chemistry": "অজৈৱ ৰসায়ন",

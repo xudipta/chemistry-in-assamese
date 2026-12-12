@@ -12,11 +12,24 @@
   var catalog = null;
   var active = null;
 
+  function pct(ch) {
+    var p = C.Progress.get(ch.id);
+    if (p.done) return 100;
+    var n = p.read ? Object.keys(p.read).length : 0;
+    return p.total ? Math.min(100, Math.round(100 * n / p.total)) : 0;
+  }
+  /* a small progress ring: the percentage of sections read, a tick when the chapter is complete */
+  function ring(ch) {
+    var p = C.Progress.get(ch.id), v = pct(ch);
+    if (ch.status !== 'ready' || (!v && !p.done)) return '';
+    var r = 15, c = 2 * Math.PI * r, label = p.done ? I.ui('✔ Completed') : I.t(v + '% পঢ়া হ\'ল', v + '% read');
+    return '<span class="ring" role="img" aria-label="' + C.esc(label) + '"><svg viewBox="0 0 36 36" width="36" height="36" aria-hidden="true"><circle cx="18" cy="18" r="' + r + '" class="ring-bg"/><circle cx="18" cy="18" r="' + r + '" class="ring-fg" stroke-dasharray="' + (c * v / 100).toFixed(1) + ' ' + c.toFixed(1) + '" transform="rotate(-90 18 18)"/></svg><span class="ring-txt">' + (p.done ? '\u2713' : v) + '</span></span>';
+  }
   function badge(ch) {
     if (ch.status !== 'ready') return '<span class="badge soon">' + I.ui('Coming soon') + '</span>';
-    var p = C.Progress.get(ch.id);
-    if (p.done) return '<span class="badge done">' + I.ui('✔ Completed') + (p.quiz ? ' · ' + I.ui('Quiz') + ' ' + p.quiz.score + '/' + p.quiz.total : '') + '</span>';
-    if (p.seen) return '<span class="badge ready">' + I.ui('● In progress') + '</span>';
+    var p = C.Progress.get(ch.id), q = p.quiz ? ' \u00b7 ' + I.ui('Quiz') + ' ' + p.quiz.score + '/' + p.quiz.total : '';
+    if (p.done) return '<span class="badge done">' + I.ui('✔ Completed') + q + '</span>';
+    if (p.seen) return '<span class="badge ready">' + I.ui('● In progress') + q + '</span>';
     return '<span class="badge ready">' + I.ui('● Ready to read') + '</span>';
   }
 
@@ -33,7 +46,7 @@
       var main = en ? ch.title.en : ch.title.as, other = en ? ch.title.as : ch.title.en;
       var area = C.AREAS[ch.area] ? ch.area : 'general';
       var inner =
-        '<span class="card-top"><span class="ico">' + C.icon(ch.icon) + '</span><span class="no">' + I.ui('Chapter ' + ch.no) + (has ? '<span class="langtag" title="' + I.ui('English version available') + '">EN</span>' : '') + '</span></span>' +
+        '<span class="card-top"><span class="ico">' + C.icon(ch.icon) + '</span><span class="no">' + I.ui('Chapter ' + ch.no) + (has ? '<span class="langtag" title="' + I.ui('English version available') + '">EN</span>' : '') + '</span>' + ring(ch) + '</span>' +
         '<h3>' + C.esc(main) + '</h3>' +
         '<span class="sub"' + (en ? ' lang="as"' : '') + '>' + C.esc(other) + '</span>' +
         '<span class="area-chip">' + I.ui(C.AREAS[area]) + '</span>' +
@@ -80,6 +93,10 @@
     });
   }
 
+  var resetBtn = document.getElementById('reset-progress');
+  if (resetBtn) resetBtn.addEventListener('click', function () {
+    if (window.confirm(I.ui('Delete the saved progress (sections read, completed chapters and quiz scores) from this browser?'))) { C.Progress.reset(); if (catalog) render(); }
+  });
   I.on(function () { if (catalog) { renderTabs(); render(); } });
 
   C.fetchJSON('content/catalog.json').then(function (data) {

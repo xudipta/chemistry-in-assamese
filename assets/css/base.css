@@ -334,3 +334,23 @@ figure.anim.collapsed .sec-chev { transform: rotate(-45deg); margin-bottom: 0; }
 .anim-cap { margin: 0 0 10px; font-size: .9rem; color: var(--muted); max-width: none; }
 .anim-host > .anim-body { display: flex; flex-direction: column; gap: 8px; }
 .anim-host > .anim-body > .row { order: -1; }
+
+/* ---- reading progress ---- */
+.read-mark { display: none; flex: none; width: 1.4em; height: 1.4em; border-radius: 50%; align-items: center; justify-content: center; font-size: .75rem; font-weight: 700; color: var(--brand-ink); background: var(--ok); }
+section.sec.read .read-mark { display: inline-flex; }
+.sec-toggle { gap: 10px; }
+.sec-toggle .read-mark { margin-left: auto; margin-right: 6px; }
+.sec-end { height: 1px; }
+a.is-read::after { content: " \2713"; color: var(--ok); font-weight: 700; }
+.read-summary { display: flex; align-items: center; gap: 12px; margin: 8px 0 0; font-size: .9rem; color: var(--muted); max-width: 70ch; }
+.read-bar { flex: 1; max-width: 220px; height: 8px; border-radius: 99px; background: var(--surface-2); overflow: hidden; }
+.read-bar > span { display: block; height: 100%; width: 0; background: var(--ok); }
+.card-top { justify-content: flex-start; }
+.card-top .ring { margin-left: auto; }
+.ring { position: relative; width: 36px; height: 36px; flex: none; }
+.ring svg { display: block; }
+.ring-bg { fill: none; stroke: var(--surface-2); stroke-width: 4; }
+.ring-fg { fill: none; stroke: var(--ok); stroke-width: 4; stroke-linecap: round; }
+.ring-txt { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: .66rem; font-weight: 700; color: var(--text); }
+.reset-row { margin: 28px 0 8px; font-size: .88rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; }
+html[data-focus] .read-summary { display: none; }

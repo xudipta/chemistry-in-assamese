@@ -185,12 +185,15 @@
             if (xi === q.answer) x.classList.add('right');
           });
           if (oi === q.answer) correct++; else b.classList.add('wrong');
-          explain.innerHTML = (oi === q.answer ? '✔ Correct. ' : '✘ Incorrect. ') + inline(q.explain || '');
+          explain.innerHTML = (oi === q.answer ? I.t('✔ শুদ্ধ। ', '✔ Correct. ') : I.t('✘ ভুল। ', '✘ Incorrect. ')) + inline(q.explain || '');
           explain.hidden = false;
           answered++;
           if (answered === total) {
-            score.textContent = 'Your score: ' + correct + ' / ' + total;
-            C.Progress.update(chapterId, { quiz: { score: correct, total: total } });
+            /* keep the best score */
+            var prev = C.Progress.get(chapterId).quiz;
+            var best = prev && prev.total === total && prev.score > correct ? prev : { score: correct, total: total };
+            C.Progress.update(chapterId, { quiz: best });
+            score.textContent = I.t('আপোনাৰ নম্বৰ: ', 'Your score: ') + correct + ' / ' + total + (best.score > correct ? ' \u00b7 ' + I.ui('Best score') + ': ' + best.score + ' / ' + total : '');
           }
         });
         card.appendChild(b);
@@ -237,6 +240,8 @@
       sec.appendChild(body);
       var btn = el('button', 'sec-toggle'); btn.type = 'button';
       while (h2.firstChild) btn.appendChild(h2.firstChild);
+      var rm = el('span', 'read-mark', '\u2713'); rm.setAttribute('role', 'img'); rm.setAttribute('aria-label', I.ui('Read'));
+      btn.appendChild(rm);
       btn.appendChild(el('span', 'sec-chev'));
       btn.setAttribute('aria-controls', body.id);
       h2.appendChild(btn);
@@ -383,6 +388,46 @@
     paint();
   }
 
+  /* ---- reading progress: a section counts as read when its end has stayed on screen for a moment; kept in this browser ---- */
+  var progObserver = null;
+  function setupProgress() {
+    var secs = [].slice.call(root.querySelectorAll('section.sec')).filter(function (s) { return s.id !== 'quiz' && s.querySelector(':scope > .sec-body'); });
+    if (!secs.length) return;
+    var total = secs.length, K = C.Progress, timers = {};
+    function readMap() { return K.get(chapterId).read || {}; }
+    function paint() {
+      var m = readMap(), n = 0;
+      secs.forEach(function (s) { var r = !!m[s.id]; if (r) n++; s.classList.toggle('read', r); });
+      [].forEach.call(root.querySelectorAll('nav.toc a, .chap-menu a, .side-toc a'), function (a) {
+        var id = (a.getAttribute('href') || '').slice(1); a.classList.toggle('is-read', !!m[id]);
+      });
+      var txt = root.querySelector('.read-text'), bar = root.querySelector('.read-bar');
+      if (txt) txt.textContent = I.t('পঢ়া অংশ: ' + n + ' / ' + total, 'Sections read: ' + n + ' of ' + total);
+      if (bar) { var pct = Math.round(100 * n / total); bar.firstChild.style.width = pct + '%'; bar.setAttribute('aria-valuenow', String(pct)); bar.setAttribute('aria-label', I.ui('Reading progress')); }
+    }
+    function mark(id) {
+      var m = Object.assign({}, readMap());
+      if (m[id]) return;
+      m[id] = 1; K.update(chapterId, { read: m, total: total }); paint();
+    }
+    K.update(chapterId, { total: total });
+    if (progObserver) progObserver.disconnect();
+    if ('IntersectionObserver' in window) {
+      progObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          var id = e.target.getAttribute('data-end');
+          if (e.isIntersecting) { if (!timers[id]) timers[id] = setTimeout(function () { mark(id); }, 1200); }
+          else if (timers[id]) { clearTimeout(timers[id]); timers[id] = 0; }
+        });
+      });
+      secs.forEach(function (s) {
+        var end = el('div', 'sec-end'); end.setAttribute('data-end', s.id); end.setAttribute('aria-hidden', 'true');
+        s.querySelector(':scope > .sec-body').appendChild(end); progObserver.observe(end);
+      });
+    }
+    paint();
+  }
+
   /* ---- sticky chapter bar: current section, reading progress and a "Sections" menu (side list on wide screens) ---- */
   var barScroll = null, barKey = null;
 
@@ -465,6 +510,7 @@
     head.setAttribute('data-area', area);
     head.appendChild(el('div', 'area-row', '<span class="ico">' + C.icon(entry && entry.icon) + '</span><span class="area-chip">' + I.ui(C.AREAS[area]) + '</span>'));
     head.appendChild(el('h1', '', C.esc(en ? title.en : title.as)));
+    head.appendChild(el('div', 'read-summary', '<span class="read-text"></span><span class="read-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"><span></span></span>'));
     head.appendChild(el('div', 'en', en ? '<span lang="as">' + C.esc(title.as) + '</span>' : C.esc(title.en)));
     root.appendChild(head);
 
@@ -543,6 +589,7 @@
     setupStepper(root.querySelector('nav.toc'), nav);
     setupChapterBar(root.querySelector('nav.toc'));
     setupComfort();
+    setupProgress();
     C.Progress.update(chapterId, { seen: Date.now() });
   }
 

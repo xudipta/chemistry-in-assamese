@@ -24,6 +24,10 @@
   /* Interface labels (not chapter content): English text -> Assamese. Used by ui(), by the animation controls and by
      elements marked data-ui in the page. Anything not listed stays as written. First draft; needs teacher review. */
   var UI = {
+    "Quick revision": "দ্ৰুত পুনৰাবৃত্তি",
+    "← Back to chapter": "← অধ্যায়লৈ উভতি যাওক",
+    "Print": "প্ৰিণ্ট কৰক",
+    "Key formulas, reactions and tips": "মূল সূত্ৰ, বিক্ৰিয়া আৰু টিপ",
     "Read": "পঢ়া হ'ল",
     "Best score": "শ্ৰেষ্ঠ নম্বৰ",
     "Reset my progress": "মোৰ অগ্ৰগতি মচক",

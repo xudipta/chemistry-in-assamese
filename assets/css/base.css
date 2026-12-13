@@ -354,3 +354,22 @@ a.is-read::after { content: " \2713"; color: var(--ok); font-weight: 700; }
 .ring-txt { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: .66rem; font-weight: 700; color: var(--text); }
 .reset-row { margin: 28px 0 8px; font-size: .88rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; }
 html[data-focus] .read-summary { display: none; }
+
+/* ---- quick revision (cheat sheet) ---- */
+.rev-open { margin: 0 0 16px; }
+.revision { max-width: 70ch; }
+.revision h3 { margin: 22px 0 8px; font-size: 1.05rem; }
+.rev-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+.rev-terms { display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; margin: 0; }
+.rev-terms dt { font-weight: 700; }
+.rev-terms dd { margin: 0; }
+@media (max-width: 560px) { .rev-terms { grid-template-columns: 1fr; } .rev-terms dd { margin-bottom: 8px; } }
+html.revising #chapter > :not(.chapter-head):not(.revision),
+html.revising .chap-bar, html.revising .chap-menu, html.revising .side-toc, html.revising .read-summary { display: none !important; }
+@media print {
+  html.revising body { background: #fff; color: #000; }
+  html.revising .site-header, html.revising .site-footer, html.revising .rev-bar, html.revising .area-row, html.revising .chapter-head .en, html.revising .toolbar, html.revising .lang-switch { display: none !important; }
+  html.revising .revision { max-width: none; font-size: 10.5pt; }
+  html.revising .revision h2 { font-size: 14pt; margin-top: 0; }
+  html.revising .rev-terms, html.revising .note, html.revising .formula { break-inside: avoid; }
+}

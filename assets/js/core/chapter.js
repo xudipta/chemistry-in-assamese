@@ -388,6 +388,51 @@
     paint();
   }
 
+  /* ---- quick revision: a one-screen cheat sheet built from the chapter's own summary, formulas, key notes and glossary ---- */
+  function buildRevision(ch) {
+    var rev = el('section', 'revision'); rev.id = 'revision'; rev.setAttribute('lang', shown); rev.hidden = true;
+    var bar = el('div', 'rev-bar');
+    var back = el('button', 'btn', I.ui('← Back to chapter')); back.type = 'button';
+    var pr = el('button', 'btn', I.ui('Print')); pr.type = 'button';
+    pr.addEventListener('click', function () { window.print(); });
+    back.addEventListener('click', function () { setRevision(false); });
+    bar.appendChild(back); bar.appendChild(pr); rev.appendChild(bar);
+    rev.appendChild(el('h2', '', I.ui('Quick revision')));
+    if (ch.summary && ch.summary.length) {
+      rev.appendChild(el('h3', '', I.ui('Summary')));
+      rev.appendChild(renderers.list({ items: ch.summary }));
+    }
+    var items = [];
+    ch.sections.forEach(function (s) {
+      s.blocks.forEach(function (b) {
+        if (b.type === 'formula' || (b.type === 'note' && (b.kind === 'key' || b.kind === 'exam'))) items.push(b);
+      });
+    });
+    if (items.length) {
+      rev.appendChild(el('h3', '', I.ui('Key formulas, reactions and tips')));
+      items.forEach(function (b) { rev.appendChild(renderers[b.type](b)); });
+    }
+    var keys = Object.keys(glossary);
+    if (keys.length) {
+      rev.appendChild(el('h3', '', I.ui('Key terms')));
+      var dl = el('dl', 'rev-terms');
+      keys.forEach(function (k) {
+        var g = glossary[k];
+        dl.appendChild(el('dt', '', C.esc(shown === 'en' ? g.en : g.as)));
+        dl.appendChild(el('dd', '', C.esc(g.def)));
+      });
+      rev.appendChild(dl);
+    }
+    return rev;
+  }
+  function setRevision(on) {
+    document.documentElement.classList.toggle('revising', !!on);
+    var rev = document.getElementById('revision'); if (rev) rev.hidden = !on;
+    [].forEach.call(document.querySelectorAll('.rev-open'), function (b) { b.setAttribute('aria-pressed', String(!!on)); });
+    window.scrollTo(0, 0);
+    try { sessionStorage.setItem('chem-as-rev', on ? chapterId : ''); } catch (e) {}
+  }
+
   /* ---- reading progress: a section counts as read when its end has stayed on screen for a moment; kept in this browser ---- */
   var progObserver = null;
   function setupProgress() {
@@ -532,6 +577,10 @@
     ch.sections.forEach(function (s, i) { toc.appendChild(el('a', '', (i + 1) + '. ' + C.esc(s.title))).setAttribute('href', '#' + s.id); });
     toc.appendChild(el('a', '', I.ui('Quiz'))).setAttribute('href', '#quiz');
     root.appendChild(toc);
+    var rbtn = el('button', 'btn rev-open', I.ui('Quick revision')); rbtn.type = 'button'; rbtn.setAttribute('aria-pressed', 'false');
+    rbtn.addEventListener('click', function () { setRevision(true); });
+    toc.parentNode.insertBefore(rbtn, toc.nextSibling);
+    root.appendChild(buildRevision(ch));
 
     ch.sections.forEach(function (s, i) {
       var sec = el('section', 'sec'); sec.id = s.id; sec.setAttribute('lang', shown);
@@ -590,6 +639,7 @@
     setupChapterBar(root.querySelector('nav.toc'));
     setupComfort();
     setupProgress();
+    setRevision(/[?&]revision=1\b/.test(location.search));
     C.Progress.update(chapterId, { seen: Date.now() });
   }
 

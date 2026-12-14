@@ -169,44 +169,77 @@
     return list.reduce(function (p, src) { return p.then(function () { return loadScript(src); }); }, Promise.resolve());
   }
 
-  function renderQuiz(quiz, container) {
-    var answered = 0, correct = 0, total = quiz.questions.length;
-    var score = el('p', 'score');
-    quiz.questions.forEach(function (q, qi) {
-      var card = el('div', 'q');
-      card.appendChild(el('p', 'qt', (qi + 1) + '. ' + inline(q.q)));
-      var explain = el('div', 'explain'); explain.hidden = true;
+  /* one question per screen: progress, instant feedback with the explanation, a result screen and "retry wrong answers".
+     Keyboard: Tab/Enter on the options, or the number keys 1-4; Enter/Right arrow for the next screen. Only a full run saves a score. */
+  function renderQuiz(quiz, container, subset) {
+    var all = quiz.questions, total = all.length;
+    var order = subset || all.map(function (q, i) { return i; });
+    var pos = 0, correct = 0, wrong = [];
+    function run() {
+      container.innerHTML = '';
+      if (pos >= order.length) return result();
+      var qi = order[pos], q = all[qi];
+      var card = el('div', 'q quiz-step');
+      var prog = el('div', 'quiz-prog');
+      prog.appendChild(el('span', 'quiz-count', I.t('প্ৰশ্ন ' + (pos + 1) + ' / ' + order.length, 'Question ' + (pos + 1) + ' of ' + order.length)));
+      var bar = el('span', 'quiz-bar', '<span></span>'); bar.firstChild.style.width = Math.round(100 * pos / order.length) + '%';
+      bar.setAttribute('role', 'progressbar'); bar.setAttribute('aria-valuemin', '0'); bar.setAttribute('aria-valuemax', String(order.length)); bar.setAttribute('aria-valuenow', String(pos));
+      bar.setAttribute('aria-label', I.ui('Quiz progress'));
+      prog.appendChild(bar); card.appendChild(prog);
+      var qt = el('p', 'qt', inline(q.q)); qt.id = 'qt-' + qi; card.appendChild(qt);
+      var group = el('div', 'opts'); group.setAttribute('role', 'group'); group.setAttribute('aria-labelledby', qt.id);
+      var explain = el('div', 'explain'); explain.hidden = true; explain.setAttribute('aria-live', 'polite');
+      var next = el('button', 'btn primary quiz-next', pos + 1 < order.length ? I.t('পৰৱৰ্তী প্ৰশ্ন →', 'Next question →') : I.t('ফলাফল চাওক', 'See result'));
+      next.type = 'button'; next.hidden = true;
+      var answered = false;
       var buttons = q.options.map(function (o, oi) {
-        var b = el('button', 'opt', inline(o));
+        var b = el('button', 'opt', '<span class="opt-key" aria-hidden="true">' + (oi + 1) + '</span><span class="opt-text">' + inline(o) + '</span>');
         b.type = 'button';
-        b.addEventListener('click', function () {
-          buttons.forEach(function (x, xi) {
-            x.disabled = true;
-            if (xi === q.answer) x.classList.add('right');
-          });
-          if (oi === q.answer) correct++; else b.classList.add('wrong');
-          explain.innerHTML = (oi === q.answer ? I.t('✔ শুদ্ধ। ', '✔ Correct. ') : I.t('✘ ভুল। ', '✘ Incorrect. ')) + inline(q.explain || '');
-          explain.hidden = false;
-          answered++;
-          if (answered === total) {
-            /* keep the best score */
-            var prev = C.Progress.get(chapterId).quiz;
-            var best = prev && prev.total === total && prev.score > correct ? prev : { score: correct, total: total };
-            C.Progress.update(chapterId, { quiz: best });
-            score.textContent = I.t('আপোনাৰ নম্বৰ: ', 'Your score: ') + correct + ' / ' + total + (best.score > correct ? ' \u00b7 ' + I.ui('Best score') + ': ' + best.score + ' / ' + total : '');
-          }
-        });
-        card.appendChild(b);
+        b.addEventListener('click', function () { choose(oi, b); });
+        group.appendChild(b);
         return b;
       });
-      card.appendChild(explain);
+      function choose(oi, b) {
+        if (answered) return; answered = true;
+        buttons.forEach(function (x, xi) { x.disabled = true; if (xi === q.answer) x.classList.add('right'); });
+        if (oi === q.answer) correct++; else { b.classList.add('wrong'); wrong.push(qi); }
+        explain.innerHTML = '<strong>' + (oi === q.answer ? I.t('✔ শুদ্ধ। ', '✔ Correct. ') : I.t('✘ ভুল। ', '✘ Incorrect. ')) + '</strong>' + inline(q.explain || '');
+        explain.hidden = false; next.hidden = false; next.focus();
+      }
+      next.addEventListener('click', function () { pos++; run(); var top = container.querySelector('.quiz-step, .quiz-result'); if (top && top.scrollIntoView) top.scrollIntoView({ block: 'nearest' }); });
+      card.addEventListener('keydown', function (e) {
+        if (e.ctrlKey || e.metaKey || e.altKey) return;
+        var n = parseInt(e.key, 10);
+        if (!answered && n >= 1 && n <= buttons.length) { e.preventDefault(); choose(n - 1, buttons[n - 1]); }
+        else if (answered && e.key === 'ArrowRight') { e.preventDefault(); next.click(); }
+      });
+      card.appendChild(group); card.appendChild(explain); card.appendChild(next);
       container.appendChild(card);
-    });
-    container.appendChild(score);
-    var again = el('button', 'btn', I.ui('Try again'));
-    again.type = 'button';
-    again.addEventListener('click', function () { container.innerHTML = ''; renderQuiz(quiz, container); });
-    container.appendChild(again);
+    }
+    function result() {
+      var box = el('div', 'quiz-result'); box.setAttribute('tabindex', '-1');
+      var score = el('p', 'score');
+      var line = I.t('আপোনাৰ নম্বৰ: ', 'Your score: ') + correct + ' / ' + order.length;
+      if (!subset) {
+        var prev = C.Progress.get(chapterId).quiz;
+        var best = prev && prev.total === total && prev.score > correct ? prev : { score: correct, total: total };
+        C.Progress.update(chapterId, { quiz: best });
+        if (best.score > correct) line += ' \u00b7 ' + I.ui('Best score') + ': ' + best.score + ' / ' + total;
+      }
+      score.textContent = line;
+      box.appendChild(score);
+      box.appendChild(el('p', '', correct === order.length ? I.t('চমৎকাৰ! সকলো শুদ্ধ।', 'Excellent! All correct.') : I.t(wrong.length + 'টা প্ৰশ্ন আকৌ চাব পাৰে।', wrong.length + ' question(s) to review.')));
+      if (wrong.length) {
+        var rw = el('button', 'btn primary', I.t('ভুল প্ৰশ্নবোৰ আকৌ চেষ্টা কৰক', 'Retry wrong answers')); rw.type = 'button';
+        rw.addEventListener('click', function () { renderQuiz(quiz, container, wrong.slice()); });
+        box.appendChild(rw);
+      }
+      var again = el('button', 'btn', I.ui('Try again')); again.type = 'button';
+      again.addEventListener('click', function () { renderQuiz(quiz, container); });
+      box.appendChild(again);
+      container.appendChild(box); box.focus();
+    }
+    run();
   }
 
   function glossaryTable() {

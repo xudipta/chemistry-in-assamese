@@ -373,3 +373,16 @@ html.revising .chap-bar, html.revising .chap-menu, html.revising .side-toc, html
   html.revising .revision h2 { font-size: 14pt; margin-top: 0; }
   html.revising .rev-terms, html.revising .note, html.revising .formula { break-inside: avoid; }
 }
+
+/* ---- quiz: one question per screen ---- */
+.quiz-prog { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; font-size: .9rem; color: var(--muted); }
+.quiz-bar { flex: 1; max-width: 240px; height: 8px; border-radius: 99px; background: var(--surface-2); overflow: hidden; }
+.quiz-bar > span { display: block; height: 100%; background: var(--brand); }
+.quiz-step .opts { display: flex; flex-direction: column; gap: 8px; }
+.quiz-step .opt { display: flex; align-items: flex-start; gap: 10px; text-align: left; min-height: 44px; }
+.opt-key { flex: none; width: 1.6em; height: 1.6em; border-radius: 6px; border: 1px solid var(--border); display: inline-flex; align-items: center; justify-content: center; font-size: .8rem; font-weight: 700; opacity: .75; }
+.opt-text { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.quiz-next { margin-top: 14px; }
+.quiz-result { padding: 8px 0; outline: none; }
+.quiz-result .btn { margin: 4px 8px 4px 0; }
+.quiz-result .score { font-size: 1.15rem; font-weight: 700; }

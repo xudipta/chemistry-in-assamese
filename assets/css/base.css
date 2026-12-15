@@ -386,3 +386,23 @@ html.revising .chap-bar, html.revising .chap-menu, html.revising .side-toc, html
 .quiz-result { padding: 8px 0; outline: none; }
 .quiz-result .btn { margin: 4px 8px 4px 0; }
 .quiz-result .score { font-size: 1.15rem; font-weight: 700; }
+
+/* ---- home: continue card, search, filters ---- */
+.resume { margin: 8px 0 18px; padding: 14px 16px; border: 1px solid var(--border); border-left: 5px solid var(--brand); border-radius: 12px; background: var(--surface); }
+.resume-label { display: block; font-size: .82rem; color: var(--muted); margin-bottom: 4px; }
+.resume-link { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; text-decoration: none; color: inherit; }
+.resume-title { font-weight: 700; font-size: 1.1rem; }
+.resume-meta { color: var(--muted); font-size: .9rem; }
+.resume-go { margin-left: auto; font-weight: 700; color: var(--brand); }
+.tools { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin: 4px 0 14px; }
+.search { flex: 1 1 240px; }
+.search input { width: 100%; font: inherit; padding: 10px 12px; min-height: 44px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); color: var(--text); }
+.filters { display: flex; flex-wrap: wrap; gap: 8px 14px; }
+.filters label { display: flex; align-items: center; gap: 6px; font-size: .9rem; color: var(--muted); }
+.filters select { font: inherit; min-height: 44px; padding: 6px 8px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); color: var(--text); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.term-hits { grid-column: 1 / -1; list-style: none; }
+.term-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.term-list a { display: flex; flex-wrap: wrap; gap: 2px 10px; align-items: baseline; padding: 10px 12px; border: 1px solid var(--border); border-radius: 10px; text-decoration: none; color: inherit; background: var(--surface); }
+.term-ch { margin-left: auto; font-size: .82rem; color: var(--muted); }
+.grid > .empty { grid-column: 1 / -1; }

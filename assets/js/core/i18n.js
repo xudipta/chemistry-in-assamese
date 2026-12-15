@@ -24,6 +24,20 @@
   /* Interface labels (not chapter content): English text -> Assamese. Used by ui(), by the animation controls and by
      elements marked data-ui in the page. Anything not listed stays as written. First draft; needs teacher review. */
   var UI = {
+    "Search chapters and terms": "অধ্যায় আৰু শব্দ বিচাৰক",
+    "Subject area": "বিষয়ৰ ক্ষেত্ৰ",
+    "Status": "অৱস্থা",
+    "All areas": "সকলো ক্ষেত্ৰ",
+    "All": "সকলো",
+    "Ready": "সাজু",
+    "Continue where you left off": "য'ৰ পৰা এৰিছিলে তাৰ পৰা আগবাঢ়ক",
+    "Last opened chapter": "শেহতীয়াকৈ খোলা অধ্যায়",
+    "Continue →": "আগবাঢ়ক →",
+    "Open again →": "আকৌ খোলক →",
+    "No chapters match your filters.": "আপোনাৰ ফিল্টাৰৰ লগত মিলা কোনো অধ্যায় নাই।",
+    "Matching chapters": "মিলা অধ্যায়",
+    "Matching terms": "মিলা শব্দ",
+    "No matching terms.": "মিলা কোনো শব্দ নাই।",
     "Quiz progress": "কুইজৰ অগ্ৰগতি",
     "Quick revision": "দ্ৰুত পুনৰাবৃত্তি",
     "← Back to chapter": "← অধ্যায়লৈ উভতি যাওক",

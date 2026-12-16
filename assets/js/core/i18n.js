@@ -24,6 +24,8 @@
   /* Interface labels (not chapter content): English text -> Assamese. Used by ui(), by the animation controls and by
      elements marked data-ui in the page. Anything not listed stays as written. First draft; needs teacher review. */
   var UI = {
+    "Print chapter": "অধ্যায় প্ৰিণ্ট কৰক",
+    "Save this chapter for offline": "এই অধ্যায় অফলাইনৰ বাবে সংৰক্ষণ কৰক",
     "Search chapters and terms": "অধ্যায় আৰু শব্দ বিচাৰক",
     "Subject area": "বিষয়ৰ ক্ষেত্ৰ",
     "Status": "অৱস্থা",

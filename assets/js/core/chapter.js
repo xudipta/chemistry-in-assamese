@@ -421,6 +421,25 @@
     paint();
   }
 
+  /* ---- "save this chapter for offline": fetch its files through the service worker (which caches every response), then check the cache ---- */
+  function saveOffline(ch, btn, status) {
+    function say(msg, cls) { status.textContent = msg; status.className = 'offline-status' + (cls ? ' ' + cls : ''); }
+    if (!('serviceWorker' in navigator) || !('caches' in window)) { say(I.t('এই ব্ৰাউজাৰত অফলাইন সংৰক্ষণ সম্ভৱ নহয়।', 'Offline saving is not supported in this browser.'), 'err'); return; }
+    if (!navigator.serviceWorker.controller) { say(I.t('অফলাইন সংৰক্ষণ সাজু হোৱা নাই। পৃষ্ঠাটো এবাৰ ৰিফ্ৰেচ কৰি আকৌ চেষ্টা কৰক।', 'Offline saving is not ready yet. Reload this page once and try again.'), 'err'); return; }
+    if (navigator.onLine === false) { say(I.t('✘ সংৰক্ষণ কৰিব নোৱাৰিলো। ইণ্টাৰনেট সংযোগ পৰীক্ষা কৰি আকৌ চেষ্টা কৰক।', '✘ Could not save. Check your connection and try again.'), 'err'); return; }
+    var base = 'content/' + chapterId + '/';
+    var urls = ['chapter.html', 'content/catalog.json', base + 'chapter.json', base + 'chapter.en.json', base + 'quiz.json', base + 'quiz.en.json'];
+    (ch.scripts || []).forEach(function (s) { urls.push(base + s); });
+    btn.disabled = true; say(I.t('সংৰক্ষণ কৰি আছে…', 'Saving…'));
+    Promise.all(urls.map(function (u) {
+      return fetch(u, { cache: 'reload' }).then(function (r) { if (!r.ok) throw new Error(u); return caches.match(u, { ignoreSearch: true }); }).then(function (hit) { if (!hit) throw new Error(u); });
+    })).then(function () {
+      say(I.t('✔ এই অধ্যায় অফলাইনৰ বাবে সংৰক্ষিত হ\'ল।', '✔ Saved. This chapter now works offline.'), 'ok');
+    }).catch(function () {
+      say(I.t('✘ সংৰক্ষণ কৰিব নোৱাৰিলো। ইণ্টাৰনেট সংযোগ পৰীক্ষা কৰি আকৌ চেষ্টা কৰক।', '✘ Could not save. Check your connection and try again.'), 'err');
+    }).then(function () { btn.disabled = false; });
+  }
+
   /* ---- quick revision: a one-screen cheat sheet built from the chapter's own summary, formulas, key notes and glossary ---- */
   function buildRevision(ch) {
     var rev = el('section', 'revision'); rev.id = 'revision'; rev.setAttribute('lang', shown); rev.hidden = true;
@@ -610,9 +629,16 @@
     ch.sections.forEach(function (s, i) { toc.appendChild(el('a', '', (i + 1) + '. ' + C.esc(s.title))).setAttribute('href', '#' + s.id); });
     toc.appendChild(el('a', '', I.ui('Quiz'))).setAttribute('href', '#quiz');
     root.appendChild(toc);
+    var tools = el('div', 'print-tools');
     var rbtn = el('button', 'btn rev-open', I.ui('Quick revision')); rbtn.type = 'button'; rbtn.setAttribute('aria-pressed', 'false');
     rbtn.addEventListener('click', function () { setRevision(true); });
-    toc.parentNode.insertBefore(rbtn, toc.nextSibling);
+    var prbtn = el('button', 'btn', I.ui('Print chapter')); prbtn.type = 'button';
+    prbtn.addEventListener('click', function () { window.print(); });
+    var offbtn = el('button', 'btn', I.ui('Save this chapter for offline')); offbtn.type = 'button';
+    var offst = el('span', 'offline-status'); offst.setAttribute('role', 'status');
+    offbtn.addEventListener('click', function () { saveOffline(ch, offbtn, offst); });
+    tools.appendChild(rbtn); tools.appendChild(prbtn); tools.appendChild(offbtn); tools.appendChild(offst);
+    toc.parentNode.insertBefore(tools, toc.nextSibling);
     root.appendChild(buildRevision(ch));
 
     ch.sections.forEach(function (s, i) {
